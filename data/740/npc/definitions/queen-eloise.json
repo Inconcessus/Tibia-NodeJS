@@ -1,0 +1,32 @@
+{
+  "name": "Queen Eloise",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 96,
+      "body": 94,
+      "legs": 79,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello queen",
+      "hail queen",
+      "salutations queen"
+    ]
+  }
+}

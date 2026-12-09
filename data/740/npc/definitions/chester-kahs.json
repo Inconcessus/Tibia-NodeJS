@@ -1,0 +1,39 @@
+{
+  "name": "Chester Kahs",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 88,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 10,
+      "body": 28,
+      "legs": 47,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Too many possibilities to become a servant of darkness to trust ANYONE!",
+      "Don't tell me I didn't warn you.",
+      "It's all a big conspiracy, mark my words.",
+      "Not everything that walks our streets is human ... or even living.",
+      "We are surrounded by myths, living and dead."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "The Oracle",
+  "sex": "female",
+  "health": 1,
+  "healthMax": 1,
+  "defense": 0,
+  "speed": 82,
+  "outfit": {
+    "id": 0,
+    "details": 1448
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 3,
+    "greetings": [
+      "hello",
+      "hi",
+      "greet"
+    ],
+    "farewells": [
+      "bye"
+    ]
+  }
+}

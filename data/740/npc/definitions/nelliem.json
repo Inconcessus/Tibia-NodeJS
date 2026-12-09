@@ -1,0 +1,131 @@
+{
+  "name": "Nelliem",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 115,
+      "body": 100,
+      "legs": 105,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2553,
+        "keywords": [
+          "pick",
+          "picks"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2416,
+        "keywords": [
+          "crowbar",
+          "crowbars"
+        ],
+        "price": 260
+      },
+      {
+        "id": 2420,
+        "keywords": [
+          "machete",
+          "machetes"
+        ],
+        "price": 35
+      },
+      {
+        "id": 2548,
+        "keywords": [
+          "pitchfork",
+          "pitch fork",
+          "pitch forks",
+          "pitchforks"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2549,
+        "keywords": [
+          "rake",
+          "rakes"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2552,
+        "keywords": [
+          "hoe",
+          "hoes"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2324,
+        "keywords": [
+          "broom",
+          "brooms"
+        ],
+        "price": 12
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "The right tools are the secret of a green thumb."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

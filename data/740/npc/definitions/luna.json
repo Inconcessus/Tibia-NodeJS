@@ -1,0 +1,100 @@
+{
+  "name": "Luna",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 137,
+    "details": {
+      "head": 0,
+      "body": 118,
+      "legs": 100,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2787,
+        "keywords": [
+          "white mushroom",
+          "white mushrooms"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2788,
+        "keywords": [
+          "red mushroom",
+          "red mushrooms"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2789,
+        "keywords": [
+          "brown mushroom",
+          "brown mushrooms"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2744,
+        "keywords": [
+          "rose",
+          "red rose",
+          "red roses",
+          "roses"
+        ],
+        "price": 11
+      },
+      {
+        "id": 2754,
+        "keywords": [
+          "tulip",
+          "tulips"
+        ],
+        "price": 9
+      },
+      {
+        "id": 2799,
+        "keywords": [
+          "stone herb",
+          "stone herbs"
+        ],
+        "price": 28
+      },
+      {
+        "id": 2800,
+        "keywords": [
+          "star herb",
+          "star herbs"
+        ],
+        "price": 21
+      },
+      {
+        "id": 2801,
+        "keywords": [
+          "fern",
+          "ferns"
+        ],
+        "price": 24
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

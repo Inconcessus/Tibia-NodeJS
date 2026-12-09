@@ -1,0 +1,42 @@
+{
+  "name": "Bruno",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 113,
+      "body": 10,
+      "legs": 95,
+      "feet": 95
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2667,
+        "keywords": [
+          "fish"
+        ],
+        "price": 5
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

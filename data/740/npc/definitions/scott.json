@@ -1,0 +1,68 @@
+{
+  "name": "Scott",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 75,
+      "body": 38,
+      "legs": 77,
+      "feet": 96
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Hey there, adventurer! Need a little rest in my inn? Have some food!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

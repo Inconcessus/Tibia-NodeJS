@@ -1,0 +1,221 @@
+{
+  "name": "Bezil",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 116,
+      "body": 79,
+      "legs": 117,
+      "feet": 57
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2041,
+        "keywords": [
+          "candelabr",
+          "candelabrum",
+          "candelabrums",
+          "candelabrs"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2047,
+        "keywords": [
+          "candlestick",
+          "candlesticks"
+        ],
+        "price": 2
+      },
+      {
+        "id": 1996,
+        "keywords": [
+          "bag",
+          "grey bag",
+          "grey bags",
+          "bags"
+        ],
+        "price": 4
+      },
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 1968,
+        "keywords": [
+          "document",
+          "documents"
+        ],
+        "price": 12
+      },
+      {
+        "id": 1969,
+        "keywords": [
+          "parchment",
+          "written parchment",
+          "written parchments",
+          "parchments"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2003,
+        "keywords": [
+          "backpack",
+          "grey backpack",
+          "grey backpacks",
+          "backpacks"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2553,
+        "keywords": [
+          "pick",
+          "picks"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2036,
+        "keywords": [
+          "watch",
+          "watches"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2416,
+        "keywords": [
+          "crowbar",
+          "crowbars"
+        ],
+        "price": 260
+      },
+      {
+        "id": 1990,
+        "keywords": [
+          "present",
+          "presents"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2005,
+        "keywords": [
+          "bucket",
+          "buckets"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2007,
+        "keywords": [
+          "bottle",
+          "blue bottle",
+          "blue bottles",
+          "bottles"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2031,
+        "keywords": [
+          "water hose",
+          "waterskin",
+          "waterskins",
+          "water hoses"
+        ],
+        "price": 10,
+        "subtype": 1
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "oil",
+          "vial",
+          "vials",
+          "oils"
+        ],
+        "price": 20,
+        "subtype": 11
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 8,
+    "voices": [
+      "Hey Nezil, let's go to the Jolly Axeman Tavern after business is done."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello bezil",
+      "hi bezil",
+      "hiho bezil",
+      "hiho"
+    ]
+  }
+}

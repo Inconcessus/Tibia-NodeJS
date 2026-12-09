@@ -1,0 +1,39 @@
+{
+  "name": "Zerbrus",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 76,
+      "body": 38,
+      "legs": 76,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Are you injured or poisoned? I can help you.",
+      "For Rookgaard! For Tibia!",
+      "No monster shall go past me.",
+      "The premium side of Rookgaard lies beyond.",
+      "Want to know what monsters are good for you at your level? Just ask me!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

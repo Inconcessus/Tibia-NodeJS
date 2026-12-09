@@ -1,0 +1,288 @@
+{
+  "name": "Kroox",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 0,
+      "body": 100,
+      "legs": 105,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 200
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2463,
+        "keywords": [
+          "plate armor",
+          "plate armors"
+        ],
+        "price": 1200
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 52
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2459,
+        "keywords": [
+          "iron helmet",
+          "iron helmets"
+        ],
+        "price": 390
+      },
+      {
+        "id": 2457,
+        "keywords": [
+          "steel helmet",
+          "steel helmets"
+        ],
+        "price": 580
+      },
+      {
+        "id": 2509,
+        "keywords": [
+          "steel shield",
+          "steel shields"
+        ],
+        "price": 240
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 65
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 125
+      },
+      {
+        "id": 2525,
+        "keywords": [
+          "dwarven shield",
+          "dwarven shields"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2648,
+        "keywords": [
+          "chain legs"
+        ],
+        "price": 80
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 195
+      }
+    ],
+    "sell": [
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 112
+      },
+      {
+        "id": 2463,
+        "keywords": [
+          "plate armor",
+          "plate armors"
+        ],
+        "price": 240
+      },
+      {
+        "id": 2457,
+        "keywords": [
+          "steel helmet",
+          "steel helmets"
+        ],
+        "price": 293
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2473,
+        "keywords": [
+          "viking helmet",
+          "viking helmets"
+        ],
+        "price": 66
+      },
+      {
+        "id": 2459,
+        "keywords": [
+          "iron helmet",
+          "iron helmets"
+        ],
+        "price": 145
+      },
+      {
+        "id": 2462,
+        "keywords": [
+          "devil helmet",
+          "devil helmets"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2475,
+        "keywords": [
+          "warrior helmet",
+          "warrior helmets"
+        ],
+        "price": 696
+      },
+      {
+        "id": 2525,
+        "keywords": [
+          "dwarven shield",
+          "dwarven shields"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 45
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2513,
+        "keywords": [
+          "battle shield",
+          "battle shields"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 49
+      },
+      {
+        "id": 2648,
+        "keywords": [
+          "chain legs"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2647,
+        "keywords": [
+          "plate legs"
+        ],
+        "price": 115
+      },
+      {
+        "id": 2477,
+        "keywords": [
+          "knight legs"
+        ],
+        "price": 375
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 6
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hiho"
+    ]
+  }
+}

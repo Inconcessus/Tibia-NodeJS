@@ -1,0 +1,32 @@
+{
+  "name": "King Tibianus",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 21,
+      "body": 87,
+      "legs": 107,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello king",
+      "hail king",
+      "salutations king"
+    ]
+  }
+}

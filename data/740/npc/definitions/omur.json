@@ -1,0 +1,90 @@
+{
+  "name": "Omur",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 94,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 95,
+      "body": 0,
+      "legs": 6,
+      "feet": 116
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2675,
+        "keywords": [
+          "orange",
+          "oranges"
+        ],
+        "price": 7
+      },
+      {
+        "id": 2676,
+        "keywords": [
+          "banana",
+          "bananas"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2681,
+        "keywords": [
+          "grape",
+          "grapes"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2682,
+        "keywords": [
+          "melon",
+          "melons"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2684,
+        "keywords": [
+          "carrot",
+          "carrots"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2685,
+        "keywords": [
+          "tomato",
+          "tomatoes"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2683,
+        "keywords": [
+          "pumpkin",
+          "pumpkins"
+        ],
+        "price": 10
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+/* Shared GUI theme */
+:root {
+  /* One texture; darker surfaces are a black multiply overlay (1-alpha) over it.
+     Three distinct tones, light to dark: base > raised > control. Disabled reuses control. */
+  --surface: url("/png/bg.png");
+  --surface-raised: linear-gradient(rgba(0, 0, 0, 0.66), rgba(0, 0, 0, 0.66)), url("/png/bg.png");
+  --surface-control: linear-gradient(rgba(0, 0, 0, 0.43), rgba(0, 0, 0, 0.43)), url("/png/bg.png");
+  --surface-disabled: var(--surface-control);
+  --border-color: black;
+}
+
+html,
+body {
+  height: 100%;
+  /* Track the visible viewport so mobile browser chrome never pushes the bottom
+     of the interface (the hotkey bar, chat) below the fold; older browsers fall
+     back to the 100% above */
+  height: 100dvh;
+}
+
+body {
+  margin: 0;
+  font-size: 10px;
+  font-family: Verdana, "Sans-Serif";
+  font-weight: bold;
+  text-shadow: 0 0 2px black, 0 0 2px black, 0 0 2px black, 0 0 2px black;
+  color: white;
+  background-image: var(--surface-control);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+label {
+  cursor: pointer;
+}
+
+button,
+input,
+select,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+
+/* Form controls still need caret placement and editable text selection. */
+input,
+textarea,
+[contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+button,
+input,
+select,
+.chat-title,
+.character-choice {
+  border: 1px solid var(--border-color);
+}
+
+button,
+.chat-title,
+.character-choice {
+  background-image: var(--surface-control);
+  cursor: pointer;
+}
+
+button:hover,
+.chat-title:hover,
+.character-choice:hover {
+  background-image: var(--surface);
+  border-color: grey;
+}
+
+select {
+  background-color: black;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  caret-color: transparent;
+  scrollbar-width: thin;
+}
+
+select option {
+  font-weight: bold;
+  padding: 4px;
+}
+
+input {
+  cursor: pointer;
+  background-image: var(--surface-raised);
+  min-height: 12px;
+  padding: 4px;
+  outline: none;
+}
+
+button {
+  color: lightgrey;
+}
+
+button:disabled {
+  color: grey;
+}
+
+button:disabled:hover {
+  border: 1px solid grey;
+  box-shadow: 0 0 4px 1px grey;
+}
+
+span {
+  white-space: pre-line;
+}
+
+/* Windows, dialogs, and menus share the same panel chrome. */
+.window,
+.modal {
+  display: none;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 6px;
+  background-image: var(--surface);
+}
+
+.window > .header,
+.modal-header,
+.contextmenu-header {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  background-image: var(--surface-raised);
+}
+
+/* Interactive drag handles are dragged directly on touch devices, never scrolled. */
+.window > .header,
+.modal-header,
+.chat-title {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.window > .header > .title,
+.modal-header > .title {
+  padding-left: 4px;
+  pointer-events: none;
+}
+
+.window > .body,
+.modal > .body {
+  display: flex;
+}

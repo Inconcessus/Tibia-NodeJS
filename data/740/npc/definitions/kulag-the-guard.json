@@ -1,0 +1,31 @@
+{
+  "name": "Kulag, The Guard",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 92,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 19,
+      "body": 19,
+      "legs": 19,
+      "feet": 19
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

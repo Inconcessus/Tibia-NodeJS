@@ -1,0 +1,35 @@
+{
+  "name": "Ebenizer",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 59,
+      "body": 95,
+      "legs": 87,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Change your gold to platinum here before you head out for adventure."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

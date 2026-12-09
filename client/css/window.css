@@ -1,0 +1,156 @@
+.window {
+  box-sizing: border-box;
+  flex-direction: column;
+  flex: 0 0 auto;
+  max-width: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Track width is the 34px slot plus its 2px margin on both sides */
+.window > .body.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 38px);
+  justify-content: center;
+  scrollbar-width: thin;
+  resize: vertical;
+  max-height: var(--container-max-height, none);
+}
+
+.window > .body.container.hidden {
+  display: none;
+}
+
+.window > .body {
+  padding: 6px;
+  min-height: 29px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  flex-direction: column;
+}
+
+.window > .body.hidden {
+  display: none; 
+}
+
+.window > .header {
+  cursor: move;
+  padding-left: 4px;
+  touch-action: none;
+}
+
+.window > .header > button {
+  margin: 2px;
+}
+
+#skill-window > .body,
+#friend-window > .body,
+#battle-window > .body {
+  resize: vertical;
+  scrollbar-width: thin;
+}
+
+#skill-window > .body {
+  max-height: 242px;
+}
+
+#friend-window > .body {
+  max-height: 300px;
+}
+
+.outer-skill-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  margin: 2px;
+}
+
+.skill-progress-bar,
+.battle-entry-bar {
+  height: 4px;
+  background-color: black;
+  border: 1px solid var(--border-color);
+}
+
+.skill-progress-bar {
+  grid-column: 1 / -1;
+  cursor: help;
+}
+
+.skill-progress,
+.battle-entry-health {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+}
+
+.skill-progress {
+  background-color: lightgrey;
+  transform: scaleX(0);
+}
+
+.friend-entry {
+  display: block;
+  margin: 2px;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.window > .body.battle-list {
+  padding: 4px;
+  min-width: 130px;
+  min-height: 72px;
+  max-height: 300px;
+}
+
+.battle-entry {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.battle-entry.no-target {
+  cursor: not-allowed;
+}
+
+.battle-entry:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.battle-entry.target {
+  border: 1px solid #ff7f7f;
+  background-color: rgba(255, 0, 0, 0.15);
+}
+
+.battle-entry-name {
+  display: flex;
+  align-items: baseline;
+  font-size: 10px;
+  pointer-events: none;
+}
+
+.battle-entry-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.battle-entry-tag {
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding-left: 4px;
+}
+
+.battle-entry-bar {
+  width: 100%;
+  pointer-events: none;
+}
+
+.battle-entry-health {
+  background-color: #00FF00;
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Rose",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 79,
+      "body": 77,
+      "legs": 112,
+      "feet": 116
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2100,
+        "keywords": [
+          "god flower",
+          "god flowers"
+        ],
+        "price": 5,
+        "premium": true
+      },
+      {
+        "id": 2102,
+        "keywords": [
+          "flower bowl",
+          "flower bowls"
+        ],
+        "price": 6,
+        "premium": true
+      },
+      {
+        "id": 2103,
+        "keywords": [
+          "honey flower",
+          "honey flowers"
+        ],
+        "price": 5,
+        "premium": true
+      },
+      {
+        "id": 2104,
+        "keywords": [
+          "potted flower",
+          "potted flowers"
+        ],
+        "price": 5,
+        "premium": true
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voiceTime": 250,
+    "voices": [
+      "Have a look at my beautiful flowers!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

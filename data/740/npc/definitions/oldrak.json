@@ -1,0 +1,35 @@
+{
+  "name": "Oldrak",
+  "sex": "male",
+  "health": 1,
+  "healthMax": 1,
+  "speed": 100,
+  "outfit": {
+    "id": 57,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Beware of the undead approaching this temple!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

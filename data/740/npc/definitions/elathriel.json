@@ -1,0 +1,48 @@
+{
+  "name": "Elathriel",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 64,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2089,
+        "keywords": [
+          "key",
+          "copper key",
+          "copper keies",
+          "keies"
+        ],
+        "price": 5000,
+        "actionId": 3012
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "asha thrazi"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

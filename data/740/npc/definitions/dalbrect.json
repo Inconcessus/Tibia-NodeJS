@@ -1,0 +1,31 @@
+{
+  "name": "Dalbrect",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 76,
+      "body": 97,
+      "legs": 105,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 5
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

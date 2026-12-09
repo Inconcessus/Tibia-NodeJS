@@ -1,0 +1,34 @@
+{
+  "name": "Uzon",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 95,
+      "body": 5,
+      "legs": 18,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Feel the wind in your hair during one of my carpet rides!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

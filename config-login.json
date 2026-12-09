@@ -1,0 +1,25 @@
+{
+  "SERVER": {
+    "ALLOW_CREATION": true,
+    "VERSION": "0.0.0",
+    "MAXIMUM_CHARACTERS": 5,
+    "SALT_ROUNDS": 1,
+    "PORT": 1337,
+    "HOST": "0.0.0.0",
+    "TOKEN_VALID_MS": 5000,
+    "MAX_BODY_BYTES": 1048576,
+    "HEADERS_TIMEOUT_MS": 5000,
+    "REQUEST_TIMEOUT_MS": 10000,
+    "STATUS_STALE_SECONDS": 120
+  },
+  "LOGGING": {
+    "DIRECTORY": "log",
+    "FILENAME": "login.log"
+  },
+  "DATABASE": {
+    "DIRECTORY": "db",
+    "FILENAME": "login.db",
+    "BACKUP_SECONDS": 3600,
+    "BACKUP_COUNT": 48
+  }
+}

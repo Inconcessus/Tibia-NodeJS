@@ -1,0 +1,82 @@
+upstream login_server { server host.docker.internal:1337; }
+upstream eghyndor_api { server host.docker.internal:2223; }
+upstream eghyndor_gameserver  { server host.docker.internal:2222; }
+
+# Only the website itself may read the login server and world APIs from JavaScript
+map $http_origin $cors_origin {
+    default "";
+    "~^https?://${BASE_DOMAIN}(:[0-9]+)?$" $http_origin;
+}
+
+# The Website
+server {
+
+    listen 80;
+    server_name ${BASE_DOMAIN};
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    error_page 404 /404.html;
+
+    # Filenames are not content-hashed, so make every client revalidate on each
+    # load; unchanged files come back as a cheap 304 and a deploy is never stale
+    add_header Cache-Control "no-cache" always;
+
+    # Everything from the site itself; the client talks to the login server and realms on their subdomains
+    add_header Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' *.${BASE_DOMAIN}:* ws://*.${BASE_DOMAIN}:* wss://*.${BASE_DOMAIN}:*; frame-ancestors 'none'" always;
+    add_header X-Content-Type-Options "nosniff" always;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+}
+
+# The Login Server.
+server {
+
+    listen 80;
+    server_name login.${BASE_DOMAIN};
+
+    add_header Access-Control-Allow-Origin $cors_origin always;
+    add_header Access-Control-Allow-Headers "Content-Type" always;
+
+    location / {
+        proxy_pass http://login_server;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+}
+
+# The Eghyndor realm.
+server {
+
+    listen 80;
+    server_name eghyndor.${BASE_DOMAIN};
+
+    add_header Access-Control-Allow-Origin $cors_origin always;
+
+    # Gameserver
+    location / {
+        proxy_pass http://eghyndor_gameserver;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_read_timeout 3600s;
+    }
+
+    # API for the world
+    location /api/ {
+        proxy_pass http://eghyndor_api/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+}

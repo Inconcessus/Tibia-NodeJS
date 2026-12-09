@@ -1,0 +1,219 @@
+import { MONSTER } from "./definitions.js";
+
+import amazon from "./monsters/amazon.js";
+import ancientScarab from "./monsters/ancient-scarab.js";
+import badger from "./monsters/badger.js";
+import banshee from "./monsters/banshee.js";
+import bear from "./monsters/bear.js";
+import behemoth from "./monsters/behemoth.js";
+import beholder from "./monsters/beholder.js";
+import blackKnight from "./monsters/black-knight.js";
+import blackSheep from "./monsters/black-sheep.js";
+import blueDjinn from "./monsters/blue-djinn.js";
+import bonebeast from "./monsters/bonebeast.js";
+import bug from "./monsters/bug.js";
+import caveRat from "./monsters/cave-rat.js";
+import cobra from "./monsters/cobra.js";
+import cryptShambler from "./monsters/crypt-shambler.js";
+import cyclops from "./monsters/cyclops.js";
+import deer from "./monsters/deer.js";
+import demonSkeleton from "./monsters/demon-skeleton.js";
+import demon from "./monsters/demon.js";
+import dog from "./monsters/dog.js";
+import dragonLord from "./monsters/dragon-lord.js";
+import dragon from "./monsters/dragon.js";
+import dwarfGeomancer from "./monsters/dwarf-geomancer.js";
+import dwarfGuard from "./monsters/dwarf-guard.js";
+import dwarfSoldier from "./monsters/dwarf-soldier.js";
+import dwarf from "./monsters/dwarf.js";
+import efreet from "./monsters/efreet.js";
+import elderBeholder from "./monsters/elder-beholder.js";
+import elfArcanist from "./monsters/elf-arcanist.js";
+import elfScout from "./monsters/elf-scout.js";
+import elf from "./monsters/elf.js";
+import fireDevil from "./monsters/fire-devil.js";
+import fireElemental from "./monsters/fire-elemental.js";
+import frostTroll from "./monsters/frost-troll.js";
+import gargoyle from "./monsters/gargoyle.js";
+import gazer from "./monsters/gazer.js";
+import ghost from "./monsters/ghost.js";
+import ghoul from "./monsters/ghoul.js";
+import giantSpider from "./monsters/giant-spider.js";
+import goblin from "./monsters/goblin.js";
+import greenDjinn from "./monsters/green-djinn.js";
+import hero from "./monsters/hero.js";
+import hunter from "./monsters/hunter.js";
+import hyaena from "./monsters/hyaena.js";
+import illusion from "./monsters/illusion.js";
+import larva from "./monsters/larva.js";
+import lich from "./monsters/lich.js";
+import lion from "./monsters/lion.js";
+import marid from "./monsters/marid.js";
+import minotaurArcher from "./monsters/minotaur-archer.js";
+import minotaurGuard from "./monsters/minotaur-guard.js";
+import minotaurMage from "./monsters/minotaur-mage.js";
+import minotaur from "./monsters/minotaur.js";
+import monk from "./monsters/monk.js";
+import mummy from "./monsters/mummy.js";
+import necromancer from "./monsters/necromancer.js";
+import orcBerserker from "./monsters/orc-berserker.js";
+import orcLeader from "./monsters/orc-leader.js";
+import orcRider from "./monsters/orc-rider.js";
+import orcShaman from "./monsters/orc-shaman.js";
+import orcSpearman from "./monsters/orc-spearman.js";
+import orcWarlord from "./monsters/orc-warlord.js";
+import orcWarrior from "./monsters/orc-warrior.js";
+import orc from "./monsters/orc.js";
+import pig from "./monsters/pig.js";
+import poisonSpider from "./monsters/poison-spider.js";
+import polarBear from "./monsters/polar-bear.js";
+import priestess from "./monsters/priestess.js";
+import rabbit from "./monsters/rabbit.js";
+import rat from "./monsters/rat.js";
+import rotworm from "./monsters/rotworm.js";
+import scarab from "./monsters/scarab.js";
+import scorpion from "./monsters/scorpion.js";
+import sheep from "./monsters/sheep.js";
+import skeleton from "./monsters/skeleton.js";
+import skunk from "./monsters/skunk.js";
+import slime from "./monsters/slime.js";
+import snake from "./monsters/snake.js";
+import spider from "./monsters/spider.js";
+import stalker from "./monsters/stalker.js";
+import stoneGolem from "./monsters/stone-golem.js";
+import swampTroll from "./monsters/swamp-troll.js";
+import troll from "./monsters/troll.js";
+import valkyrie from "./monsters/valkyrie.js";
+import vampire from "./monsters/vampire.js";
+import warWolf from "./monsters/war-wolf.js";
+import warlock from "./monsters/warlock.js";
+import wasp from "./monsters/wasp.js";
+import wildWarrior from "./monsters/wild-warrior.js";
+import winterWolf from "./monsters/winter-wolf.js";
+import witch from "./monsters/witch.js";
+import wolf from "./monsters/wolf.js";
+import yeti from "./monsters/yeti.js";
+import mahrdis from "./monsters/mahrdis.js";
+import morguthis from "./monsters/morguthis.js";
+import rahemos from "./monsters/rahemos.js";
+import thalas from "./monsters/thalas.js";
+import vashresamun from "./monsters/vashresamun.js";
+import dipthrah from "./monsters/dipthrah.js";
+import omruc from "./monsters/omruc.js";
+import ashmunrah from "./monsters/ashmunrah.js";
+import magicthrower from "./monsters/magicthrower.js";
+import plaguethrower from "./monsters/plaguethrower.js";
+import flamethrower from "./monsters/flamethrower.js";
+import shredderthrower from "./monsters/shredderthrower.js";
+import deathslicer from "./monsters/deathslicer.js";
+import orshabaal from "./monsters/orshabaal.js";
+
+export default new Map([
+  [ MONSTER.AMAZON, amazon ],
+  [ MONSTER.ANCIENT_SCARAB, ancientScarab ],
+  [ MONSTER.BADGER, badger ],
+  [ MONSTER.BANSHEE, banshee ],
+  [ MONSTER.BEAR, bear ],
+  [ MONSTER.BEHEMOTH, behemoth ],
+  [ MONSTER.BEHOLDER, beholder ],
+  [ MONSTER.BLACK_KNIGHT, blackKnight ],
+  [ MONSTER.BLACK_SHEEP, blackSheep ],
+  [ MONSTER.BLUE_DJINN, blueDjinn ],
+  [ MONSTER.BONEBEAST, bonebeast ],
+  [ MONSTER.BUG, bug ],
+  [ MONSTER.CAVE_RAT, caveRat ],
+  [ MONSTER.COBRA, cobra ],
+  [ MONSTER.CRYPT_SHAMBLER, cryptShambler ],
+  [ MONSTER.CYCLOPS, cyclops ],
+  [ MONSTER.DEER, deer ],
+  [ MONSTER.DEMON_SKELETON, demonSkeleton ],
+  [ MONSTER.DEMON, demon ],
+  [ MONSTER.DOG, dog ],
+  [ MONSTER.DRAGON_LORD, dragonLord ],
+  [ MONSTER.DRAGON, dragon ],
+  [ MONSTER.DWARF_GEOMANCER, dwarfGeomancer ],
+  [ MONSTER.DWARF_GUARD, dwarfGuard ],
+  [ MONSTER.DWARF_SOLDIER, dwarfSoldier ],
+  [ MONSTER.DWARF, dwarf ],
+  [ MONSTER.EFREET, efreet ],
+  [ MONSTER.ELDER_BEHOLDER, elderBeholder ],
+  [ MONSTER.ELF_ARCANIST, elfArcanist ],
+  [ MONSTER.ELF_SCOUT, elfScout ],
+  [ MONSTER.ELF, elf ],
+  [ MONSTER.FIRE_DEVIL, fireDevil ],
+  [ MONSTER.FIRE_ELEMENTAL, fireElemental ],
+  [ MONSTER.FROST_TROLL, frostTroll ],
+  [ MONSTER.GARGOYLE, gargoyle ],
+  [ MONSTER.GAZER, gazer ],
+  [ MONSTER.GHOST, ghost ],
+  [ MONSTER.GHOUL, ghoul ],
+  [ MONSTER.GIANT_SPIDER, giantSpider ],
+  [ MONSTER.GOBLIN, goblin ],
+  [ MONSTER.GREEN_DJINN, greenDjinn ],
+  [ MONSTER.HERO, hero ],
+  [ MONSTER.HUNTER, hunter ],
+  [ MONSTER.HYAENA, hyaena ],
+  [ MONSTER.LARVA, larva ],
+  [ MONSTER.LICH, lich ],
+  [ MONSTER.LION, lion ],
+  [ MONSTER.MARID, marid ],
+  [ MONSTER.MINOTAUR_ARCHER, minotaurArcher ],
+  [ MONSTER.MINOTAUR_GUARD, minotaurGuard ],
+  [ MONSTER.MINOTAUR_MAGE, minotaurMage ],
+  [ MONSTER.MINOTAUR, minotaur ],
+  [ MONSTER.MONK, monk ],
+  [ MONSTER.MUMMY, mummy ],
+  [ MONSTER.NECROMANCER, necromancer ],
+  [ MONSTER.ORC_BERSERKER, orcBerserker ],
+  [ MONSTER.ORC_LEADER, orcLeader ],
+  [ MONSTER.ORC_RIDER, orcRider ],
+  [ MONSTER.ORC_SHAMAN, orcShaman ],
+  [ MONSTER.ORC_SPEARMAN, orcSpearman ],
+  [ MONSTER.ORC_WARLORD, orcWarlord ],
+  [ MONSTER.ORC_WARRIOR, orcWarrior ],
+  [ MONSTER.ORC, orc ],
+  [ MONSTER.PIG, pig ],
+  [ MONSTER.POISON_SPIDER, poisonSpider ],
+  [ MONSTER.POLAR_BEAR, polarBear ],
+  [ MONSTER.PRIESTESS, priestess ],
+  [ MONSTER.RABBIT, rabbit ],
+  [ MONSTER.RAT, rat ],
+  [ MONSTER.ROTWORM, rotworm ],
+  [ MONSTER.SCARAB, scarab ],
+  [ MONSTER.SCORPION, scorpion ],
+  [ MONSTER.SHEEP, sheep ],
+  [ MONSTER.SKELETON, skeleton ],
+  [ MONSTER.SKUNK, skunk ],
+  [ MONSTER.SLIME, slime ],
+  [ MONSTER.SNAKE, snake ],
+  [ MONSTER.SPIDER, spider ],
+  [ MONSTER.STALKER, stalker ],
+  [ MONSTER.STONE_GOLEM, stoneGolem ],
+  [ MONSTER.SWAMP_TROLL, swampTroll ],
+  [ MONSTER.TROLL, troll ],
+  [ MONSTER.VALKYRIE, valkyrie ],
+  [ MONSTER.VAMPIRE, vampire ],
+  [ MONSTER.WAR_WOLF, warWolf ],
+  [ MONSTER.WARLOCK, warlock ],
+  [ MONSTER.WASP, wasp ],
+  [ MONSTER.WILD_WARRIOR, wildWarrior ],
+  [ MONSTER.WINTER_WOLF, winterWolf ],
+  [ MONSTER.WITCH, witch ],
+  [ MONSTER.WOLF, wolf ],
+  [ MONSTER.YETI, yeti ],
+  [ MONSTER.MAHRDIS, mahrdis ],
+  [ MONSTER.MORGUTHIS, morguthis ],
+  [ MONSTER.RAHEMOS, rahemos ],
+  [ MONSTER.THALAS, thalas ],
+  [ MONSTER.VASHRESAMUN, vashresamun ],
+  [ MONSTER.DIPTHRAH, dipthrah ],
+  [ MONSTER.OMRUC, omruc ],
+  [ MONSTER.ASHMUNRAH, ashmunrah ],
+  [ MONSTER.MAGICTHROWER, magicthrower ],
+  [ MONSTER.DEATHSLICER, deathslicer ],
+  [ MONSTER.PLAGUETHROWER, plaguethrower ],
+  [ MONSTER.FLAMETHROWER, flamethrower ],
+  [ MONSTER.SHREDDERTHROWER, shredderthrower ],
+  [ MONSTER.ILLUSION, illusion ],
+  [ MONSTER.ORSHABAAL, orshabaal ]
+]);

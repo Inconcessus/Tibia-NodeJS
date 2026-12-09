@@ -1,0 +1,444 @@
+{
+  "name": "Obi",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 39,
+      "body": 63,
+      "legs": 96,
+      "feet": 38
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2389,
+        "keywords": [
+          "spear",
+          "spears"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2384,
+        "keywords": [
+          "rapier",
+          "rapiers"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2385,
+        "keywords": [
+          "sabre",
+          "sabres"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2405,
+        "keywords": [
+          "sickle",
+          "sickles"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2380,
+        "keywords": [
+          "hand axe",
+          "hand axes"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2386,
+        "keywords": [
+          "axe",
+          "axes"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2406,
+        "keywords": [
+          "short sword",
+          "short swords"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2650,
+        "keywords": [
+          "jacket",
+          "jackets"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2651,
+        "keywords": [
+          "coat",
+          "coats"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2485,
+        "keywords": [
+          "doublet",
+          "doublets"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2467,
+        "keywords": [
+          "leather armor",
+          "leather armors"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2649,
+        "keywords": [
+          "leather legs"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2461,
+        "keywords": [
+          "leather helmet",
+          "leather helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2482,
+        "keywords": [
+          "studded helmet",
+          "studded helmets"
+        ],
+        "price": 63
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 52
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2526,
+        "keywords": [
+          "studded shield",
+          "studded shields"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 2
+      },
+      {
+        "id": 1987,
+        "keywords": [
+          "bag",
+          "bags"
+        ],
+        "price": 4
+      },
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 10
+      },
+      {
+        "id": 1988,
+        "keywords": [
+          "backpack",
+          "backpacks"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      }
+    ],
+    "sell": [
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2389,
+        "keywords": [
+          "spear",
+          "spears"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2380,
+        "keywords": [
+          "hand axe",
+          "hand axes"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2384,
+        "keywords": [
+          "rapier",
+          "rapiers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2386,
+        "keywords": [
+          "axe",
+          "axes"
+        ],
+        "price": 7
+      },
+      {
+        "id": 2388,
+        "keywords": [
+          "hatchet",
+          "hatchets"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2385,
+        "keywords": [
+          "sabre",
+          "sabres"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2376,
+        "keywords": [
+          "sword",
+          "swords"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2406,
+        "keywords": [
+          "short sword",
+          "short swords"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2485,
+        "keywords": [
+          "doublet",
+          "doublets"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2467,
+        "keywords": [
+          "leather armor",
+          "leather armors"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2461,
+        "keywords": [
+          "leather helmet",
+          "leather helmets"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2482,
+        "keywords": [
+          "studded helmet",
+          "studded helmets"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2526,
+        "keywords": [
+          "studded shield",
+          "studded shields"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2530,
+        "keywords": [
+          "copper shield",
+          "copper shields"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2643,
+        "keywords": [
+          "leather boots"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Only quality steel and wood used for my weapons!",
+      "Buy your weapons here!",
+      "Selling and buying all sorts of weapons, come and have a look!",
+      "Give those monsters a good whipping with my weapons!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

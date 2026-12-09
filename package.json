@@ -1,0 +1,27 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "benchmark": "node benchmark/random-walk.js",
+    "prestart": "node set-version.js",
+    "start": "node --env-file-if-exists=.env.gameserver engine.js",
+    "login": "node --env-file-if-exists=.env.login login.js",
+    "api": "node world-api.js",
+    "markers": "node generate-markers.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "imports": {
+    "#*": "./src/*",
+    "#config": "./config.json",
+    "#config-login": "./config-login.json",
+    "#worlds": "./realms.json",
+    "#data/*": "./data/740/*",
+    "#const/*": "./client/data/740/*"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "esbuild": "^0.28.2",
+    "ws": "^8.21.0"
+  }
+}

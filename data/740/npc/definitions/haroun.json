@@ -1,0 +1,207 @@
+{
+  "name": "Haroun",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 100,
+  "outfit": {
+    "id": 80,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2207,
+        "keywords": [
+          "sword ring",
+          "sword rings"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2208,
+        "keywords": [
+          "axe ring",
+          "axe rings"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2209,
+        "keywords": [
+          "club ring",
+          "club rings"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2197,
+        "keywords": [
+          "stone skin amulet",
+          "stone skin amulets"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2198,
+        "keywords": [
+          "elven amulet",
+          "elven amulets"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2199,
+        "keywords": [
+          "garlic necklace",
+          "garlic necklaces"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2172,
+        "keywords": [
+          "bronze amulet",
+          "bronze amulets"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2165,
+        "keywords": [
+          "stealth ring",
+          "stealth rings"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2166,
+        "keywords": [
+          "power ring",
+          "power rings"
+        ],
+        "price": 100
+      }
+    ],
+    "sell": [
+      {
+        "id": 2207,
+        "keywords": [
+          "sword ring",
+          "sword rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2208,
+        "keywords": [
+          "axe ring",
+          "axe rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2209,
+        "keywords": [
+          "club ring",
+          "club rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2197,
+        "keywords": [
+          "stone skin amulet",
+          "stone skin amulets"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2198,
+        "keywords": [
+          "elven amulet",
+          "elven amulets"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2199,
+        "keywords": [
+          "garlic necklace",
+          "garlic necklaces"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2172,
+        "keywords": [
+          "bronze amulet",
+          "bronze amulets"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2165,
+        "keywords": [
+          "stealth ring",
+          "stealth rings"
+        ],
+        "price": 200
+      },
+      {
+        "id": 2166,
+        "keywords": [
+          "power ring",
+          "power rings"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2178,
+        "keywords": [
+          "mind stone",
+          "mind stones"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2177,
+        "keywords": [
+          "life crystal",
+          "life crystals"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2176,
+        "keywords": [
+          "orb",
+          "orbs"
+        ],
+        "price": 750
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings",
+      "djanni'hah"
+    ]
+  }
+}

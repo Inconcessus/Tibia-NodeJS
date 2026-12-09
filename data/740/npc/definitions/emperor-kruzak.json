@@ -1,0 +1,43 @@
+{
+  "name": "Emperor Kruzak",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "mana": 0,
+  "manaMax": 0,
+  "attack": 1,
+  "attackSlowness": 40,
+  "defense": 5,
+  "speed": 88,
+  "outfit": {
+    "id": 66,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Worthy adventurers may ask me for a promotion!",
+      "Promotion is earned through experience and service.",
+      "Kazordoon honours the proven."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello emperor",
+      "hail emperor",
+      "salutations emperor"
+    ]
+  }
+}

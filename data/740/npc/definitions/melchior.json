@@ -1,0 +1,32 @@
+{
+  "name": "Melchior",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 110,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 0,
+      "body": 25,
+      "legs": 59,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 60
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings"
+    ]
+  }
+}

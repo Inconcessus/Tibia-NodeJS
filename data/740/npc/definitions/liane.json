@@ -1,0 +1,38 @@
+{
+  "name": "Liane",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 77,
+      "body": 60,
+      "legs": 79,
+      "feet": 114
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Welcome to the post office!",
+      "Hey, send a letter to your friend now and then. Keep in touch, you know.",
+      "If you need help with letters or parcels, just ask me. I can explain everything.",
+      "No, no, no, there IS no parcel bug, I'm telling you!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

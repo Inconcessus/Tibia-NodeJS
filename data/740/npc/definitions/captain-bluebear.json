@@ -1,0 +1,35 @@
+{
+  "name": "Captain Bluebear",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 19,
+      "body": 69,
+      "legs": 107,
+      "feet": 50
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Passages to Carlin, Ab'Dendriel, Edron, and Venore."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

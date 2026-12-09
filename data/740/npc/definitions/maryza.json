@@ -1,0 +1,92 @@
+{
+  "name": "Maryza",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 88,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 60,
+      "body": 110,
+      "legs": 58,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2687,
+        "keywords": [
+          "cookie",
+          "cookies"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2690,
+        "keywords": [
+          "roll",
+          "rolls"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2691,
+        "keywords": [
+          "brown bread",
+          "brown breads"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "hello jimbin",
+      "hi jimbin"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello maryza",
+      "hi maryza"
+    ]
+  }
+}

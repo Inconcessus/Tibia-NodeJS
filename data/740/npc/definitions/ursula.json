@@ -1,0 +1,30 @@
+{
+  "name": "Ursula",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 96,
+  "outfit": {
+    "id": 54,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

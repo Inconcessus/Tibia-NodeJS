@@ -1,0 +1,30 @@
+{
+  "name": "Dagomir",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 0,
+      "body": 2,
+      "legs": 41,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

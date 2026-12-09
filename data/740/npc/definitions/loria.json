@@ -1,0 +1,33 @@
+{
+  "name": "Loria",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 96,
+      "body": 118,
+      "legs": 82,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 10
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello loria",
+      "hi loria"
+    ]
+  }
+}

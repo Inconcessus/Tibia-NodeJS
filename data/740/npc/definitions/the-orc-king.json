@@ -1,0 +1,37 @@
+{
+  "name": "The Orc King",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 102,
+  "outfit": {
+    "id": 19,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Harrrrk! You think you are strong now? You shall never escape my wrath! I am immortal!",
+      "Blubb.",
+      "Yes, flee this place, but you will never escape my revenge!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

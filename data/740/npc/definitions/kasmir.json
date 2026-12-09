@@ -1,0 +1,31 @@
+{
+  "name": "Kasmir",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 76,
+      "body": 0,
+      "legs": 38,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "my heart belongs to"
+    ]
+  }
+}

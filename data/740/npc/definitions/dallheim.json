@@ -1,0 +1,39 @@
+{
+  "name": "Dallheim",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 76,
+      "body": 38,
+      "legs": 76,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "The most dangerous monsters of Rookgaard are on the other side of this bridge.",
+      "Want to know what monsters are good for you at your level? Just ask me!",
+      "I'll crush all monsters who dare to attack our base.",
+      "Are you injured or poisoned? I can help you.",
+      "For Rookgaard! For Tibia!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

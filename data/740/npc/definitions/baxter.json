@@ -1,0 +1,51 @@
+{
+  "name": "Baxter",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 96,
+      "body": 29,
+      "legs": 29,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "sell": [
+      {
+        "id": 2813,
+        "keywords": [
+          "rat",
+          "dead rat",
+          "dead rats",
+          "rats"
+        ],
+        "price": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "The orcs are preparing for war!!!",
+      "People of Thais, bring honour to your king by fighting in the orc war!",
+      "Volunteer for the orc war!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

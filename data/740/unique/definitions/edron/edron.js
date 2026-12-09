@@ -1,0 +1,14 @@
+export { default as annihilatorQuest, leave as annihilatorExit } from "./annihilator-quest.js";
+export { default as behemothQuest } from "./behemoth-quest.js";
+export { default as orcCave } from "./orc-cave.js";
+export { default as orcsPoisonDaggerQuest } from "./orcs-poison-dagger-quest.js";
+export { default as demonHelmetQuest, enterWallTrigger as demonHelmetWallTrigger } from "./demon-helmet-quest.js";
+export { default as fireAxeQuest } from "./fire-axe-quest.js";
+export { default as goblinQuest } from "./goblin-quest.js";
+export { default as manaFluidQuest } from "./mana-fluid-quest.js";
+export { default as orcShamanQuest } from "./orc-shaman-quest.js";
+export { default as heroCave } from "./hero-cave.js";
+export * as hiddenRopeSpot from "./hidden-rope-spot.js";
+export { default as trollCaveQuest } from "./troll-cave-quest.js";
+export { vampireShieldQuest, warlockRoomBag } from "./vampire-shield-quest.js";
+export * as parchmentRoomQuest from "./parchment-room-quest.js";

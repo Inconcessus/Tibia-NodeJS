@@ -1,0 +1,69 @@
+{
+  "name": "Irea",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 64,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2456,
+        "keywords": [
+          "bow",
+          "bows"
+        ],
+        "price": 350
+      },
+      {
+        "id": 2455,
+        "keywords": [
+          "crossbow",
+          "crossbows"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2544,
+        "keywords": [
+          "arrow",
+          "arrows"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2543,
+        "keywords": [
+          "bolt",
+          "bolts"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "asha thrazi"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

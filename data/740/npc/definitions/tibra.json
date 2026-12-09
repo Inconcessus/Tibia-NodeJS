@@ -1,0 +1,34 @@
+{
+  "name": "Tibra",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 60,
+      "body": 92,
+      "legs": 90,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello tibra",
+      "hi tibra",
+      "my heart belongs to"
+    ]
+  }
+}

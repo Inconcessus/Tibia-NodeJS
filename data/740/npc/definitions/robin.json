@@ -1,0 +1,30 @@
+{
+  "name": "Robin",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 77,
+      "body": 118,
+      "legs": 118,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

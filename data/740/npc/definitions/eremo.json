@@ -1,0 +1,62 @@
+{
+  "name": "Eremo",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 96,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 0,
+      "body": 109,
+      "legs": 128,
+      "feet": 95
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2173,
+        "keywords": [
+          "amulet of loss"
+        ],
+        "price": 50000
+      },
+      {
+        "id": 2200,
+        "keywords": [
+          "protection amulet",
+          "protection amulets"
+        ],
+        "price": 700
+      }
+    ],
+    "sell": [
+      {
+        "id": 2196,
+        "keywords": [
+          "broken amulet",
+          "amulet of life",
+          "broken amulets"
+        ],
+        "price": 50000
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings"
+    ]
+  }
+}

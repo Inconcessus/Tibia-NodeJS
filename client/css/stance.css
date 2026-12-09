@@ -1,0 +1,57 @@
+.combat-stance {
+  display: flex;
+  /* Hold full height when the battle list overflows: otherwise the column flex shrinks it */
+  flex-shrink: 0;
+  margin: 2px 0 0 0;
+  border-radius: 2px;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.combat-stance button {
+  margin: 2px;
+  font-size: 14px;
+}
+
+.combat-stance button:first-child {
+  border-left: none;
+}
+
+.combat-stance button:hover {
+  opacity: 0.7;
+}
+
+.combat-stance button span {
+  filter: grayscale(100%);
+}
+
+/* The selected stance is highlighted with its own colour */
+.combat-stance button.active {
+  color: black;
+  font-weight: bold;
+}
+
+.combat-stance button[data-stance="0"].active {
+  background-color: #ff7f7f;
+  background-image: none;
+}
+
+.combat-stance button[data-stance="1"].active {
+  background-color: #ffff7f;
+  background-image: none;
+}
+
+.combat-stance button[data-stance="2"].active {
+  background-color: #9fff7f;
+  background-image: none;
+}
+
+/* The chase-opponent toggle sits beside the stance buttons, set apart by a small gap */
+.combat-stance button.chase-toggle {
+  margin-left: 8px;
+}
+
+.combat-stance button.chase-toggle.active {
+  background-color: #7fbfff;
+  background-image: none;
+}

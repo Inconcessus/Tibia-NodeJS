@@ -1,0 +1,31 @@
+{
+  "name": "Captain Greyhound",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 96,
+      "body": 113,
+      "legs": 95,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

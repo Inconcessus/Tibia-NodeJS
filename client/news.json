@@ -1,0 +1,39 @@
+{
+  "news": [
+    {
+      "date": "2026-11-19",
+      "tag": "Update",
+      "title": "BETA Server",
+      "body": "Temporary accounts are now available to help test server stability, identify bugs, and uncover potential issues. The experience rate is set to 10x and server save is at 10:00 CET.",
+      "show": true
+    },
+    {
+      "date": "2026-09-11",
+      "tag": "Update",
+      "title": "NPC markers on the minimap",
+      "body": "Banks, healers, magic shops, and traders now show as icons on the in-game minimap, each with a tooltip naming the NPC. Toggle them under Settings › Gameplay.",
+      "show": true
+    },
+    {
+      "date": "2026-09-07",
+      "tag": "Library",
+      "title": "Creatures and spells, catalogued",
+      "body": "The library now lists every monster and every player spell, with stats, looks, immunities, magic words, and mana costs. Find them under Library below.",
+      "show": true
+    },
+    {
+      "date": "2026-09-01",
+      "tag": "Update",
+      "title": "Highscore boards are live",
+      "body": "Per-skill highscores are back. Climb the ladder in experience, magic level, and every weapon skill, and see where you stand among the realm.",
+      "show": true
+    },
+    {
+      "date": "2026-08-24",
+      "tag": "Update",
+      "title": "Character pages and guild halls",
+      "body": "Every character now has a public profile, guilds have their own listings, and guild halls show the guild that owns them. Browse them from any realm.",
+      "show": false
+    }
+  ]
+}

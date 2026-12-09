@@ -1,0 +1,31 @@
+{
+  "name": "Svenson",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 77,
+      "body": 113,
+      "legs": 68,
+      "feet": 67
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

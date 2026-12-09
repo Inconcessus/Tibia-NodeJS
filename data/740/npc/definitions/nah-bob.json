@@ -1,0 +1,246 @@
+{
+  "name": "Nah'Bob",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 120,
+  "outfit": {
+    "id": 80,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2383,
+        "keywords": [
+          "spike sword",
+          "spike swords"
+        ],
+        "price": 8000
+      },
+      {
+        "id": 2391,
+        "keywords": [
+          "war hammer",
+          "war hammers"
+        ],
+        "price": 10000
+      },
+      {
+        "id": 2425,
+        "keywords": [
+          "obsidian lance",
+          "obsidian lances"
+        ],
+        "price": 3000
+      },
+      {
+        "id": 2518,
+        "keywords": [
+          "beholder shield",
+          "beholder shields"
+        ],
+        "price": 7000
+      },
+      {
+        "id": 2486,
+        "keywords": [
+          "noble armor",
+          "noble armors"
+        ],
+        "price": 8000
+      }
+    ],
+    "sell": [
+      {
+        "id": 2383,
+        "keywords": [
+          "spike sword",
+          "spike swords"
+        ],
+        "price": 1000
+      },
+      {
+        "id": 2392,
+        "keywords": [
+          "fire sword",
+          "fire swords"
+        ],
+        "price": 4000
+      },
+      {
+        "id": 2391,
+        "keywords": [
+          "war hammer",
+          "war hammers"
+        ],
+        "price": 1200
+      },
+      {
+        "id": 2396,
+        "keywords": [
+          "ice rapier",
+          "ice rapiers"
+        ],
+        "price": 1000
+      },
+      {
+        "id": 2413,
+        "keywords": [
+          "broad sword",
+          "broad swords"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2414,
+        "keywords": [
+          "dragon lance",
+          "dragon lances"
+        ],
+        "price": 9000
+      },
+      {
+        "id": 2425,
+        "keywords": [
+          "obsidian lance",
+          "obsidian lances"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2432,
+        "keywords": [
+          "fire axe",
+          "fire axes"
+        ],
+        "price": 8000
+      },
+      {
+        "id": 2515,
+        "keywords": [
+          "guardian shield",
+          "guardian shields"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2516,
+        "keywords": [
+          "dragon shield",
+          "dragon shields"
+        ],
+        "price": 4000
+      },
+      {
+        "id": 2518,
+        "keywords": [
+          "beholder shield",
+          "beholder shields"
+        ],
+        "price": 1200
+      },
+      {
+        "id": 2519,
+        "keywords": [
+          "crown shield",
+          "crown shields"
+        ],
+        "price": 8000
+      },
+      {
+        "id": 2539,
+        "keywords": [
+          "phoenix shield",
+          "phoenix shields"
+        ],
+        "price": 16000
+      },
+      {
+        "id": 2486,
+        "keywords": [
+          "noble armor",
+          "noble armors"
+        ],
+        "price": 900
+      },
+      {
+        "id": 2487,
+        "keywords": [
+          "crown armor",
+          "crown armors"
+        ],
+        "price": 12000
+      },
+      {
+        "id": 2488,
+        "keywords": [
+          "crown legs"
+        ],
+        "price": 12000
+      },
+      {
+        "id": 2491,
+        "keywords": [
+          "crown helmet",
+          "crown helmets"
+        ],
+        "price": 2500
+      },
+      {
+        "id": 2497,
+        "keywords": [
+          "crusader helmet",
+          "crusader helmets"
+        ],
+        "price": 6000
+      },
+      {
+        "id": 2498,
+        "keywords": [
+          "royal helmet",
+          "royal helmets"
+        ],
+        "price": 30000
+      },
+      {
+        "id": 2656,
+        "keywords": [
+          "blue robe",
+          "blue robes"
+        ],
+        "price": 10000
+      },
+      {
+        "id": 2195,
+        "keywords": [
+          "boots of haste",
+          "boots of hastes"
+        ],
+        "price": 30000
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings",
+      "djanni'hah"
+    ]
+  }
+}

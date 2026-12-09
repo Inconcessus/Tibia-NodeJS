@@ -1,0 +1,1988 @@
+{
+  "creatures": [
+    {
+      "id": 0,
+      "name": "Amazon",
+      "article": "an",
+      "outfit": {
+        "id": 137,
+        "details": {
+          "head": 113,
+          "body": 120,
+          "legs": 95,
+          "feet": 115
+        }
+      },
+      "description": "Amazons are communities of martial women who have erected some hideouts in the swamps in the east of Tibia. They attack every intruder of their sphere vigorously and cut off the heads of their victims in order to keep them as some kind of trophies. They are not only quite strong in close combat but are also able to throw knives with deadly precision.\n\nAmazons have 110 hitpoints. It takes 390 mana to summon or convince these creatures.\n\nAmazons yield 60 experience points. They carry sabres, brown breads, gold coins, leather armors, daggers, skulls, and sometimes other items with them.",
+      "health": 110,
+      "experience": 60,
+      "speed": 172,
+      "attack": 16,
+      "defense": 11,
+      "armor": 11,
+      "fistFighting": 24,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 1,
+      "name": "Ancient Scarab",
+      "article": "an",
+      "outfit": {
+        "id": 79
+      },
+      "description": "The ancient scarab is ancient indeed - it is said that there are specimen that are aeons old. Rumours say that unless killed, a scarab will not die of old age but continue to grow and grow to enormous proportions. Their usual pace of movement is not impressively fast, but they are capable of doing sudden charges to catch their opponents off guard. Even more dangerous, their poison is strong enough to allow these creatures to emit large clouds of stinking death and mayhem around themselves. Ancient scarabs are said to be the keepers of mysterious secrets swallowed by the sands long time ago. So don't be surprised if some of them might display even more cunning tactics and devastating magic.\n\nAncient Scarabs have 1000 hitpoints. They are resistant against poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nAncient Scarabs yield 720 experience points. They carry gold coins, magic light wands, plate armors, and sometimes other items with them.",
+      "health": 1000,
+      "experience": 720,
+      "speed": 218,
+      "attack": 50,
+      "defense": 33,
+      "armor": 36,
+      "fistFighting": 80,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Badger",
+      "article": "a",
+      "outfit": {
+        "id": 105
+      },
+      "description": "These creatures are a common sight in Tibian forests and plains. Although they are usually quite shy, these animals are extremely territorial. Ready to attack any intruders regardless of their size, the badger can easily become a nasty surprise to the unsuspecting traveller.\n\nBadgers have 23 hitpoints. It takes 200 mana to summon or convince these creatures.\n\nBadgers yield 5 experience points. They carry meat with them.",
+      "health": 23,
+      "experience": 5,
+      "speed": 140,
+      "attack": 10,
+      "defense": 3,
+      "armor": 1,
+      "fistFighting": 17,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 5,
+      "name": "Banshee",
+      "article": "a",
+      "outfit": {
+        "id": 78
+      },
+      "description": "The Banshee is an undead creature of sheer terror. Legend has it she once was a mortal woman of great beauty who has killed herself over some long forgotten grievance. Death refused her sacrifice and sent her back, cursed and distorted. Now the banshee is a ghastly sight to behold. Her body is not ethereal like that of a ghost, but her burning gaze and the withering look of infinite pain in her face strike terror in every mortal's heart. Even worse than her fearsome looks, however, is her unworldly song. The banshee's wail is a melody of pure death which drains her unfortunate victims of all life and hope. Few mortals who have encountered a banshee have lived to tell the tale.\n\nBanshees have 1000 hitpoints. They are resistant against fire and poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nBanshees yield 900 experience points. They carry gold coins, simple dresses, dirty capes, candlesticks, and sometimes other items with them.",
+      "health": 1000,
+      "experience": 900,
+      "speed": 220,
+      "attack": 30,
+      "defense": 65,
+      "armor": 25,
+      "fistFighting": 45,
+      "immunities": [
+        "Poison",
+        "Life drain",
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Bear",
+      "article": "a",
+      "outfit": {
+        "id": 16
+      },
+      "description": "Bears live in the holes and forests of Tibia. They are pacific animals, but they can get quite aggressive when you enter their habitat. Their stroke can be very strong, but as bears are slow you should be able to flee. It is recommended to attack bears with distance fighting weapons.\n\nBears have 80 hitpoints. It takes 300 mana to summon or convince these creatures.\n\nBears yield 23 experience points. They carry meat and ham with them.",
+      "health": 80,
+      "experience": 23,
+      "speed": 156,
+      "attack": 17,
+      "defense": 6,
+      "armor": 6,
+      "fistFighting": 15,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 8,
+      "name": "Behemoth",
+      "article": "a",
+      "outfit": {
+        "id": 55
+      },
+      "description": "Behemoths are giant monsters that live in the ancient town deep below Edron. They look a bit like cross-breads of humans and bulls and even talk in human language, but nobody knows yet where they come from. Although they are of minor intelligence, they are very strong fighters and throw huge stones at their opponents. They are able to sense invisible creatures.\n\nBehemoths have 4000 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nBehemoths yield 2500 experience points. They carry amphoras, gold coins, double axes, crowbars, meat, and sometimes other items with them.",
+      "health": 4000,
+      "experience": 2500,
+      "speed": 340,
+      "attack": 75,
+      "defense": 65,
+      "armor": 50,
+      "fistFighting": 110,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Beholder",
+      "article": "a",
+      "outfit": {
+        "id": 17
+      },
+      "description": "Beholders are slimy monsters with several tentacles that live deep in the dungeons of Tibia. They attack at sight and use their magic powers to shoot missiles. Moreover, they summon skeletons which try to surround the victim. They can sense invisible adventures. You should try to kill the beholder first and then concentrate on the remaining skeletons. Magicians can use firebombs to hurt several opponents at once.\n\nBeholders have 260 hitpoints. They are resistant against poison. These creatures can neither be summoned nor convinced.\n\nBeholders yield 170 experience points. They carry gold coins and sometimes other items with them.",
+      "health": 260,
+      "experience": 170,
+      "speed": 150,
+      "attack": 12,
+      "defense": 20,
+      "armor": 5,
+      "fistFighting": 35,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Black Knight",
+      "article": "the",
+      "outfit": {
+        "id": 131,
+        "details": {
+          "head": 95,
+          "body": 95,
+          "legs": 95,
+          "feet": 95
+        }
+      },
+      "description": "Black Knights are deserted knights of the King's army. They live deep in the swamps of Tibia and attack every intruder of their sphere. Well equipped they are very strong in close combat and use their spears for distance fighting. Being experienced fighters they cannot be deceived by invisibility.\n\nBlack Knights have 1800 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced. In addition, they are able to sense invisible creatures.\n\nBlack Knights yield 1600 experience points. They carry brass legs, brown breads, gold coins, halberds, plate armors, ropes, spears, steel helmets, two handed swords, and sometimes other items with them.",
+      "health": 1800,
+      "experience": 1600,
+      "speed": 390,
+      "attack": 60,
+      "defense": 60,
+      "armor": 42,
+      "fistFighting": 88,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Blue Djinn",
+      "article": "a",
+      "outfit": {
+        "id": 80
+      },
+      "description": "Although the blue djinns are considered entities of goodness they tend to guard their secrets well from nosy explorers, diligently performing any task they accepted. Being highly magical creatures they are masters of illusion and transformation. Djinns are known for their spellcraft and fairytales commonly narrate about djinns granting people wishes. Magicians often mock this idea, arguing that only djinns bound by powerful magic and summonings would feel obliged to such duties. Be it as it may, recently arosen from a deep slumber most blue djinns encountered are the most weak of their kind anyway. Searching the world for the servants of evil and their eternal nemesis, the green djinns, they still pose a threat for all whom they suspect of being in leage with evil.\n\nBlue Djinns have 330 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nBlue Djinns yield 190 experience points. They carry gold coins, carrots, and sometimes other items with them.",
+      "health": 330,
+      "experience": 190,
+      "speed": 220,
+      "attack": 30,
+      "defense": 30,
+      "armor": 20,
+      "fistFighting": 50,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Bonebeast",
+      "article": "a",
+      "outfit": {
+        "id": 101
+      },
+      "description": "The result of an unspeakable ritual that mocks the holy secrets of creation, the bone beast is a harbinger of doom and pestilence. It is best described as a hideous conglomerate of bones and rotten flesh vaguely resembling a bull. Bone beasts are often created by some unscrupulous lich, and they mindlessly obey their master's orders no matter what they are. More often than not, these orders include impaling one or more hapless victims on one of the bone beast's massive horns.\n\nBonebeasts have 515 hitpoints. They are resistant against poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nBonebeasts yield 580 experience points. They carry gold coins, skulls, bones, big bones, and sometimes other items with them.",
+      "health": 515,
+      "experience": 580,
+      "speed": 218,
+      "attack": 47,
+      "defense": 45,
+      "armor": 40,
+      "fistFighting": 75,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Bug",
+      "article": "a",
+      "outfit": {
+        "id": 45
+      },
+      "description": "Bugs live in the forests of Tibia and are nourished mainly by carrion. However, they do not shrink back from killing other animals. When they crop up in packs, they can even become dangerous for badly equipped adventurers.\n\nBugs have 29 hitpoints. It takes 250 mana to summon or convince these creatures.\n\nBugs yield 18 experience points. They carry gold coins and sometimes other items with them.",
+      "health": 29,
+      "experience": 18,
+      "speed": 160,
+      "attack": 9,
+      "defense": 3,
+      "armor": 2,
+      "fistFighting": 23,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 21,
+      "name": "Cave Rat",
+      "article": "a",
+      "outfit": {
+        "id": 56
+      },
+      "description": "Cave Rats live in deep holes and in dungeons. As they are bigger and more vicious than normal rats, they can be quite dangerous for badly equipped adventurers, especially when they crop up in packs.\n\nCave Rats have 30 hitpoints. It takes 250 mana to summon or convince these creatures.\n\nCave Rats yield 10 experience points. They carry cheese, gold coins, and sometimes other items with them.",
+      "health": 30,
+      "experience": 10,
+      "speed": 150,
+      "attack": 8,
+      "defense": 4,
+      "armor": 1,
+      "fistFighting": 18,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 24,
+      "name": "Cobra",
+      "article": "a",
+      "outfit": {
+        "id": 81
+      },
+      "description": "The desert-creeping Cobra has become a symbol of assasination and venom throughout the world. Contrary to the slithery green snakes which dwell the swamps and in general prefer a moist surrounding, cobras have well adapted to the dry and hostile environment of the desert. The silent killers usually prey on smaller animals and even insects, digging their bodies into a sandy dune until they are almost not visible anymore to the unaware eye. As soon as a potential victim passes by, the cobra will perform a fast and surprising strike, injecting its highly dangerous poison into the prey. Usually only chasing for nurture, cobras can be easily provoked or irritated and might consider any encounter a threat, fearlessly attacking everything regardless of its size. Although the tales of the fatality of its poison and its toughness are wildly exaggerated, they still pose a significant treat to all unexpecting wanderes and explorers.\n\nCobras have 65 hitpoints. They are resistant against poison. It takes 275 mana to summon or convince these creatures.\n\nCobras yield 30 experience points. They carry nothing with them.",
+      "health": 65,
+      "experience": 30,
+      "speed": 120,
+      "attack": 15,
+      "defense": 6,
+      "armor": 1,
+      "fistFighting": 23,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Crypt Shambler",
+      "article": "a",
+      "outfit": {
+        "id": 100
+      },
+      "description": "For a long time it was believed that the crypt shambler was a mere myth, and even though today most scholars agree that this undead abomination exists, little else is known about it. A common theory holds that crypt shamblers are created from the bodies of lesser necromancers and death cultists who were turned into undead creatures while they were still alive! Although this theory remains unconfirmed, it would help to explain the burning rage that seems to be a common trait of all crypt shamblers. Whatever the truth, crypt shamblers are dangerous undead that far exceed many other undead in power and ferocity.\n\nCrypt Shamblers have 330 hitpoints. They are resistant against poison and cannot be paralyzed. It takes 580 mana to convince these creatures but they cannot be summoned.\n\nCrypt Shamblers yield 195 experience points. They carry gold coins, rotten meat, bones, and sometimes other items with them.",
+      "health": 330,
+      "experience": 195,
+      "speed": 140,
+      "attack": 39,
+      "defense": 25,
+      "armor": 30,
+      "fistFighting": 60,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Cyclops",
+      "article": "a",
+      "outfit": {
+        "id": 22
+      },
+      "description": "Cyclopses are a human-like race but with only one eye and minor intelligence. They even talk in a similar language. They live in holes where they prospect for gold and other metals. Be warned that they get very angry about adventurers entering their claim and try to slay the intruder using their incredible power.\n\nCyclopses have 260 hitpoints. It takes 490 mana to summon or convince these creatures.\n\nCyclopses yield 150 experience points. They carry gold coins, ham, meat, and sometimes other items with them.",
+      "health": 260,
+      "experience": 150,
+      "speed": 190,
+      "attack": 30,
+      "defense": 24,
+      "armor": 17,
+      "fistFighting": 50,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 30,
+      "name": "Deer",
+      "article": "a",
+      "outfit": {
+        "id": 31
+      },
+      "description": "Deer live in the forests and are nourished only by plants. They are absolutely peaceable and very shy. They provide a wealthy source of food, but you must be very quick or work in teams in order to hunt them down. Bows are effective weapons for that task. Deer have 25 hitpoints.\n\nIt takes 260 mana to summon or convince these creatures.\n\nDeer yield 0 experience points. They carry meat and ham with them.",
+      "health": 25,
+      "experience": 0,
+      "speed": 196,
+      "attack": 2,
+      "defense": 2,
+      "armor": 2,
+      "fistFighting": 10,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 32,
+      "name": "Demon",
+      "article": "a",
+      "outfit": {
+        "id": 35
+      },
+      "description": "The famous knight Apoc once wrote:\n\n\"Demons are the most malevolent, powerful, and dangerous creatures in Tibia. In addition to their awesome physical strength, they can also use powerful spells, such as fireballs and firefields. Especially dangerous is their gaze, which can produce beams of pure energy to annihilate their poor victims. Moreover, they drain mana off their victims, heal themself and summon fire elementals as their vassals. Of course you can't trick them with invisibility.\n\nFortunately, demons usually live in the deepest dungeons near hell but sometimes they appear also on the surface. When they do, they leave a track of death and destruction behind them. Nobody has ever been able to slay even one of these entities and only very few adventurers have survived an encounter with them.\"\n\nDemons have 8200 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nDemons yield 6000 experience points. They carry gold coins, small emeralds, double axes, fire mushrooms, and sometimes other items with them.",
+      "health": 8200,
+      "experience": 6000,
+      "speed": 240,
+      "attack": 80,
+      "defense": 65,
+      "armor": 40,
+      "fistFighting": 120,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Life drain",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Demon Skeleton",
+      "article": "a",
+      "outfit": {
+        "id": 37
+      },
+      "description": "Demon Skeletons are undead monsters that live in the deepest dungeons of Tibia. Nobody knows where these creatures come from. They are much stronger and faster than normal skeletons - from which they differ externally only by colour. Like them, they can drain life energy off their opponents.\n\nDemon Skeletons have 400 hitpoints. They are resistant against fire and poison and cannot be paralyzed. It takes 620 mana to summon or convince these creatures.\n\nDemon Skeletons yield 240 experience points. They carry torches, gold coins, throwing stars, and sometimes other items with them.",
+      "health": 400,
+      "experience": 240,
+      "speed": 180,
+      "attack": 45,
+      "defense": 35,
+      "armor": 25,
+      "fistFighting": 70,
+      "immunities": [
+        "Fire",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Dog",
+      "article": "a",
+      "outfit": {
+        "id": 32
+      },
+      "description": "Dogs can be found as pets or roaming the streets of the cities. They are absolutely peaceable and very affectionate. As they yield neither experience nor loot, killing them may be considered pure cruelty by animal-rights activists, and they might take revenge.\n\nDogs have 20 hitpoints. It takes 220 mana to summon or convince these creatures.\n\nDogs yield 0 experience points. They carry nothing with them.",
+      "health": 20,
+      "experience": 0,
+      "speed": 124,
+      "attack": 0,
+      "defense": 2,
+      "armor": 1,
+      "fistFighting": 0,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 35,
+      "name": "Dragon",
+      "article": "a",
+      "outfit": {
+        "id": 34
+      },
+      "description": "Dragons were among the first creatures of Tibia and once ruled the whole continent. Nowadays, there are only a few of them left, which live deep in the dungeons. Nevertheless, they are very powerful monsters and will strive for killing every intruder. Besides their immense strength, they shoot fireballs at their victims and spit fire. Moreover, they can heal themselves and sense invisible adventurers.\n\nDragons have 1000 hitpoints. They are resistant against fire and poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nDragons yield 700 experience points. They carry gold coins, short swords, maces, crossbows, steel shields, dragon ham, and sometimes other items with them.",
+      "health": 1000,
+      "experience": 700,
+      "speed": 170,
+      "attack": 42,
+      "defense": 38,
+      "armor": 25,
+      "fistFighting": 55,
+      "immunities": [
+        "Fire",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Dragon Lord",
+      "article": "a",
+      "outfit": {
+        "id": 39
+      },
+      "description": "Dragon Lords are the leaders of the dragons. They are even more powerful than normal dragons that can usually be found in their company. Like normal dragons, they can throw fireballs, spit fire, and heal themselves, but they can also throw great firebombs. And they can also sense invisible adventurers.\n\nDragon Lords have 1900 hitpoints. They are resistant against fire and poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nDragon Lords yield 2100 experience points. They carry gold coins, dragon ham, green mushrooms, and sometimes other items with them.",
+      "health": 1900,
+      "experience": 2100,
+      "speed": 200,
+      "attack": 55,
+      "defense": 48,
+      "armor": 32,
+      "fistFighting": 65,
+      "immunities": [
+        "Fire",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Dwarf",
+      "article": "a",
+      "outfit": {
+        "id": 69
+      },
+      "description": "Dwarfs are a very ancient human-like race. Once, they were famous all over Tibia for their craftsmanship, but since the War over the Creation they only hide in their fortresses beneath the mountains and have discontinued all contact with humans. They are very suspicious towards any intruder and will vigorously try to repel him from their realms.\n\nDwarfs have 90 hitpoints. They are resistant against poison. It takes 320 mana to summon or convince these creatures.\n\nDwarfs yield 45 experience points. They carry gold coins, axes, hatchets, copper shields, picks, leather legs, white mushrooms, and sometimes other items with them.",
+      "health": 90,
+      "experience": 45,
+      "speed": 170,
+      "attack": 14,
+      "defense": 14,
+      "armor": 8,
+      "fistFighting": 23,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Dwarf Geomancer",
+      "article": "a",
+      "outfit": {
+        "id": 66
+      },
+      "description": "It is a widespread misconception that dwarves dislike all kinds of magic. Dwarves worship the powers of the elements, and the most gifted among them have managed to master the raw forces of earth and fire. Like all others of their race, Geomancers are sturdy and strong, but instead of using the axe Dwarf geomancers call on the power of earth to smash their enemies, hurling balls of molten rock at whoever is opposing them. Even worse, earth also confers amazing healing powers on Dwarf geomancers, making them formidable enemies that are difficult to overcome.\n\nDwarf Geomancers have 380 hitpoints. They are resistant against fire and poison. These creatures can neither be summoned nor convinced. In addition, they are able to sense invisible creatures.\n\nDwarf Geomancers yield 245 experience points. They carry bags, blank runes, gold coins, leather boots, magic light wands, pears, studded legs, white mushrooms, and sometimes other items with them.",
+      "health": 380,
+      "experience": 245,
+      "speed": 200,
+      "attack": 30,
+      "defense": 35,
+      "armor": 15,
+      "fistFighting": 50,
+      "immunities": [
+        "Fire",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Dwarf Guard",
+      "article": "a",
+      "outfit": {
+        "id": 70
+      },
+      "description": "Dwarf Guards are a kind of militia among the dwarfs. They are very cunning and strong fighters and know the surroundings quite well. Their strategy is to lure small groups of intruders into traps that they have build using their astonishing craftsmanship. Their excellent awareness allows them to see invisibility.\n\nDwarf Guards have 245 hitpoints. They are resistant against poison. It takes 650 mana to summon or convince these creatures. In addition, they are able to sense invisible creatures.\n\nDwarf Guards yield 165 experience points. They carry gold coins, leather boots, scale armors, white mushrooms, and sometimes other items with them.",
+      "health": 245,
+      "experience": 165,
+      "speed": 206,
+      "attack": 39,
+      "defense": 37,
+      "armor": 15,
+      "fistFighting": 55,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Dwarf Soldier",
+      "article": "a",
+      "outfit": {
+        "id": 71
+      },
+      "description": "Dwarf Soldiers form the dwarfs' army. They are quite strong fighters and know how to make use of the complex terrain very well. Due to their shortness they can use passages through the mountains where nobody can follow them and attack with their crossbows from hiding-places where nobody expects them.\n\nDwarf Soldiers have 135 hitpoints. They are resistant against poison. It takes 360 mana to summon or convince these creatures.\n\nDwarf Soldiers yield 70 experience points. They carry gold coins, soldier helmets, bolts, shovels, white mushrooms, and sometimes other items with them.",
+      "health": 135,
+      "experience": 70,
+      "speed": 176,
+      "attack": 21,
+      "defense": 20,
+      "armor": 9,
+      "fistFighting": 42,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Efreet",
+      "article": "an",
+      "outfit": {
+        "id": 103
+      },
+      "description": "The Efreet are the merciless leaders of the green djinns. Surpassing their lesser brethren both in power and in cruelty, the Efreet are truly terrible opponents who love to use their awesome powers to spread havoc among their enemies or sometimes among their own kind. The disdain they feel towards all other sentient races is second only to the undying hatred they feel towards their blue-skinned relatives, the Marid.\n\nEfreets have 550 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nEfreets yield 300 experience points. They carry gold coins, heavy machetes, pears, small oil lamps, and sometimes other items with them.",
+      "health": 550,
+      "experience": 300,
+      "speed": 234,
+      "attack": 35,
+      "defense": 35,
+      "armor": 24,
+      "fistFighting": 55,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Elder Beholder",
+      "article": "an",
+      "outfit": {
+        "id": 108
+      },
+      "description": "Elder beholders are the masters of that necromantic race. They have grown enormously over times and outlived the usual lifespan of its kind by cheating death in some sinister way with its necromantic powers. Just like the size of this creature has enlarged also its evilness and power has done. Its magic outshines that of an ordinary beholder and its mastery of the necromantic arts has reached levels that had so far been unknown to beholders. It is them who spawn the dreaded gazers that grow into new beholders and ensure the existence of the race. It is them who lead the other species of their kind with an iron will and brutal suppression. And it is them who have accumulated knowledge about magic and especially necromancy that was never meant to be known by any creature, dead or alive.\n\nElder Beholders have 500 hitpoints. They are resistant against poison. These creatures can neither be summoned nor convinced.\n\nElder Beholders yield 280 experience points. They carry gold coins, longswords, morning stars, and sometimes other items with them.",
+      "health": 500,
+      "experience": 280,
+      "speed": 170,
+      "attack": 16,
+      "defense": 26,
+      "armor": 13,
+      "fistFighting": 45,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Elf",
+      "article": "an",
+      "outfit": {
+        "id": 62
+      },
+      "description": "Elves are a very ancient human-like race. They have a tall and beautiful figure. In former days they travelled all over Tibia, now they have retreated to an area in the north of Tibia where they live in dwellings made out of flourishing trees. Some of them are quite hospitable, but others are very suspicious towards any intruder and will try to repel him using their bows. Having a long history, the elves are very skilled in magic, and almost every elf knows some spells. In particular, they can sense other creatures using magic.\n\nElves have 100 hitpoints. It takes 320 mana to summon or convince these creatures.\n\nElves yield 42 experience points. They carry studded helmets, studded armors, brass shields, leather boots, red apples, and sometimes other items with them.",
+      "health": 100,
+      "experience": 42,
+      "speed": 190,
+      "attack": 12,
+      "defense": 12,
+      "armor": 6,
+      "fistFighting": 20,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 46,
+      "name": "Elf Arcanist",
+      "article": "an",
+      "outfit": {
+        "id": 63
+      },
+      "description": "Elf Arcanists are the military guides of the elves. They belong to the martial caste, the Kuridai, and all of them are very suspicious against any intruder. They are the strongest fighters among the elves, know to handle several distance fighting weapons, and are very skilled in magic. They can even heal themselves and detect invisible adventurers.\n\nElf Arcanists have 220 hitpoints. They are resistant against fire, poison, and energy. These creatures can neither be summoned nor convinced.\n\nElf Arcanists yield 175 experience points. They carry scrolls, candlesticks, blank runes, staffs, sandals, melons, breads, and sometimes other items with them.",
+      "health": 220,
+      "experience": 175,
+      "speed": 220,
+      "attack": 20,
+      "defense": 20,
+      "armor": 15,
+      "fistFighting": 25,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Elf Scout",
+      "article": "an",
+      "outfit": {
+        "id": 64
+      },
+      "description": "Elf Scouts are a kind of militia among the elves. They patrol the area around their dwellings and repel intruders. Due to their tall bodies, all elves are fast runners and can cover large distances. In close combat they are quite weak, but their distance fighting weapons are dreaded. Like all elves they can sense invisible creatures.\n\nElf Scouts have 160 hitpoints. It takes 360 mana to summon or convince these creatures.\n\nElf Scouts yield 75 experience points. They carry arrows, gold coins, grapes, poison arrows, sandals, studded armors, waterskins, and sometimes other items with them.",
+      "health": 160,
+      "experience": 75,
+      "speed": 220,
+      "attack": 18,
+      "defense": 18,
+      "armor": 7,
+      "fistFighting": 25,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 49,
+      "name": "Fire Devil",
+      "article": "a",
+      "outfit": {
+        "id": 40
+      },
+      "description": "Fire Devils are very ugly creatures that have been spotted in the deserts of Tibia. Nobody knows where these beings came from. Just like the devils from the myths, they carry a pitchfork with them and one of their feet is that of a goat. But are they real devils? However, their pungent gaze makes the experienced traveller shaken and their fireballs are quite dangerous.\n\nFire Devils have 200 hitpoints. They are resistant against fire. It takes 530 mana to summon or convince these creatures.\n\nFire Devils yield 110 experience points. They carry torches, blank runes, pitchforks, and sometimes other items with them.",
+      "health": 200,
+      "experience": 110,
+      "speed": 180,
+      "attack": 22,
+      "defense": 15,
+      "armor": 13,
+      "fistFighting": 30,
+      "immunities": [
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Burning"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Fire Elemental",
+      "article": "a",
+      "outfit": {
+        "id": 49
+      },
+      "description": "Fire Elementals are entities consisting only of fire. They have been spotted in the wake of demons, and nobody knows whether they are summoned by them or whether they are independent creatures rising out of fire. They are very dangerous fighters and create firefields or shoot fireballs at their opponents. Their magical nature enables them to sense invisible opponents.\n\nFire Elementals have 280 hitpoints. They are resistant against fire and cannot be paralyzed. It takes 690 mana to summon or convince these creatures.\n\nFire Elementals yield 220 experience points. They carry nothing with them.",
+      "health": 280,
+      "experience": 220,
+      "speed": 190,
+      "attack": 38,
+      "defense": 20,
+      "armor": 18,
+      "fistFighting": 38,
+      "immunities": [
+        "Fire",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Frost Troll",
+      "article": "a",
+      "outfit": {
+        "id": 53
+      },
+      "description": "Frost Trolls are a variety of normal trolls that live in the holes and dungeons of the ice islands in the north-west of Tibia. Like their cousins, they hunt animals and seek treasures. But they are a bit stronger than them and can be quite dangerous to inexperienced adventurers.\n\nFrost Trolls have 55 hitpoints. It takes 300 mana to summon or convince these creatures.\n\nFrost Trolls yield 23 experience points. They carry coats, fish, gold coins, rapiers, spears, wooden shields, and sometimes other items with them.",
+      "health": 55,
+      "experience": 23,
+      "speed": 140,
+      "attack": 11,
+      "defense": 9,
+      "armor": 7,
+      "fistFighting": 19,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 53,
+      "name": "Gargoyle",
+      "article": "a",
+      "outfit": {
+        "id": 95
+      },
+      "description": "Although gargoyles are a common sight all over Tibia, the origin of this remarkable species remains clouded in mystery. In fact, a reward offered by the great wizard Cyrius the Half-Bald to those who could solve the mystery was never claimed. However, one or two interesting facts have been discovered. It is widely agreed today that gargoyles prefer dark places, which is why they are typically found in dreary dungeons and other subterranean complexes. There they breed and hunt, using their uncanny ability to blend in with the stony surfaces of their lairs.\n\nGargoyles have 250 hitpoints. They are resistant against fire and poison. These creatures can neither be summoned nor convinced.\n\nGargoyles yield 150 experience points. They carry small stones, gold coins, meat, ham, and sometimes other items with them.",
+      "health": 250,
+      "experience": 150,
+      "speed": 200,
+      "attack": 24,
+      "defense": 30,
+      "armor": 26,
+      "fistFighting": 45,
+      "immunities": [
+        "Poison",
+        "Fire",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Gazer",
+      "article": "a",
+      "outfit": {
+        "id": 109
+      },
+      "description": "Gazers are the spawn of the beholders. Sometimes a beholder splits up a part of itself that functions like a slimy egg which evolves into a gazer at incredible speed. Right from its 'birth', the gazer owns some basic intelligence which it has been inherited by its parent beholder. Still it has only vague memories, and also no concrete knowledge but rather some instinct of an underdeveloped magic. It is said that elder beholders can spawn gazers even without producing an egg, but this offspring is usually flawed and dies rather quickly.\n\nGazers have 120 hitpoints. They are resistant against poison. These creatures can neither be summoned nor convinced.\n\nGazers yield 90 experience points. They carry gold coins and sometimes other items with them.",
+      "health": 120,
+      "experience": 90,
+      "speed": 140,
+      "attack": 9,
+      "defense": 15,
+      "armor": 4,
+      "fistFighting": 25,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Ghost",
+      "article": "a",
+      "outfit": {
+        "id": 48
+      },
+      "description": "Ghosts have been spotted in the haunted ruins of Drefia on Darama. Some people say that they are the souls of the former inhabitants, which died in that horrible disaster destroying the once beautiful city. Indeed they are supernatural in some way, as no physical weapon can hit them, and their shivering touch makes their opponents loose some vitality.\n\nGhosts have 150 hitpoints. They are resistant against poison and cannot be hit by physical weapons nor be paralyzed. These creatures can neither be summoned nor convinced.\n\nGhosts yield 120 experience points. They carry morning stars, sandals, shadow herbs, and sometimes other items with them.",
+      "health": 150,
+      "experience": 120,
+      "speed": 160,
+      "attack": 28,
+      "defense": 20,
+      "armor": 10,
+      "fistFighting": 45,
+      "immunities": [
+        "Physical",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Ghoul",
+      "article": "a",
+      "outfit": {
+        "id": 18
+      },
+      "description": "Ghouls are undead monsters that live in the holes and dungeons of Tibia. They are quite strong and extremely dangerous if they crop up in packs. Hiding in the darkness, they wait for uncautious adventurers. They can heal themselves and suck life energy out of their opponents.\n\nGhouls have 100 hitpoints. They are resistant against poison and cannot be paralyzed. It takes 450 mana to summon or convince these creatures.\n\nGhouls yield 85 experience points. They carry torches, gold coins, knives, brass helmets, and sometimes other items with them.",
+      "health": 100,
+      "experience": 85,
+      "speed": 144,
+      "attack": 26,
+      "defense": 17,
+      "armor": 8,
+      "fistFighting": 37,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Giant Spider",
+      "article": "a",
+      "outfit": {
+        "id": 38
+      },
+      "description": "Giant Spiders live in holes in the mountains of Tibia. They are among the most powerful monsters and are so fast that it is nearly impossible to flee. They can summon poison spiders and throw poison fields. Moreover, they can sense invisible adventurers.\n\nGiant Spiders have 1300 hitpoints. They are resistant against fire and poison. These creatures can neither be summoned nor convinced.\n\nGiant Spiders yield 900 experience points. They carry gold coins, plate armors, and sometimes other items with them.",
+      "health": 1300,
+      "experience": 900,
+      "speed": 240,
+      "attack": 65,
+      "defense": 40,
+      "armor": 30,
+      "fistFighting": 80,
+      "immunities": [
+        "Poison",
+        "Fire",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Goblin",
+      "article": "a",
+      "outfit": {
+        "id": 61
+      },
+      "description": "Goblins are a human-like race that lives in small tribes in the hills in the centre of Tibia. They are ugly and stinking creatures that mainly live on tubers and roots. They are weak but cunning fighters and use their slings to ambush and rob travellers.\n\nGoblins have 50 hitpoints. It takes 290 mana to summon or convince these creatures.\n\nGoblins yield 25 experience points. They carry small stones, gold coins, bones, daggers, leather helmets, small axes, fish, and sometimes other items with them.",
+      "health": 50,
+      "experience": 25,
+      "speed": 120,
+      "attack": 10,
+      "defense": 8,
+      "armor": 6,
+      "fistFighting": 15,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 59,
+      "name": "Green Djinn",
+      "article": "a",
+      "outfit": {
+        "id": 51
+      },
+      "description": "In ancient times the green djinns lost a great war against their blue brethren. Considered to be extinct, the last knowledge of these powerful beings turned into legends and legends became fairytales. Those who encountered one of the recently resurfaced self-proclaimed masters of evil can attest that they are reality indeed, and not a pleasant one. The magic-wielding enemies of all good embrace destruction enjoy causing pain. Although only inferior members of the green-skinned race have been sighted by now, they are enemies to beware of. Their magical tricks make them more than a match for unexpecting adventurers. Despising all living beings and everything which is beautiful, their especially passionate hatred is reserved for their blue-skinned relatives though, whom they regard as traitors to djinnkind.\n\nGreen Djinns have 330 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nGreen Djinns yield 190 experience points. They carry gold coins, grave flowers, cheese, and sometimes other items with them.",
+      "health": 330,
+      "experience": 190,
+      "speed": 220,
+      "attack": 30,
+      "defense": 30,
+      "armor": 20,
+      "fistFighting": 50,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Hero",
+      "article": "a",
+      "outfit": {
+        "id": 73
+      },
+      "description": "The heroes that prowl the isle of Edron were among the first explorers. Once brave knights and loyal to the king, too close contact with evil monsters or greed for treasures - nobody knows for sure - turned their hearts. Now, they attack every intruder of their sphere using their incredible strength or their dangerous bows. Of course, they can sense invisible opponents.\n\nHeroes have 1400 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nHeroes yield 1200 experience points. They carry scrolls, lyres, ropes, gold coins, bows, arrows, scarfs, meat, grapes, red roses, and sometimes other items with them.",
+      "health": 1400,
+      "experience": 1200,
+      "speed": 280,
+      "attack": 58,
+      "defense": 50,
+      "armor": 35,
+      "fistFighting": 80,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Hunter",
+      "article": "a",
+      "outfit": {
+        "id": 129,
+        "details": {
+          "head": 95,
+          "body": 116,
+          "legs": 120,
+          "feet": 115
+        }
+      },
+      "description": "Hunters are outlaws that dwell in the large forests of Tibia. They do not only hunt animals but also attack travellers and adventurers. Although they are not strong, they are very deadly due to their quickness and their bows.\n\nHunters have 150 hitpoints. It takes 530 mana to convince these creatures but they cannot be summoned.\n\nHunters yield 150 experience points. They carry bows, leather helmets, arrows, leather legs, oranges, rolls, and sometimes other items with them.",
+      "health": 150,
+      "experience": 150,
+      "speed": 210,
+      "attack": 13,
+      "defense": 10,
+      "armor": 8,
+      "fistFighting": 18,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 62,
+      "name": "Hyaena",
+      "article": "a",
+      "outfit": {
+        "id": 94
+      },
+      "description": "Long regarded only as a scavenger, the hyena is quite capable of bringing down prey as large as a deer. This strong, stocky beast is found in the daramanian deserts. Its jaws are powerful, in proportion to its size, and quite dangerous. Being truly the craven cowards they have often been depicted as, they are fast to abandon a fight and flee. They usualy hunt in packs, mostly at night. They chase their prey until it is exhausted, then the pack sets upon its victim and disembowels it. These noisy animals have several types of cries and bloodcurdling howls. They make a maniacal laughing sound when attacking which turns rapidly into a misable whimper if they suffered from too many counterattacks and see their lives endangered.\n\nHyaenas have 60 hitpoints. It takes 275 mana to summon or convince these creatures.\n\nHyaenas yield 20 experience points. They carry meat with them.",
+      "health": 60,
+      "experience": 20,
+      "speed": 196,
+      "attack": 11,
+      "defense": 5,
+      "armor": 1,
+      "fistFighting": 18,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 65,
+      "name": "Larva",
+      "article": "a",
+      "outfit": {
+        "id": 82
+      },
+      "description": "The larva of the daramanian desert scarab is a small, yet poisonous insect that usually avoids the sun and dwells only underground. Lacking the hard shells which protect older scarabs and moving rather slowly, they do not pose a too dangerous threat to a well armed warrior. However, in greater numbers they can bring down even a capable foe. Since they usually prefer to remain with their siblings, it is unfortunately not rare to encounter a pack of them at once.\n\nLarvas have 70 hitpoints. They are resistant against poison and cannot be paralyzed. It takes 355 mana to summon or convince these creatures.\n\nLarvas yield 44 experience points. They carry meat and gold coins with them.",
+      "health": 70,
+      "experience": 44,
+      "speed": 124,
+      "attack": 20,
+      "defense": 11,
+      "armor": 5,
+      "fistFighting": 30,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Lich",
+      "article": "a",
+      "outfit": {
+        "id": 99
+      },
+      "description": "To become a lich is the ultimate goal of all those who follow the dark path of necromancy, and there is no one among these lost souls who would not give his life gladly in exchange for the immortality and the frightful powers of these undead wizards. The lich are true masters of their kind who have learnt to harness the vilest powers of death and corruption, and they know how to channel these unholy energies onto their unfortunate victims with deadly precision. Worse, they typically control legions of lesser undead, so a single lich may be enough to bring whole cities to ruin. Thankfully, they are very rare and they often prefer to hide in old libraries and laboratories where they ceaselessly continue their wicked research.\n\nLiches have 880 hitpoints. They are resistant against fire and poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nLiches yield 900 experience points. They carry staffs, gold coins, spellbooks, dirty capes, and sometimes other items with them.",
+      "health": 880,
+      "experience": 900,
+      "speed": 210,
+      "attack": 40,
+      "defense": 60,
+      "armor": 50,
+      "fistFighting": 40,
+      "immunities": [
+        "Poison",
+        "Life drain",
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Lion",
+      "article": "a",
+      "outfit": {
+        "id": 41
+      },
+      "description": "Lions are beasts of prey that live in the deserts and savannahs of Tibia. They are very quick and try to hunt their victim down to kill it with a single bite. It is recommended to attack them with distance fighting weapons.\n\nLions have 80 hitpoints. It takes 320 mana to summon or convince these creatures.\n\nLions yield 30 experience points. They carry meat and ham with them.",
+      "health": 80,
+      "experience": 30,
+      "speed": 190,
+      "attack": 20,
+      "defense": 13,
+      "armor": 6,
+      "fistFighting": 32,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 71,
+      "name": "Marid",
+      "article": "a",
+      "outfit": {
+        "id": 104
+      },
+      "description": "The proud Marid are the strongest warriors among the noble race of the blue djinn. They possess amazing magical powers, and their prowess in battle is truly fearsome. However, their undeniable power as well as their race's natural tendency towards pride make them vulnerable to the temptations of vanity and arrogance. The Marid, being devout followers of the prophet Daraman's teachings, try to resist these temptations as well as they can, but it has happened before that a Marid strayed from the true path and succumbed to the corruption and the lowly desires that are hidden deep in the soul of every djinn. Beware of such fallen Marid, because they are no better than the Efreet, the Marids' green-skinned djinn cousins and arch-enemies.\n\nMarids have 550 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nMarids yield 300 experience points. They carry gold coins, heavy machetes, blueberries, small oil lamps, and sometimes other items with them.",
+      "health": 550,
+      "experience": 300,
+      "speed": 234,
+      "attack": 35,
+      "defense": 35,
+      "armor": 24,
+      "fistFighting": 55,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Minotaur",
+      "article": "a",
+      "outfit": {
+        "id": 25
+      },
+      "description": "Minotaurs are cross-breads of humans and bulls. They live in great caves where they even build proper towns. Furthermore, they arrange troops that repel every intruder from their empire. Minotaurs are average fighters, but organized as a military squad they can be quite dangerous.\n\nMinotaurs have 100 hitpoints. It takes 330 mana to summon or convince these creatures.\n\nMinotaurs yield 50 experience points. They carry gold coins, swords, maces, chain armors, plate shields, leather legs, meat, and sometimes other items with them.",
+      "health": 100,
+      "experience": 50,
+      "speed": 168,
+      "attack": 15,
+      "defense": 11,
+      "armor": 11,
+      "fistFighting": 25,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 73,
+      "name": "Minotaur Archer",
+      "article": "a",
+      "outfit": {
+        "id": 24
+      },
+      "description": "Minotaur Archers form the artillery of the minotaurs' army. Using their crossbows they shoot bolts at their enemies. Many adventurers have died in the hail of missiles. Usually, they are accompanied by other types of minotaurs.\n\nMinotaur Archers have 100 hitpoints. It takes 390 mana to summon or convince these creatures.\n\nMinotaur Archers yield 65 experience points. They carry gold coins, crossbows, bolts, meat, and sometimes other items with them.",
+      "health": 100,
+      "experience": 65,
+      "speed": 160,
+      "attack": 15,
+      "defense": 8,
+      "armor": 7,
+      "fistFighting": 20,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 74,
+      "name": "Minotaur Guard",
+      "article": "a",
+      "outfit": {
+        "id": 29
+      },
+      "description": "Minotaur Guards form the heavy troops of the minotaurs' army. They are tough shortrange fighters but vulnerable by distance fighting weapons. Watch out for archers that are casually placed in the second row behind them.\n\nMinotaur Guards have 185 hitpoints. It takes 550 mana to summon or convince these creatures.\n\nMinotaur Guards yield 160 experience points. They carry gold coins, hatchets, leather legs, meat, and sometimes other items with them.",
+      "health": 185,
+      "experience": 160,
+      "speed": 190,
+      "attack": 35,
+      "defense": 32,
+      "armor": 15,
+      "fistFighting": 50,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 75,
+      "name": "Minotaur Mage",
+      "article": "a",
+      "outfit": {
+        "id": 23
+      },
+      "description": "Minotaur Mages are the elite of the minotaurs' army. With their magic they support the other troops in a fight. They can create energy fields and shoot fireballs or magic missiles. Moreover, they can sense invisible adventurers. As they are weak shortrange fighters, guards will protect them while they operate from the second row.\n\nMinotaur Mages have 155 hitpoints. They are resistant against energy. These creatures can neither be summoned nor convinced.\n\nMinotaur Mages yield 150 experience points. They carry torches, gold coins, knives, leather helmets, leather legs, carrots, dead snakes, and sometimes other items with them.",
+      "health": 155,
+      "experience": 150,
+      "speed": 170,
+      "attack": 15,
+      "defense": 40,
+      "armor": 18,
+      "fistFighting": 18,
+      "immunities": [
+        "Energy"
+      ],
+      "conditionImmunities": [
+        "Energy"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Monk",
+      "article": "a",
+      "outfit": {
+        "id": 57
+      },
+      "description": "In ancient times, long before Edron has been re-discovered, some monks, followers of the evil god Zathroth, have founded a monastery in the dungeons deep below the surface. They are not well disposed towards the explorers that are now coming there, and will attack every intruder fiercely. They are skilled fist fighters and can heal themselves. Moreover they can see invisible opponents.\n\nMonks have 240 hitpoints. It takes 600 mana to summon these creatures but they cannot be convinced.\n\nMonks yield 200 experience points. They carry scrolls, bags, lamps, gold coins, staffs, breads, and sometimes other items with them.",
+      "health": 240,
+      "experience": 200,
+      "speed": 240,
+      "attack": 42,
+      "defense": 52,
+      "armor": 25,
+      "fistFighting": 55,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 79,
+      "name": "Mummy",
+      "article": "a",
+      "outfit": {
+        "id": 65
+      },
+      "description": "Mummies are undead monsters that can be found in the ancient pyramids and ruins in the north of Tibia. No one knows where they come from, but they guard the burial chambers and attack every adventurer trying to get the legendary treasures. Their scaring sight can paralyze the bravest fighters, and they try to drain life energy off their shocked victims. Be aware of their poisonous daggers, and note that they can even sense invisible opponents.\n\nMummies have 240 hitpoints. They are resistant against poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nMummies yield 150 experience points. They carry gold coins, magic light wands, and sometimes other items with them.",
+      "health": 240,
+      "experience": 150,
+      "speed": 150,
+      "attack": 32,
+      "defense": 23,
+      "armor": 14,
+      "fistFighting": 50,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Necromancer",
+      "article": "a",
+      "outfit": {
+        "id": 9
+      },
+      "description": "Necromancers are powerful magicians which pursue studies on undead creatures in the haunted ruins of Drefia on Darama. Nobody knows what they intend to use their perilous knowledge for and which dreadful secrets they already have discovered, but adventurers, who have managed to escape from their realm, report that they are able to summon several kinds of undead creatures like skeletons, ghouls, and mummies. They can heal themselves and they know how to drain life energy off their opponents. Although they are quite strong fighters, they prefer distance fighting, namely shooting magic missiles and letting their summoned servants fight for them. Invisible opponents are without a chance to escape their attacks.\n\nNecromancers have 580 hitpoints. They are resistant against poison. These creatures can neither be summoned nor convinced.\n\nNecromancers yield 580 experience points. They carry gold coins, short swords, scale armors, and sometimes other items with them.",
+      "health": 580,
+      "experience": 580,
+      "speed": 184,
+      "attack": 40,
+      "defense": 40,
+      "armor": 50,
+      "fistFighting": 30,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Orc",
+      "article": "an",
+      "outfit": {
+        "id": 5
+      },
+      "description": "Orcs are a very ancient race that once ruled the whole of Tibia. Later, they were expelled from the upper world by other races, and now they live in the dungeons of Tibia. They are human-like and very wily. Organized as paramilitary squads they can be quite dangerous.\n\nOrcs have 70 hitpoints. It takes 300 mana to summon or convince these creatures.\n\nOrcs yield 25 experience points. They carry studded armors, studded shields, meat, gold coins, and sometimes other items with them.",
+      "health": 70,
+      "experience": 25,
+      "speed": 150,
+      "attack": 13,
+      "defense": 8,
+      "armor": 4,
+      "fistFighting": 22,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 81,
+      "name": "Orc Berserker",
+      "article": "a",
+      "outfit": {
+        "id": 8
+      },
+      "description": "Orc Berserkers are the strongest fighters among the orcs. Their favourite tactic is the assault, where they can use their velocity and their halberds to kill their victim with a single stroke. Having survived their attack, watch out for other types of orcs that are usually in their company.\n\nOrc Berserkers have 210 hitpoints. They are resistant against poison. It takes 590 mana to summon or convince these creatures.\n\nOrc Berserkers yield 195 experience points. They carry gold coins, chain armors, chain helmets, ham, and sometimes other items with them.",
+      "health": 210,
+      "experience": 195,
+      "speed": 250,
+      "attack": 65,
+      "defense": 12,
+      "armor": 12,
+      "fistFighting": 50,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Orc Leader",
+      "article": "an",
+      "outfit": {
+        "id": 59
+      },
+      "description": "Orc Leaders are the commanders of the orcs' army. They are quite clever and know how to arrange the different troops - warriors, berserkers, spearmen, and shamans - to form powerful squads. They themselves are quite strong fighters that uses even throwing knives. Their skills enable them to sense invisible opponents.\n\nOrc Leaders have 450 hitpoints. They are resistant against fire. It takes 640 mana to summon or convince these creatures.\n\nOrc Leaders yield 270 experience points. They carry backpacks, gold coins, daggers, throwing knives, scimitars, plate shields, meat, fish, and sometimes other items with them.",
+      "health": 450,
+      "experience": 270,
+      "speed": 230,
+      "attack": 48,
+      "defense": 45,
+      "armor": 20,
+      "fistFighting": 52,
+      "immunities": [
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Burning"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Orc Rider",
+      "article": "an",
+      "outfit": {
+        "id": 4
+      },
+      "description": "Orc Riders are Orcish elite troops mounted on grim War Wolves. Their fearsome steeds make them fast and agile, while their heavy lances can deal impressive damage. Orc Rider patrols can mostly be found in the plains of Tibia where the terrain is ideal for mounted combat. It is very difficult to run way from a pack of Orc Riders once you have had the misfortune to meet them.\n\nOrc Riders have 180 hitpoints. It takes 490 mana to convince these creatures but they cannot be summoned.\n\nOrc Riders yield 110 experience points. They carry backpacks, gold coins, wolf tooth chains, orcish axes, studded helmets, meat, and sometimes other items with them.",
+      "health": 180,
+      "experience": 110,
+      "speed": 260,
+      "attack": 41,
+      "defense": 20,
+      "armor": 9,
+      "fistFighting": 48,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 84,
+      "name": "Orc Shaman",
+      "article": "an",
+      "outfit": {
+        "id": 6
+      },
+      "description": "Orc Shamans are the magicians among the orcs. They support the other troops during a fight. They can shoot fireballs and magic missiles. They even summon snakes to set them on their enemies. Moreover, they can heal themselves and sense invisible adventurers.\n\nOrc Shamans have 115 hitpoints. They are resistant against poison and energy. These creatures can neither be summoned nor convinced.\n\nOrc Shamans yield 110 experience points. They carry bags, spears, corncobs, gold coins, and sometimes other items with them.",
+      "health": 115,
+      "experience": 110,
+      "speed": 140,
+      "attack": 13,
+      "defense": 10,
+      "armor": 8,
+      "fistFighting": 20,
+      "immunities": [
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Energy"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Orc Spearman",
+      "article": "an",
+      "outfit": {
+        "id": 50
+      },
+      "description": "Orc Spearmen are the distance fighters among the orcs. Their spears are deadly weapons, but they are weak shortrange fighters. Usually, they are accompanied by other types of orcs, so that they can hide behind them and attack their enemies from the second row.\n\nOrc Spearmen have 105 hitpoints. It takes 310 mana to summon or convince these creatures.\n\nOrc Spearmen yield 38 experience points. They carry gold coins, spears, machetes, studded legs, meat, and sometimes other items with them.",
+      "health": 105,
+      "experience": 38,
+      "speed": 176,
+      "attack": 17,
+      "defense": 12,
+      "armor": 6,
+      "fistFighting": 19,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 86,
+      "name": "Orc Warlord",
+      "article": "an",
+      "outfit": {
+        "id": 2
+      },
+      "description": "Fiercer than the dreaded Orc Berserker and more powerful even than the mighty Orc Leader, the Orc Warlord is the true terror of all civilized races. Warlords are the strongest fighters of their race who have managed to rise to the highest ranks through treachery and murder. Even though they are extremely skilled fighters who can cut a man in two with a single stroke of their mighty blades, Orc Warlords prefer to use their superior speed and cunning to overcome their enemies. They avoid open combat whenever they can, sneaking up on unwary adventurers from behind or throwing their vicious Shuriken instead.\n\nOrc Warlords have 950 hitpoints. They are resistant against fire. These creatures can neither be summoned nor convinced.\n\nOrc Warlords yield 670 experience points. They carry gold coins, scimitars, throwing stars, orcish axes, brass legs, meat, fish, and sometimes other items with them.",
+      "health": 950,
+      "experience": 670,
+      "speed": 234,
+      "attack": 68,
+      "defense": 55,
+      "armor": 28,
+      "fistFighting": 72,
+      "immunities": [
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Burning"
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Orc Warrior",
+      "article": "an",
+      "outfit": {
+        "id": 7
+      },
+      "description": "Orc Warriors are the simple fighters among the orcs. They are weaker than berserkers, but using their sabres or daggers they can be quite dangerous in the small corridors of the dungeons. Watch out for other types of orcs - like spearmen or shamans - which might hide in the second row.\n\nOrc Warriors have 125 hitpoints. It takes 360 mana to summon or convince these creatures.\n\nOrc Warriors yield 50 experience points. They carry gold coins, sabres, wooden shields, meat, and sometimes other items with them.",
+      "health": 125,
+      "experience": 50,
+      "speed": 190,
+      "attack": 19,
+      "defense": 14,
+      "armor": 8,
+      "fistFighting": 42,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 91,
+      "name": "Pig",
+      "article": "a",
+      "outfit": {
+        "id": 60
+      },
+      "description": "Pigs are domestic animals which are kept by farmers. They stem from wild boars and have been raised by humans for a long time to gain meat. They are absolutely peaceable and eat or sleep the whole day. However, the farmers will be upset if you kill one of them.\n\nPigs have 25 hitpoints. It takes 255 mana to summon or convince these creatures.\n\nPigs yield 0 experience points. They carry meat with them.",
+      "health": 25,
+      "experience": 0,
+      "speed": 114,
+      "attack": 0,
+      "defense": 2,
+      "armor": 2,
+      "fistFighting": 10,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 92,
+      "name": "Poison Spider",
+      "article": "an",
+      "outfit": {
+        "id": 36
+      },
+      "description": "Poison Spiders live in the forests and dungeons of Tibia. They usually hunt small animals, but with their poisonous bite they can even kill animals that are bigger than them. Therefore, and as they always crop up in packs, they are quite dangerous for badly equipped adventurers.\n\nPoison Spiders have 26 hitpoints. They are resistant against poison. It takes 270 mana to summon or convince these creatures.\n\nPoison Spiders yield 22 experience points. They carry gold coins with them.",
+      "health": 26,
+      "experience": 22,
+      "speed": 160,
+      "attack": 12,
+      "defense": 6,
+      "armor": 2,
+      "fistFighting": 25,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Polar Bear",
+      "article": "a",
+      "outfit": {
+        "id": 42
+      },
+      "description": "Polar Bears live at the ice islands in the north-west of Tibia. They are nourished by fish and small animals. They are stronger and more aggressive than their brown cousins. Avoid their powerful stroke and attack them with distance fighting weapons.\n\nPolar Bears have 85 hitpoints. It takes 315 mana to summon or convince these creatures.\n\nPolar Bears yield 28 experience points. They carry meat and ham with them.",
+      "health": 85,
+      "experience": 28,
+      "speed": 156,
+      "attack": 18,
+      "defense": 10,
+      "armor": 7,
+      "fistFighting": 19,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 94,
+      "name": "Priestess",
+      "article": "a",
+      "outfit": {
+        "id": 58
+      },
+      "description": "Priestesses came to Edron together with the monks. They also are followers of the evil god Zathroth, but they roam the dungeons instead of having a home. Like the monks, they will fiercely attack every intruder into their holy realm. They are weak fighters, but have a lot of magic abilities. They shoot magic missiles at their enemies and drain mana off them, summon ghouls as reinforcements, and heal themselves.\n\nPriestesses have 390 hitpoints. They are resistant against fire, poison, and energy. These creatures can neither be summoned nor convinced.\n\nPriestesses yield 420 experience points. They carry bowls, daggers, goat grasses, sling herbs, and sometimes other items with them.",
+      "health": 390,
+      "experience": 420,
+      "speed": 170,
+      "attack": 20,
+      "defense": 50,
+      "armor": 30,
+      "fistFighting": 25,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy"
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Rabbit",
+      "article": "a",
+      "outfit": {
+        "id": 74
+      },
+      "description": "Rabbits live in the meadows and forests of Tibia, where they are nourished only by blades of grass. People often hunt these absolutely peaceable and very shy animals for their skins, from which tanners can make fine clothes. But you must be very quick in order to catch them.\n\nRabbits have 15 hitpoints. It takes 220 mana to summon or convince these creatures.\n\nRabbits yield 0 experience points. They carry carrots and meat with them.",
+      "health": 15,
+      "experience": 0,
+      "speed": 180,
+      "attack": 0,
+      "defense": 2,
+      "armor": 1,
+      "fistFighting": 0,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 96,
+      "name": "Rat",
+      "article": "a",
+      "outfit": {
+        "id": 21
+      },
+      "description": "Rats live in the sewers of each town, in holes, and in dungeons. Cropping up in masses they are a real plague, and the governments pay head money for dead rats. They are quite weak, but in packs they can be dangerous for badly equipped adventurers.\n\nRats have 20 hitpoints. It takes 200 mana to summon or convince these creatures.\n\nRats yield 5 experience points. They carry cheese and gold coins with them.",
+      "health": 20,
+      "experience": 5,
+      "speed": 134,
+      "attack": 7,
+      "defense": 3,
+      "armor": 1,
+      "fistFighting": 15,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 97,
+      "name": "Rotworm",
+      "article": "a",
+      "outfit": {
+        "id": 26
+      },
+      "description": "Rotworms are a very ancient race that lives in the dungeons of Tibia. They dig in the earth and wait for unconscious victims which they devour in one piece. Hidden in the earth they are unsusceptible for distance fighting weapons. In packs, they are quite dangerous even for experienced adventurers.\n\nRotworms have 65 hitpoints. It takes 305 mana to convince these creatures but they cannot be summoned.\n\nRotworms yield 40 experience points. They carry meat, ham, gold coins, and sometimes other items with them.",
+      "health": 65,
+      "experience": 40,
+      "speed": 116,
+      "attack": 18,
+      "defense": 11,
+      "armor": 8,
+      "fistFighting": 26,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 98,
+      "name": "Scarab",
+      "article": "a",
+      "outfit": {
+        "id": 83
+      },
+      "description": "The scarab is in general associated with buried secrets and wisdom, which made this beetle an important religious symbol for the city of Ankrahmun. Typically found in their underground lairs, they also inhabit sacred places such as temples or tombs. Scarabs protect their charge with ferocious intent. They will attack anyone who dares to intrude their area and will not relent until the threat is eliminated. Their shells are immensely hard and sometimes weapons might get caught in their chitinous armor. They are able to concentrate their poison in a deadly cloud of nauseating fumes that especially cover their retreat if overwhelmed.\n\nScarabs have 320 hitpoints. They are resistant against poison and cannot be paralyzed. It takes 395 mana to summon or convince these creatures.\n\nScarabs yield 120 experience points. They carry meat, gold coins, and sometimes other items with them.",
+      "health": 320,
+      "experience": 120,
+      "speed": 160,
+      "attack": 25,
+      "defense": 26,
+      "armor": 21,
+      "fistFighting": 42,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Scorpion",
+      "article": "a",
+      "outfit": {
+        "id": 43
+      },
+      "description": "Scorpions live in the swamps and deserts of Tibia. They usually hunt small animals but when they get excited they even attack humans. Their very poisonous sting penetrates even thick armor so that they can be a great threat when they attack surprisingly. As their defence is quite weak you should strive to do the first strike.\n\nScorpions have 45 hitpoints. They are resistant against poison. It takes 310 mana to summon or convince these creatures.\n\nScorpions yield 45 experience points. They carry nothing with them.",
+      "health": 45,
+      "experience": 45,
+      "speed": 150,
+      "attack": 21,
+      "defense": 5,
+      "armor": 14,
+      "fistFighting": 35,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Sheep",
+      "article": "a",
+      "outfit": {
+        "id": 14
+      },
+      "description": "Sheep are domestic animals which are kept by farmers and herdsmen. They have been raised by humans for a long time to gain meat and wool. They are absolutely peaceable and live as herds in sheepfolds or on pastures. However, the owners will be upset if you kill one of them. A Tibian saying states that there is a black sheep in every herd.\n\nSheep have 20 hitpoints. It takes 250 mana to summon or convince these creatures.\n\nSheep yield 0 experience points. They carry meat with them.",
+      "health": 20,
+      "experience": 0,
+      "speed": 116,
+      "attack": 0,
+      "defense": 2,
+      "armor": 1,
+      "fistFighting": 0,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 103,
+      "name": "Skeleton",
+      "article": "a",
+      "outfit": {
+        "id": 33
+      },
+      "description": "Skeletons are undead monsters that live in the dungeons of Tibia. It is rumoured that they are the bodies of dead adventurers that have been revived by some evil power. Cropping up in packs and occasionally accompanied by other undead creatures like ghouls, they are quite nasty opponents, particularly because they are able to drain life energy off their opponents.\n\nSkeletons have 50 hitpoints. They are resistant against poison. It takes 300 mana to summon or convince these creatures.\n\nSkeletons yield 35 experience points. They carry torches, bones, hatchets, maces, brass shields, gold coins, and sometimes other items with them.",
+      "health": 50,
+      "experience": 35,
+      "speed": 154,
+      "attack": 14,
+      "defense": 9,
+      "armor": 2,
+      "fistFighting": 18,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Skunk",
+      "article": "a",
+      "outfit": {
+        "id": 106
+      },
+      "description": "Legend has it there was once a race of mischievous black rodents who were close cousins of the squirrels. They loved to fool around and to tease others all day long. However, one day they went too far. Angered by one of their tricks, a powerful fairy cursed the whole race. From that fateful moment on, the skunks were marked with a white stripe and, more importantly, with an overwhelming stench that was unbearable to most creatures who live and breathe. However, it did not take the clever critters long to work out that they could use their nauseating stench as a weapon of self-defence. Today, these rodents are known as skunks, and few creatures dare to anger them because of their feared smell.\n\nSkunks have 20 hitpoints. It takes 200 mana to summon or convince these creatures.\n\nSkunks yield 3 experience points. They rarely carry items with them.",
+      "health": 20,
+      "experience": 3,
+      "speed": 136,
+      "attack": 4,
+      "defense": 5,
+      "armor": 1,
+      "fistFighting": 15,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 105,
+      "name": "Slime",
+      "article": "a",
+      "outfit": {
+        "id": 19
+      },
+      "description": "Slimes are not real creatures but very strange entities which occur in the dungeons of Tibia. They move by flowing rather than walking. Their favourite tactic is to enclose an enemy by separating and floating around him. Their attack is quite heavy, but their defence is weak. When they die, they leave a poison field behind.\n\nSlimes have 150 hitpoints. They are resistant against poison. These creatures can neither be summoned nor convinced.\n\nSlimes yield 160 experience points. They carry nothing with them.",
+      "health": 150,
+      "experience": 160,
+      "speed": 120,
+      "attack": 42,
+      "defense": 10,
+      "armor": 3,
+      "fistFighting": 22,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Snake",
+      "article": "a",
+      "outfit": {
+        "id": 28
+      },
+      "description": "Snakes live in the grasslands and forests of Tibia where they hunt small animals. Their tactic is to hide in the grass and pop up when a victim approaches. Relying on their poisonous bite they even attack humans when they feel cornered.\n\nSnakes have 15 hitpoints. They are resistant against poison. It takes 205 mana to summon or convince these creatures.\n\nSnakes yield 10 experience points. They carry nothing with them.",
+      "health": 15,
+      "experience": 10,
+      "speed": 120,
+      "attack": 5,
+      "defense": 1,
+      "armor": 0,
+      "fistFighting": 11,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Spider",
+      "article": "a",
+      "outfit": {
+        "id": 30
+      },
+      "description": "Spiders live in the forests and dungeons of Tibia. They usually hunt small animals, but do not shrink back from attacking animals that are bigger than them. When they crop up in packs, they can even become dangerous for badly equipped adventurers.\n\nSpiders have 20 hitpoints. It takes 210 mana to summon or convince these creatures.\n\nSpiders yield 12 experience points. They carry gold coins with them.",
+      "health": 20,
+      "experience": 12,
+      "speed": 152,
+      "attack": 7,
+      "defense": 2,
+      "armor": 2,
+      "fistFighting": 19,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 111,
+      "name": "Stalker",
+      "article": "a",
+      "outfit": {
+        "id": 128,
+        "details": {
+          "head": 97,
+          "body": 116,
+          "legs": 95,
+          "feet": 95
+        }
+      },
+      "description": "Stalkers are persons that are permanently invisible. They sneak up to their victim, and attack it suddenly. Some of these assassins have been spotted at Edron. They stab with their daggers and suck life energy out of their opponents, but if the first strike is not deadly, they are weak fighters.\n\nStalkers have 120 hitpoints. These creatures can neither be summoned nor convinced.\n\nStalkers yield 90 experience points. They carry gold coins, throwing knives, leather legs, and sometimes other items with them.",
+      "health": 120,
+      "experience": 90,
+      "speed": 240,
+      "attack": 30,
+      "defense": 20,
+      "armor": 14,
+      "fistFighting": 40,
+      "immunities": [
+        "Life drain"
+      ],
+      "conditionImmunities": []
+    },
+    {
+      "id": 112,
+      "name": "Stone Golem",
+      "article": "a",
+      "outfit": {
+        "id": 67
+      },
+      "description": "Stone Golems are kind of living rocks. All their limbs are out of stone, and they live on stones. They live in the dungeons of Edron, where they find their favourite food, granite with quartz. Normally, they are peaceful, but they can get very angry about adventurers trampling on their food and try to slay the intruder using their incredible power.\n\nStone Golems have 270 hitpoints. They are resistant against fire and poison and cannot be paralyzed. It takes 590 mana to summon or convince these creatures.\n\nStone Golems yield 160 experience points. They carry small stones, gold coins, and sometimes other items with them.",
+      "health": 270,
+      "experience": 160,
+      "speed": 180,
+      "attack": 38,
+      "defense": 25,
+      "armor": 30,
+      "fistFighting": 52,
+      "immunities": [
+        "Poison",
+        "Fire"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Swamp Troll",
+      "article": "a",
+      "outfit": {
+        "id": 76
+      },
+      "description": "Swamp Trolls are a variety of normal trolls that live in the swamps in the east of Tibia. Like the other tribes of trolls, they hunt animals and seek treasures. But they are a bit stronger and they soak their claws with the extracts of some poisonous herbs they collect in the swamps in order to envenom their opponents. So they can be quite dangerous to inexperienced adventurers.\n\nSwamp Trolls have 55 hitpoints. They are resistant against poison. It takes 320 mana to summon or convince these creatures.\n\nSwamp Trolls yield 25 experience points. They carry daggers, torches, leather boots, fish, gold coins, and sometimes other items with them.",
+      "health": 55,
+      "experience": 25,
+      "speed": 128,
+      "attack": 12,
+      "defense": 10,
+      "armor": 6,
+      "fistFighting": 20,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 117,
+      "name": "Troll",
+      "article": "a",
+      "outfit": {
+        "id": 15
+      },
+      "description": "Trolls are a human-like race that lives in small tribes in the holes and dungeons of Tibia. There they hunt animals and seek treasures over which they keep a jealous watch. They are weak and silly fighters, but as a squad they can become quite dangerous.\n\nTrolls have 50 hitpoints. It takes 290 mana to summon or convince these creatures.\n\nTrolls yield 20 experience points. They carry gold coins, hand axes, leather boots, leather helmets, meat, spears, wooden shields, and sometimes other items with them.",
+      "health": 50,
+      "experience": 20,
+      "speed": 126,
+      "attack": 10,
+      "defense": 8,
+      "armor": 6,
+      "fistFighting": 15,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 118,
+      "name": "Valkyrie",
+      "article": "a",
+      "outfit": {
+        "id": 139,
+        "details": {
+          "head": 113,
+          "body": 38,
+          "legs": 76,
+          "feet": 96
+        }
+      },
+      "description": "Valkyries are the upper caste of the amazons, communities of martial women living in the swamps in the east of Tibia. They are even stronger in close combat and use their spears skillfully for distance fighting. Every amazon who has proven her bravery by taking the skulls of thirteen opponents will be promoted to a valkyrie.\n\nValkyries have 190 hitpoints. It takes 450 mana to summon or convince these creatures.\n\nValkyries yield 85 experience points. They carry chain armors, meat, gold coins, daggers, spears, skulls, and sometimes other items with them.",
+      "health": 190,
+      "experience": 85,
+      "speed": 176,
+      "attack": 20,
+      "defense": 14,
+      "armor": 12,
+      "fistFighting": 35,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 119,
+      "name": "Vampire",
+      "article": "a",
+      "outfit": {
+        "id": 68
+      },
+      "description": "Vampires are undead creatures that live in the haunted ruins on Darama. They are very strong, and live on blood which they suck out of their victims. Dressed with long capes, which are black as night, they are hunting in the dungeons and, at night, even on the surface. Some people actually believe that they are able to fly, like bats which look like small vampires. Their scaring sight and their bloodcurdling cries have already paralyzed many brave adventurers.\n\nVampires have 450 hitpoints. They are resistant against poison and cannot be paralyzed. These creatures can neither be summoned nor convinced.\n\nVampires yield 290 experience points. They carry bowls, gold coins, skulls, katanas, grave flowers, and sometimes other items with them.",
+      "health": 450,
+      "experience": 290,
+      "speed": 220,
+      "attack": 42,
+      "defense": 38,
+      "armor": 27,
+      "fistFighting": 65,
+      "immunities": [
+        "Poison",
+        "Life drain"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "War Wolf",
+      "article": "a",
+      "outfit": {
+        "id": 3
+      },
+      "description": "War Wolves are a race of fearsome beasts bred by Orcs. They are much larger than their less dangerous cousins from which they evolved, reaching up to five feet in height, and in fact Orcs often use them as mounts to ride on. However, War Wolves are dangerous opponents in their own right, endowed with awesome strength and vicious, razor-sharp teeth that can cut through armour and flesh alike. Also, War Wolves haven proven to be so cunning in battle that some scholars believe these animals have acquired some kind of semi-intelligence. Of course these may only be rumours, but there can be no doubt that War Wolves hate all civilized races just as ardently as their masters do. A War Wolf will always fight to the death.\n\nWar Wolves have 140 hitpoints. It takes 420 mana to convince these creatures but they cannot be summoned.\n\nWar Wolves yield 55 experience points. They carry ham and meat with them.",
+      "health": 140,
+      "experience": 55,
+      "speed": 264,
+      "attack": 24,
+      "defense": 16,
+      "armor": 8,
+      "fistFighting": 39,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 121,
+      "name": "Warlock",
+      "article": "a",
+      "outfit": {
+        "id": 130,
+        "details": {
+          "head": 0,
+          "body": 52,
+          "legs": 128,
+          "feet": 95
+        }
+      },
+      "description": "Warlocks are among the most powerful magicians of Tibia, but they do their research not for the benefit of mankind but only for their own interests. Nobody, however, knows what their plans are, hiding deep in the dungeons of Tibia and attacking and killing every intruder of their sphere, so that hardly any information about them can permeate.\n\nOf course, warlocks know a lot of fighting spells. The can shoot fire and energy in various forms, summon stone golems as vassals, paralyze their victims and drain mana off them. Moreover, they know how to heal themselves and how to make themselves invisible. Finally they can detect all invisible opponents.\n\nWarlocks have 3200 hitpoints. They are resistant against fire, poison, and energy and cannot be paralyzed. These creatures can neither be summoned nor convinced. In addition, they are able to sense invisible creatures.\n\nWarlocks yield 4000 experience points. They carry breads, candlesticks, cherries, gold coins, inkwells, poison daggers, and sometimes other items with them.",
+      "health": 3200,
+      "experience": 4000,
+      "speed": 230,
+      "attack": 40,
+      "defense": 50,
+      "armor": 32,
+      "fistFighting": 50,
+      "immunities": [
+        "Fire",
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Burning",
+        "Energy",
+        "Paralyze"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Wasp",
+      "article": "a",
+      "outfit": {
+        "id": 44
+      },
+      "description": "Wasps are predacious insects that live in the grasslands and forests of Tibia. Using their poisonous sting they attack other animals. As they are very quick it is impossible to flee from them. If you hear their thrilling buzz it is too late to escape. As their defence is quite weak you should try to do the first strike.\n\nWasps have 35 hitpoints. They are resistant against poison. It takes 280 mana to summon or convince these creatures.\n\nWasps yield 24 experience points. They carry nothing with them.",
+      "health": 35,
+      "experience": 24,
+      "speed": 320,
+      "attack": 12,
+      "defense": 8,
+      "armor": 4,
+      "fistFighting": 23,
+      "immunities": [
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison"
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Wild Warrior",
+      "article": "a",
+      "outfit": {
+        "id": 131,
+        "details": {
+          "head": 38,
+          "body": 38,
+          "legs": 38,
+          "feet": 38
+        }
+      },
+      "description": "Wild Warriors are deserters of the Royal Army. Together with other criminals they have erected the so-called \"Outlaw Camp\". The king's power is too weak to reach this place, and so they feel quite safe from prosecution there. To keep up this state of lawlessness, they will attack every intruder vigorously. Equipped with heavy weapons and, due to their former training as soldiers well organized, they are quite powerful opponents.\n\nWild Warriors have 135 hitpoints. It takes 420 mana to summon or convince these creatures.\n\nWild Warriors yield 60 experience points. They carry gold coins, axes, maces, brass shields, leather legs, meat, and sometimes other items with them.",
+      "health": 135,
+      "experience": 60,
+      "speed": 190,
+      "attack": 16,
+      "defense": 18,
+      "armor": 9,
+      "fistFighting": 46,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 124,
+      "name": "Winter Wolf",
+      "article": "a",
+      "outfit": {
+        "id": 52
+      },
+      "description": "Winter Wolves are related to normal wolves, but they have a thicker, white coat and are a bit stronger. They live at the ice islands in the north-west of Tibia, where they hunt small animals. A single winter wolf is rather shy, but as a pride they can be quite dangerous. And when they are hungry they even attack humans.\n\nWinter Wolves have 30 hitpoints. It takes 260 mana to summon or convince these creatures.\n\nWinter Wolves yield 20 experience points. They carry meat with them.",
+      "health": 30,
+      "experience": 20,
+      "speed": 170,
+      "attack": 13,
+      "defense": 6,
+      "armor": 2,
+      "fistFighting": 21,
+      "immunities": [],
+      "conditionImmunities": []
+    },
+    {
+      "id": 125,
+      "name": "Witch",
+      "article": "a",
+      "outfit": {
+        "id": 54
+      },
+      "description": "Witches are magically skilled women that usually live deep in the forests and swamps of Tibia. There they collect herbs and other ingredients, e.g. parts of dead animals, from which they brew potions in their large iron cauldrons. Rumour has it that they can fly using their brooms. Most of them are quite malicious and short-tempered and attack adventurers by casting fireballs at them, even if they are invisible.\n\nWitches have 300 hitpoints. They are resistant against poison and energy. These creatures can neither be summoned nor convinced.\n\nWitches yield 120 experience points. They carry wolf tooth chains, gold coins, sickles, brooms, leather boots, coats, capes, cookies, cheese, and sometimes other items with them.",
+      "health": 300,
+      "experience": 120,
+      "speed": 204,
+      "attack": 18,
+      "defense": 12,
+      "armor": 8,
+      "fistFighting": 18,
+      "immunities": [
+        "Energy",
+        "Poison"
+      ],
+      "conditionImmunities": [
+        "Poison",
+        "Energy"
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Wolf",
+      "article": "a",
+      "outfit": {
+        "id": 27
+      },
+      "description": "Wolves are beasts of prey that live in the forests and mountains of Tibia. Combined in prides they hunt other animals. In grim winters they even come closer to towns to attack herds or humans. A single wolf is a weak and shy opponent, but as a pride they can be quite dangerous.\n\nWolves have 25 hitpoints. It takes 255 mana to summon or convince these creatures.\n\nWolves yield 18 experience points. They carry meat  with them.",
+      "health": 25,
+      "experience": 18,
+      "speed": 164,
+      "attack": 12,
+      "defense": 4,
+      "armor": 1,
+      "fistFighting": 19,
+      "immunities": [],
+      "conditionImmunities": []
+    }
+  ]
+}

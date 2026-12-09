@@ -1,0 +1,59 @@
+{
+  "name": "Digger",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 9,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "mana fluid",
+          "mana fluids"
+        ],
+        "price": 55,
+        "subtype": 7
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Selling potions for humans and poison for undead creatures."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Gamel",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 79,
+      "body": 132,
+      "legs": 115,
+      "feet": 116
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2401,
+        "keywords": [
+          "staff",
+          "staffs"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2410,
+        "keywords": [
+          "throwing knife",
+          "throwing kni",
+          "throwing knives"
+        ],
+        "price": 25
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Pssst!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

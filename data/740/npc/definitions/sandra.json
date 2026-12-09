@@ -1,0 +1,99 @@
+{
+  "name": "Sandra",
+  "sex": "female",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 94,
+  "outfit": {
+    "id": 137,
+    "details": {
+      "head": 115,
+      "body": 63,
+      "legs": 95,
+      "feet": 38
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "mana fluid",
+          "mana fluids"
+        ],
+        "price": 55,
+        "subtype": 7
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "slime",
+          "slimes"
+        ],
+        "price": 12,
+        "subtype": 4
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "blood",
+          "bloods"
+        ],
+        "price": 15,
+        "subtype": 2
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "urine",
+          "urines"
+        ],
+        "price": 10,
+        "subtype": 13
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "oil",
+          "oils"
+        ],
+        "price": 20,
+        "subtype": 11
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "water",
+          "waters"
+        ],
+        "price": 8,
+        "subtype": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

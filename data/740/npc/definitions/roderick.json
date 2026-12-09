@@ -1,0 +1,32 @@
+{
+  "name": "Roderick",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 38,
+      "body": 129,
+      "legs": 129,
+      "feet": 19
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

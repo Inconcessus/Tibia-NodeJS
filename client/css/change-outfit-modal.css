@@ -1,0 +1,88 @@
+/* CSS for the outfit modal */
+.change-outfit,
+.change-outfit-inner,
+#outfit-modal .outfit-canvas-wrapper,
+#outfit-modal .button-wrapper,
+.outfit-color-picker-wrapper .outfit-button-row {
+  display: flex;
+}
+
+.outfit-color-picker-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.change-outfit-inner {
+  flex-basis: 100%;
+  margin: 4px;
+  height: 24px;
+}
+
+.change-outfit-inner span {
+  display: flex;
+  flex: 1 1 auto;
+  background-image: var(--surface-control);
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.outfit-color-picker {
+  display: grid;
+  grid-template-columns: repeat(19, 12px);
+  gap: 1px;
+  height: 100%;
+  align-content: center;
+  justify-content: center;
+  margin: 4px;
+}
+
+.outfit-color-picker > button {
+  background-image: none;
+  margin: 0;
+  height: 12px;
+}
+
+#outfit-modal .outfit-canvas-wrapper {
+  position: relative;
+  flex: 0 0 auto;
+  justify-content: center;
+  align-items: center;
+  margin: 0 4px;
+  padding: 8px;
+  background-image: var(--surface-control);
+  border: 1px solid var(--border-color);
+}
+
+/* The preview is rendered at two tiles (64px) and upscaled for display */
+#outfit-example {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+#outfit-modal .button-wrapper {
+  position: absolute;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.outfit-color-picker-wrapper {
+  flex: 1 0 auto;
+  align-items: stretch;
+}
+
+.outfit-color-picker-wrapper .outfit-button-row {
+  gap: 4px;
+  justify-content: space-around;
+  padding: 4px;
+}
+
+/* Each part (head, body, legs, feet) is an equal-width radio choice */
+.section-choice {
+  flex: 1 1 0;
+  gap: 5px;
+  justify-content: center;
+  padding: 6px 4px;
+}

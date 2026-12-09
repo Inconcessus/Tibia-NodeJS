@@ -1,0 +1,38 @@
+{
+  "name": "Cipfried",
+  "sex": "male",
+  "health": 50,
+  "healthMax": 50,
+  "mana": 0,
+  "manaMax": 0,
+  "attack": 1,
+  "attackSlowness": 40,
+  "defense": 5,
+  "speed": 100,
+  "outfit": {
+    "id": 57,
+    "details": 0
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Feeling lost, my child? Ask me for hints or help!",
+      "Come to me if you need healing!",
+      "Welcome to the temple of Rookgaard!",
+      "Don't despair! Help is near!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

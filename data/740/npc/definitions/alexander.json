@@ -1,0 +1,84 @@
+{
+  "name": "Alexander",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 96,
+      "body": 63,
+      "legs": 71,
+      "feet": 97
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2260,
+        "keywords": [
+          "blank rune",
+          "blank runes"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2168,
+        "keywords": [
+          "life ring",
+          "life rings"
+        ],
+        "price": 900
+      },
+      {
+        "id": 2192,
+        "keywords": [
+          "crystal ball",
+          "crystal balls"
+        ],
+        "price": 530
+      }
+    ],
+    "sell": [
+      {
+        "id": 2177,
+        "keywords": [
+          "life crystal",
+          "life crystals"
+        ],
+        "price": 85
+      },
+      {
+        "id": 2178,
+        "keywords": [
+          "mind stone",
+          "mind stones"
+        ],
+        "price": 170
+      },
+      {
+        "id": 2192,
+        "keywords": [
+          "crystal ball",
+          "crystal balls"
+        ],
+        "price": 190
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

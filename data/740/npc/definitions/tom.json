@@ -1,0 +1,68 @@
+{
+  "name": "Tom",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 113,
+      "body": 115,
+      "legs": 58,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "sell": [
+      {
+        "id": 2813,
+        "keywords": [
+          "rat",
+          "dead rat",
+          "dead rats",
+          "rats"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2992,
+        "keywords": [
+          "rabbit",
+          "dead rabbit",
+          "dead rabbits",
+          "rabbits"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2826,
+        "keywords": [
+          "wolf",
+          "dead wolf",
+          "wolves"
+        ],
+        "price": 5
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Buying fresh corpses of rats, rabbits and wolves."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

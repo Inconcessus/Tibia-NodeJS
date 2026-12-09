@@ -1,0 +1,34 @@
+{
+  "name": "Barbara",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 78,
+      "body": 52,
+      "legs": 64,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello queen",
+      "hail queen",
+      "salutations queen"
+    ]
+  }
+}

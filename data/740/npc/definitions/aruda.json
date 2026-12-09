@@ -1,0 +1,35 @@
+{
+  "name": "Aruda",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 120,
+  "outfit": {
+    "id": 140,
+    "details": {
+      "head": 77,
+      "body": 83,
+      "legs": 79,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 99,
+    "voices": [
+      "Hey there, up for a chat?"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

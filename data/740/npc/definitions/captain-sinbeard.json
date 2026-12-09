@@ -1,0 +1,31 @@
+{
+  "name": "Captain Sinbeard",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 134,
+    "details": {
+      "head": 95,
+      "body": 10,
+      "legs": 56,
+      "feet": 77
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

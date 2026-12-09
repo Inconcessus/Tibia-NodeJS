@@ -1,0 +1,30 @@
+{
+  "name": "Riddler",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 100,
+  "outfit": {
+    "id": 48,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 5
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,1292 @@
+{
+  "spells": [
+    {
+      "id": 54,
+      "name": "Animate Dead Rune",
+      "type": "Rune",
+      "words": "adana mort",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This is a very scary spell. The magicians of Edron have studied captured undead creatures for a long time in order to explore their secret. Finally the succeeded in storing some life energy in a rune and unleashing it onto a dead body. Suddenly the corpse twitched and a skeleton rose, which was under the mental control of the magician.\n\nThis spell can be used to create a fellow combatant for less mana than summoning it. It is taught to sorcerers and druids for 1200 gold coins.",
+      "magicLevel": 7,
+      "mana": 300,
+      "produces": {
+        "id": 2316,
+        "name": "animate dead rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 1,
+      "name": "Antidote",
+      "type": "Instant",
+      "words": "exana pox",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Just stepped into a poison field or got bitten by an animal? If you are poisoned, you will constantly lose hitpoints until the poison's effect vanishes - or you are dead!\n\nWhen this spell is cast, a powerful surge of purifying magical energy will stream through your veins, cleansing the blood from any kind of poison. Each guild teaches this life-saving spell to its members for only 150 gold coins.",
+      "magicLevel": 2,
+      "mana": 30
+    },
+    {
+      "id": 34,
+      "name": "Antidote Rune",
+      "type": "Rune",
+      "words": "adana pox",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "In the early days, when the world was still young and people were unexperienced with the dangers of the wild, many adventurers fell victim to poisonous creatures, who were roaming the caves and forests. Soon some druids had found a way to create poison fields and some people were badly hurt and even killed by unconsciously stepping into these fields. Since the druids couldn't bear this and also wanted to help those young adventurers that were not able to cleanse themselves of such poison, they continued research beyond the development of the antidote spell. In the end, they found a way to create runes that were able to stop the effect of any known kind of poison. Soon, many of the guides, people who led youngsters around in the wilderness, carried several of these runes with them at all times, to aid the weak.\n\nIn recent history, the use of this spell has decreased greatly, though, since young people learn their lessons far away from the really dangerous parts of this world and guides are barely found these days. This spell is only available to druids for 600 gold coins.",
+      "magicLevel": 5,
+      "mana": 50,
+      "produces": {
+        "id": 2266,
+        "name": "antidote rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 0
+    },
+    {
+      "id": 76,
+      "name": "Appoint Sub-owner",
+      "type": "House",
+      "words": "aleta sio",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Using this spell owners and sub-owners can edit a list of all characters that are invited to their house. Simply enter the name of any character you would like to invite, making sure only one name is entered per line. To un-invite characters simply erase their names."
+    },
+    {
+      "id": 21,
+      "name": "Berserk",
+      "type": "Instant",
+      "words": "exori",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Knight"
+      ],
+      "description": "Handling a weapon well demands great skill and long training. This ability can still be improved by magic. The \"Berserk\" spell enables a fighter to perform an incredible parade and hit all enemies around him. The more experienced the fighter is, the more powerful the stroke will be, but the mana consumption also rises.\n\nUse this spell if you are surrounded by enemies, and with a bit of luck you will penetrate their encirclement. The spell has been developed by the magicians of Edron especially for knights, and costs 2500 gold coins.",
+      "magicLevel": 5,
+      "mana": null
+    },
+    {
+      "id": 17,
+      "name": "Cancel Invisibility",
+      "type": "Instant",
+      "words": "exana ina",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "As you might already have experienced, making oneself invisible can prove very advantageous in a fight. Even some monsters apply this trick. Now, the magicians of Edron have developed a countermeasure against it. Casting this spell, every magical activity around you becomes visible, and thus you will see your enemies again. The inventors share their knowledge with each sorcerer willing to pay 1600 gold coins.",
+      "magicLevel": 12,
+      "mana": 200
+    },
+    {
+      "id": 20,
+      "name": "Challenge",
+      "type": "Instant",
+      "words": "exeta res",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Knight"
+      ],
+      "description": "This spell has something to do with psychological warfare. Casting it causes a bright light effect which confuses all monsters around you. They will forget their former target and now attack you instead. Well, what is the sense of drawing a monster's attention to you? If you are the best armored member of a party, you can repel the opponents best, and your comrates can attack safely then.\n\nThe sage Eremo teaches this spell to elite knights, who are exceptionally strong in close combat and thus predestinated for using it, for 2000 gold pieces.",
+      "magicLevel": 4,
+      "mana": 90
+    },
+    {
+      "id": 55,
+      "name": "Chameleon Rune",
+      "type": "Rune",
+      "words": "adevo ina",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "This rune originates in the druids' desire to blend with nature. It changes the appearance of its user into nearly any inanimate item he uses the rune with. So one can look like a stone or a flower. But what the druids, who created the spell, didn't anticipate is that, whereas the optical appearance does change, neither smell nor sound is influenced and thus most creatures are not deceived. And creatures with at least a bit of reason don't believe in a rock that moves swift like a weasel. Only once in a while a distracted human doesn't notice this peculiarity and may be well surprised that there is someone else in reach.\n\nThese days, this spell is useful mainly for entertainment, but someone intelligent enough might be able to determine its potential in battle. Still this might change, should the druids be able to remove the remaining flaws. Druids developed this spell and were careful enough to keep its knowledge limited to their own. So only a druid may learn this spell for a fee of 1300 gold coins.",
+      "magicLevel": 11,
+      "mana": 150,
+      "produces": {
+        "id": 2291,
+        "name": "chameleon rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 65,
+      "name": "Conjure Arrow",
+      "type": "Conjure",
+      "words": "exevo con",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin"
+      ],
+      "description": "Paladins are very good distance fighters but usually weak in short-range fighting. When they have fired all their ammunition, they are quite helpless. And their carrying strength is not high enough to carry a large amount of ammunition. Therefore, the leaders of the Paladins' guild have put a lot of effort into the research of this spell.\n\nIt will create a dozen arrows in your quiver, and you can immediately continue fighting. The Paladins keep this secret quite jealously and teach it only to their members for 450 gold coins.",
+      "magicLevel": 2,
+      "mana": 40,
+      "produces": {
+        "id": 2544,
+        "name": "arrow",
+        "count": 10
+      }
+    },
+    {
+      "id": 67,
+      "name": "Conjure Bolt",
+      "type": "Conjure",
+      "words": "exevo con mort",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Paladin"
+      ],
+      "description": "Most paladins are able to create arrows out of thin air. With the ancient knowledge of the spellcasters of Edron, they are now also capable of conjuring bolts. This spell catches dead wood from all around and forms it into bolts, which can be used with all crossbows. Every paladin should invest 750 gold coins to learn this spell.",
+      "magicLevel": 6,
+      "mana": 70,
+      "produces": {
+        "id": 2543,
+        "name": "bolt",
+        "count": 10
+      }
+    },
+    {
+      "id": 68,
+      "name": "Conjure Explosive Arrow",
+      "type": "Conjure",
+      "words": "exevo con flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin"
+      ],
+      "description": "The creation of the explosive arrows reaches far into the history and is somewhat unsure. They were probably developed by some paladins, who were well trained in magical things, as a better version of the old firearrows used to beleaguer castles. The arrow explodes with considerable power when it hits its target or near it, and thus does damage even if a poor archer uses it. In recent times, the magical nature of the arrow became its flaw, since sorcerers and druids found means to enhance the arrow's power with their magic, whereas paladins, usually just meddlers in magic, can't use this feature.\n\nStill, the spell, dealing with archery, is limited in its use to paladins and can be learned by them at a fee of 1000 gold coins.",
+      "magicLevel": 10,
+      "mana": 120,
+      "produces": {
+        "id": 2546,
+        "name": "burst arrow",
+        "count": 5
+      }
+    },
+    {
+      "id": 66,
+      "name": "Conjure Poisoned Arrow",
+      "type": "Conjure",
+      "words": "exevo con pox",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin"
+      ],
+      "description": "When the paladins created a spell to produce arrows in ancient days, only a few paladins were really good archers. Thus they felt the need for an arrow-type that would harm the victim it had hit even stronger than the normal arrow. As a result they invented, after observing druids and sorcerers casting the still young poison field spell, an arrow that could poison its victim. Even if the spell was somewhat more demanding and the arrows as a result were way more expensive, it soon proved to be a useful tool because using a single poison arrow first and normal arrows later resulted in reasonable effect. This is because the poison works its effect constantly albeit slowly.\n\nThese days, the spell seems to be somewhat forgotten, since paladins are much better archers these days and don't bother with such trifles. None the less, knowledge of this spell can be purchased by paladins for mere 700 gold coins.",
+      "magicLevel": 5,
+      "mana": 70,
+      "produces": {
+        "id": 2545,
+        "name": "poison arrow",
+        "count": 7
+      }
+    },
+    {
+      "id": 69,
+      "name": "Conjure Power Bolt",
+      "type": "Conjure",
+      "words": "exevo con vis",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Royal Paladin"
+      ],
+      "description": "Power bolts are further developments of normal bolts, enchanted with magic so that they cause a lot more damage. Casting this spell, only a single power bolt is created in your quiver, but it has the power of several normal bolts. Thus it can be used in a single and deadly ambush on an unsuspecting opponent.\n\nOnly the sage Eremo knows the secret of power bolts, but he will share his knowledge with every royal paladin, who is skilled enough to handle this deadly weapon and willing to pay 2000 gold pieces.",
+      "magicLevel": 14,
+      "mana": 200,
+      "produces": {
+        "id": 2547,
+        "name": "power bolt",
+        "count": 1
+      }
+    },
+    {
+      "id": 37,
+      "name": "Convince Creature Rune",
+      "type": "Rune",
+      "words": "adeta sio",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "The convince creature rune was created by druids to befriend their beloved animals, even when they were hostile. But soon it turned out that the rune was also effective on even more powerful creatures and could even control the minds of more intelligent beings. However, the druid creating the rune has to transfer quite some of his power into the rune, and the later use on a creature demands another exertion of power depending on the nature of the creature to be put under the spell. Thus it is very easy to control a wolf, but very demanding to make a demon skeleton follow. And some creatures, either too intelligent or just too dumb, are resistant to the effects of this spell.\n\nBeing defensive, this spell is limited to the use of druids who have to pay 1300 gold coins to learn this spell.",
+      "magicLevel": 10,
+      "mana": 100,
+      "produces": {
+        "id": 2290,
+        "name": "convince creature rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 5
+    },
+    {
+      "id": 9,
+      "name": "Creature Illusion",
+      "type": "Instant",
+      "words": "utevo res ina",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The development of this spell started with the wish of the druids to change their appearance into that of a creature and thus befriend their beloved animals. But the task proved to be too difficult for the druids and they had to ask some sorcerers to help them. In the end, they found a way to change their looks, but neither smell nor voice could be adapted. Thus hardly any creature is ever deceived by this spell and the effort came to naught.\n\nStill, this spell is well liked to scare children and to demonstrate what creatures look like. Since the spell was a result of a druid-sorcerer cooperation, both vocations are allowed to purchase this spell for 1000 gold coins.",
+      "magicLevel": 10,
+      "mana": 100
+    },
+    {
+      "id": 48,
+      "name": "Destroy Field Rune",
+      "type": "Rune",
+      "words": "adito grav",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "This rune is one of the most undispensable ones an adventurer can carry. This is due to the fact that there are places where one ends up trapped without one, doomed to die if no one rescues the unwise adventurer. But even under less desperate conditions, the rune may spare the user quite some pain, since he doesn't have to run through fire and poison. While the sorcerers were more successful in inventing the fieldrunes, the druids had more success in creating this spell. This was also badly necessary since experiments with fields tended to create chaos without the possibility to destroy these fields.\n\nIn the end, they shared their knowledge about all these runes and even granted the paladins access to the rune that can destroy fields. Thus this rune-spell is available not only to druids and sorcerers, but also to paladins for cheap 350 gold coins.",
+      "magicLevel": 6,
+      "mana": 60,
+      "produces": {
+        "id": 2261,
+        "name": "destroy field rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 3
+    },
+    {
+      "id": 52,
+      "name": "Disintegrate Rune",
+      "type": "Rune",
+      "words": "adito tera",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "Imagine, you are fleeing from a monster into a small tunnel. The tunnel gets smaller and smaller, and finally it is congested with stones that have dropped from the ceiling. The monster is coming after you, so there is no time to remove the stones by hand. What now? Whereas the \"adito grav\" rune destroys magic fields, this spell clears a room of all movable items. Now the road ahead is free!\n\nThe magicians of Edron, who have invented this spell that can also be used for tidying up one's home, teach it to paladins, druids, and sorcerers for 900 gold coins.",
+      "magicLevel": 8,
+      "mana": 100,
+      "produces": {
+        "id": 2310,
+        "name": "desintegrate rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 77,
+      "name": "Door Access",
+      "type": "House",
+      "words": "aleta grav",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "This spell allows owners to edit door rights of houses, i.e., they can determine which characters may open or close front or interior doors. This way they can create private spaces within buildings, which is particularly handy in big houses such as guildhalls. To edit door rights the owner must be placed in front of a door and pronounce the \"Aleta grav\" spell. Of course, the owner of a house always has access to any room beside the characters listed for a door."
+    },
+    {
+      "id": 57,
+      "name": "Enchant Staff",
+      "type": "Rune",
+      "words": "exeta vis",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Master Sorcerer"
+      ],
+      "description": "Artefacts can store magic energy for later use and even concentrate or enhance it. The sorcerer's staff is such a thing. Enchanting it, it becomes a very dangerous weapon for about one minute, causing heavy damage on opponents in close combat.\n\nMaster sorcerers, who know how to concentrate their energy in artefacts, can learn this spell from the sage Eremo for 2000 gold pieces.",
+      "magicLevel": 22,
+      "mana": 80,
+      "produces": {
+        "id": 2433,
+        "name": "enchanted staff",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2401,
+        "name": "staff"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Energy Beam",
+      "type": "Instant",
+      "words": "exevo vis lux",
+      "premium": false,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "One of the first spontaneous attack spells developed was the energy beam. Whereas the firewave delivers widespread damage over a rather short distance this spell concentrates the power into a sharply defined beam of energy, which reaches out farther and does more damage. But in these early times, sorcerers were not already that familiar with such a concentration of power and thus the spell's effect is somewhat unreliable.\n\nBeing a destructive spell, the early magicians kept their knowledge to themselves, and the magic conclave continues to do so. Thus, the spell may only be purchased by sorcerers for 1000 gold coins.",
+      "magicLevel": 10,
+      "mana": 100
+    },
+    {
+      "id": 42,
+      "name": "Energy Bomb Rune",
+      "type": "Rune",
+      "words": "adevo mas vis",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "This spell works like the energy field, but was empowered. The spellcasters in Edron were able to imbue it with even more power than before ... a very deadly and powerful combination of magic and control! Because of the strong discipline that is needed to cast this spell, it is only available to sorcerers.\n\nThis is a heavy attack spell, usable against nearly every kind of being. Be careful since you can hurt your friends, too! It can be learned by sorcerers for the fee of 2300 gold coins.",
+      "magicLevel": 18,
+      "mana": 220,
+      "produces": {
+        "id": 2262,
+        "name": "energy bomb rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 10
+    },
+    {
+      "id": 39,
+      "name": "Energy Field Rune",
+      "type": "Rune",
+      "words": "adevo grav vis",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This rune was invented in the early days of magical research. Since the poison field was somewhat weak and the firefield no hinderance to fireloving creatures, there was need for a field that was stronger. The result was the energy field, resembling the beamweapon that could be observed with the demons, but being entirely different in nature. These days, this rune has lost quite some of its attractiveness, since it's only useful to block narrow passages. Way more often it is used as the \"weapon of the small man,\" even though it was not made for that purpose.\n\nInitially the sorcerers invented this spell, but later on they shared their knowledge with the druids in exchange. Thus sorcerers and druids may learn this spell for a fee of 700 gold coins.",
+      "magicLevel": 5,
+      "mana": 80,
+      "produces": {
+        "id": 2277,
+        "name": "energy field rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 3
+    },
+    {
+      "id": 25,
+      "name": "Energy Strike",
+      "type": "Instant",
+      "words": "exori vis",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "Like the Force Strike, this spell concentrates magical energy in front of the caster. This immediately leads to an explosion and causes an energy strike on the opponent standing there.\n\nSorcerers and druids can learn this spell in Edron for a fee of 800 gold pieces. Its range of application also is melee combat, and it is yet more effective than the normal strike.",
+      "magicLevel": 3,
+      "mana": 20
+    },
+    {
+      "id": 45,
+      "name": "Energy Wall Rune",
+      "type": "Rune",
+      "words": "adevo mas grav vis",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This spell generates a wall made of energy fields. In past times, no creature was able to penetrate this strong barrier, but in recent times strong and creatures capable of magic were able to overcome its magic. The wall itself is wider than the wall of any other wall-spell, but also lasts considerably shorter.\n\nThe spell is very useful in open areas, when you want to keep hostile creatures at a distance. Sorcerers and druids can buy the spell for 2500 gold coins, but it has been heard that also some paladins found a way to learn this spell, which is usually not available to their vocation.",
+      "magicLevel": 18,
+      "mana": 250,
+      "produces": {
+        "id": 2279,
+        "name": "energy wall rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 9
+    },
+    {
+      "id": 59,
+      "name": "Energy Wave",
+      "type": "Instant",
+      "words": "exevo mort hur",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "This spell unfolds enormous energy in a wave, that spreads to some degree as it lashes out. Its vast destructive force has some demands on the spellcaster since it requires considerable magical abilities and drains the power of the caster to a greater degree. Thus it is a dangerous spell not only to the enemy, but also to the caster, who often is rendered nearly defenseless after casting this spell.\n\nIt is very useful in hit and run attacks and in close quarters since the caster has to face his opponents. Because of its destructive nature its use is prohibited to all but sorcerers and its study has to be payed with 2500 gold coins.",
+      "magicLevel": 20,
+      "mana": 250
+    },
+    {
+      "id": 73,
+      "name": "Envenom Rune",
+      "type": "Rune",
+      "words": "adevo res pox",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "This spell changes some things in the blood of the victim, and it will become toxic! The body of the victim will get weaker and weaker as long as the duration of the spell lasts ... until the duration expires - or the victim dies. Because this spell uses the powers of nature to intoxicate a living creature, druids seem to be the only ones who understand how it works.\n\nThis spell is of a good use if you don't want to place clouds of poisonous gases everywhere. It is of especially good use against beings who are not resistant against poison ... and those who are already weakened will await a gruesome and slow death! Only the spellcasters of Edron seem to have the understanding to teach this spell ... and they want to be rewarded: 1000 gold coins.",
+      "magicLevel": 7,
+      "mana": 100,
+      "produces": {
+        "id": 2292,
+        "name": "envenom rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 74,
+      "name": "Expel",
+      "type": "House",
+      "words": "alana sio",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "If this spell is pronounced along with the name of a character, this character will be kicked out of the house. Owners and sub-owners can use this spell, but characters can also kick themselves if they wish to."
+    },
+    {
+      "id": 33,
+      "name": "Explosion Rune",
+      "type": "Rune",
+      "words": "adevo mas hur",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The explosion spell is the strongest destructive spell available to druids. The magic conclave wasn't too pleased to give druids access to stronger destructive magic but had to accept that even druids had to defend themselves. Different from most other attack spells, the explosion rune releases even when there is no target hit and also has a wide spectrum in its effect, making the concession somewhat easier to the conclave.\n\nIn times long past it also was the main weapon of powerful and magically skilled knights against demons. These days, the explosion rune is used much more rarely because of its drawbacks. But still it can be used very effectively against slow moving targets or those that are occupied with a fight. As mentioned, the spell is available to druids and sorcerers for 1800 gold coins.",
+      "magicLevel": 12,
+      "mana": 180,
+      "produces": {
+        "id": 2313,
+        "name": "explosion rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 6
+    },
+    {
+      "id": 12,
+      "name": "Find Person",
+      "type": "Instant",
+      "words": "exiva",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "By concentrating and uttering the right words, the caster of this spell can detect any human life form that is at the moment in the realms of Tibia. However, this spell seems to work only on such targets who have once walked through the great energy vortex, so it will not show any indigenous life forms.\n\nThis spell indicates the rough direction of its target. It might be useful for tracing enemies and is available for members of each profession for 80 gold coins.",
+      "magicLevel": 0,
+      "mana": 20
+    },
+    {
+      "id": 41,
+      "name": "Fire Bomb Rune",
+      "type": "Rune",
+      "words": "adevo mas flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The firebomb rune was created as a result of the combination of firefields and the previously discovered fireballs. The inventors were able to put the spreading effect of the fireball and the lasting effect of the firefield into one single rune. In history, this rune was neglected because its creation was rather expensive and strong creatures didn't fear the fire. But in recent history, the spell came to bloom since one could capture newly appeared strong creatures with them. Also it is the fastest, though painful, way to protect oneself with a firecircle.\n\nUnfortunately, a stronger race of dragons also appeared who not only were able to cast this spell - it is feared that they tormented a magician until he gave away the secret, though this tale is very unsure - but were able to improve it even further as their fire is even hotter and thus hurts worse. This spell is available to druids and sorcerers for 1500 gold coins and ensures a constant income these days.",
+      "magicLevel": 9,
+      "mana": 150,
+      "produces": {
+        "id": 2305,
+        "name": "fire bomb rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 5
+    },
+    {
+      "id": 38,
+      "name": "Fire Field Rune",
+      "type": "Rune",
+      "words": "adevo grav flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "Casting this spell, you can concentrate magic energy in one spot so that the air will begin to burn there. The effect will last for several minutes and vanish slowly.\n\nYou can use this spell either to set your opponents on fire or to block them as they don't dare to pass the fire field. Some creatures, however, are fire-resistant and will just ignore the field. The spell is available for sorcerers and druids for 500 gold coins.",
+      "magicLevel": 3,
+      "mana": 60,
+      "produces": {
+        "id": 2301,
+        "name": "fire field rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 1
+    },
+    {
+      "id": 44,
+      "name": "Fire Wall Rune",
+      "type": "Rune",
+      "words": "adevo mas grav flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The firewall spell was invented as strong and longlasting protection against all fire-fearing creatures. Though it doesn't give any protection against pyrophilic creatures, who usually are the wicked and strong ones, this rune has its advantages because it lasts by far longer than any other wall-spell and announces it's weakening power by a slow burndown. Thus it warns the caster when it starts to fail whereas all other walls vanish quite suddenly.\n\nThese days, it is most and best used in somewhat open surroundings where there are few pyrophilic creatures. In dire need it also can be used to create a circular fence, keeping off any hostile creature. Being a protective spell, its use is open to sorcerers and druids, who have to pay 2000 gold coins to learn this useful spell.",
+      "magicLevel": 13,
+      "mana": 200,
+      "produces": {
+        "id": 2303,
+        "name": "fire wall rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 6
+    },
+    {
+      "id": 23,
+      "name": "Fire Wave",
+      "type": "Instant",
+      "words": "exevo flam hur",
+      "premium": false,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "The firewave spell is the first spontaneous attack spell a sorcerer can learn. In the very past, a handful of rising magicians were able to observe a dragon and survive. Quite admirable, since in these days not even larger groups of the most powerful adventurers were able to defeat an enemy so strong. Those magicians were most fascinated by the powerful dragonbreath and sought ways to resemble this ability. At last they succeded, even though their spell was way less impressive and damaging. However, the spell drained the sorcerers of that time quite considerably so that it was not the great weapon at their disposal they had hoped for.\n\nYet the spell has its uses, even today, against large groups of attacking foes when they come head on. The spellcaster should try to make sure though that there is not much space to his sides, as his enemies still might surround him. If the spellcaster has the ability to make himself invisible, this spell might come in handy, too, since it doesn't drain the spellcaster as much as all other spontaneous spells. However, fireloving creatures don't have to fear this spell, of course. Due to its nature, and since the magical conclave is extremely reluctant to give away the secret of spontaneous spells, this spell is available only to sorcerers for 850 gold coins.",
+      "magicLevel": 7,
+      "mana": 80
+    },
+    {
+      "id": 31,
+      "name": "Fireball Rune",
+      "type": "Rune",
+      "words": "adori flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "The fireball was one of the first spells that were created in cooperation of sorcerers and druids. While sorcerers had the ability to control strong forces, the druids had the ability to control the elements. After observation what a dragon could do with fire, both powers were swift to combine their efforts and create a spell that could unleash a medium fireblast. In recent history, the power of the spell increased surprisingly. This has to be due to some continued research in improvement of this spell, as it also doesn't inflict damage to the user of the runes any more. But also some shift in the balance of the elemental forces seems to have had influence in this.\n\nThe runes can conveniently be used against moving targets and even more so against a greater number of enemies. Fireloving creatures, of course, don't take any harm by this spell. Being the result of a cooperation, this spell is available to druids and sorcerers, but since it isn't such a strong spell, it was made available also to the paladins for 800 gold coins.",
+      "magicLevel": 5,
+      "mana": 60,
+      "produces": {
+        "id": 2302,
+        "name": "fireball rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 2
+    },
+    {
+      "id": 24,
+      "name": "Flame Strike",
+      "type": "Instant",
+      "words": "exori flam",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "Similar to the Force Strike, casting this spell concentrates magical power in front of the caster, which immediately bursts in a flame burning the opponent standing there.\n\nIf you are a sorcerer or a druid, you can learn this spell in Edron for a fee of 800 gold pieces. It is also recommended for close combat and even more effective.",
+      "magicLevel": 3,
+      "mana": 20
+    },
+    {
+      "id": 19,
+      "name": "Food",
+      "type": "Instant",
+      "words": "exevo pan",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin",
+        "Druid"
+      ],
+      "description": "If you eat something, your mana ressources will fill up again. Druids have found a way to reverse this process: Magic power can be used to create food!\n\nThis spell creates different types of food, e.g., bread, meat, cheese, or fruits. It is available for paladins and druids and costs 150 gold coins.",
+      "mana": 30
+    },
+    {
+      "id": 27,
+      "name": "Force Strike",
+      "type": "Instant",
+      "words": "exori mort",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "Do combat spells always have to be destructive in a wide area and thus be dangerous to friends and foes as well? No! The magicians of Edron have developed a new technique of concentrating the destructive power at exactly one point in front of the caster.\n\nAfter paying 600 gold pieces, sorcerers and druids can use this spell for close combat in melees.",
+      "magicLevel": 2,
+      "mana": 20
+    },
+    {
+      "id": 71,
+      "name": "Great Energy Beam",
+      "type": "Instant",
+      "words": "exevo gran vis lux",
+      "premium": false,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "Prior to the invention of the energy wave this spell was developed as the stronger version of the energy beam. It gave sorcerers the ability to send forth a greater amount of destructive force in a short time. A drawback of this spell is its limited flexibility and its unstable behavior, which produces a wide spread in its result.\n\nStill it was the mostly used spell of the greatest evil sorcerers of Tibia. In past times the demons got hold of some teaching scrolls of this spell and thus the spell got into hands not meant to. So although the spell is restricted to sorcerers, some druids and paladins aquired the ability to cast this destructive spell. These days the spell is again only available to sorcerers and costs some 1800 gold coins.",
+      "magicLevel": 14,
+      "mana": 200
+    },
+    {
+      "id": 32,
+      "name": "Great Fireball Rune",
+      "type": "Rune",
+      "words": "adori gran flam",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The origin of this spell goes back into the very history of Tibia. After the development of the normal fireball, sorcerers and druids met again to improve this somewhat weak spell. This combined effort not only yielded a far hotter fireblast but also one that spread its heat further. In recent history, the cooperations of the two magical branches resulted in another improvement of the spell as it was possible to increase the spread even further. Also the danger to the user of the runes, who earlier had to suffer from his own magic, was removed. Unfortunately, the demons and thus also the dragons seem to have spied on these improvements. On the other hand, both may have been aided by a strengthening of the elemental fire, but this is still in the dark.\n\nThis spell is very useful to hit fast moving opponents, but it unfolds its greatest uses against larger numbers of foes. This can be accomplished best in rather closed quarters or small rooms. It has to be considered though, that pyrophilic creatures are not bothered in the least by this spell - quite to the contrary. Due to the cooperation this spell is available to druids and sorcerers for 1200 gold coins.",
+      "magicLevel": 9,
+      "mana": 120,
+      "produces": {
+        "id": 2304,
+        "name": "great fireball rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 63,
+      "name": "Great Light",
+      "type": "Instant",
+      "words": "utevo gran lux",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Whereas the normal light spell is quite sufficient for normal conditions, it was soon accepted that in certain cases a brighter and longer lasting light was needed. This was the case in the more dangerous dungeons and when hostile creatures tended to hide in the dark corners and shoot at the adventurers from this place of vantage.\n\nLike the normal light spell, this one was made available to all vocations for 500 gold coins in order to aid them in their struggles.",
+      "magicLevel": 3,
+      "mana": 60
+    },
+    {
+      "id": 3,
+      "name": "Haste",
+      "type": "Instant",
+      "words": "utani hur",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [],
+      "description": "This spell alters your metabolism. That means that it will heighten your output of adrenaline, so that you can move faster. It can be used for a variety of purposes, but especially important is escaping form danger.\n\nThe spell is easy to learn, and Edron's spellcasters teach it for a small fee of 600 gold coins to all travellers.",
+      "magicLevel": 4,
+      "mana": 60
+    },
+    {
+      "id": 61,
+      "name": "Heal Friend",
+      "type": "Instant",
+      "words": "exura sio",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "This spell is intended for healing other members of your party which are not capable of doing that themselves. Magic energy will flow onto the named wounded person, stopping bleeding and mending wounds, thus restoring many hitpoints. Of course, the other person must be near you.\n\nThis spell is very useful for parties. While the stronger fighters attack, a magician could wait behind the lines healing the casualties. Druids can learn this spell in Edron for 800 gold coins.",
+      "magicLevel": 7,
+      "mana": 70
+    },
+    {
+      "id": 29,
+      "name": "Heavy Magic Missile Rune",
+      "type": "Rune",
+      "words": "adori gran",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "Like \"adori\", this spell creates a rune that will shoot a ball of magic onto your enemy. Wise magicians have put a lot of research work into further development of this spell and finally succeeded in doubling its power.\n\nThis spell is available for all professions except knights at a cost of 600 gold coins.",
+      "magicLevel": 3,
+      "mana": 70,
+      "produces": {
+        "id": 2311,
+        "name": "heavy magic missile rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 1
+    },
+    {
+      "id": 2,
+      "name": "Intense Healing",
+      "type": "Instant",
+      "words": "exura gran",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "This spell is also intended for healing oneself. Magic energy will stop bleeding and mend wounds, thus restoring twice the amount of hitpoints the \"exura\"-spell yields. Even more skilled magicians should use the still more effective \"exura vita\"-spell.\n\nThis spell is very helpful during a fight if you are heavily wounded. Knights are not talented enough to learn this spell, but members of the other professions can do it for 350 gold coins.",
+      "magicLevel": 2,
+      "mana": 40
+    },
+    {
+      "id": 35,
+      "name": "Intense Healing Rune",
+      "type": "Rune",
+      "words": "adura gran",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "After the development of the first healing spells the druids soon found it necessary to invent a rune in order to heal not only oneself but also others not capable of such magic. Also, it soon became evident that the knights were in need of something more effective than their weak healing spell. Thus the druids put all their effort into the development of such a spell and came out at last with the intense healing rune, which was about twice as effective as the normal healing spell.\n\nAfter development of the \"ultimate healing rune\" much later, this spell fell into oblivion because even knights learnt quite fast to use that powerful rune. But these days, this fine little rune has regained much of its value since people tend to forget their magical abilities and have to rely again on weaker magic. This spell is only available to druids at a fee of 600 gold coins.",
+      "magicLevel": 4,
+      "mana": 60,
+      "produces": {
+        "id": 2265,
+        "name": "intense healing rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 1
+    },
+    {
+      "id": 7,
+      "name": "Invisible",
+      "type": "Instant",
+      "words": "utana vid",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin",
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This spell was developed in times long past. In its origin, it was a defensive spell and thus not that restricted in its availability by the magic conclave. But soon it proved to be a very effective spell in fights. Even some creatures powerful in magic like the demons themselves were first surprised by the use of that spell and thus defenseless against it. But after some time they developed countermeasures and thus the spell was not useful there anymore. But still all minor creatures or those of little intelligence cannot overcome its power.\n\nAdventurers who are able to cast this spell have about 2 minutes to wreak havoc on their unsuspecting enemies. It's very advisable to cast this spell when you plan to climb down unknown holes where lots of physically strong creatures are expected. The spell was made available to sorcerers, druids, and even paladins for amazingly 1000 gold coins.",
+      "magicLevel": 15,
+      "mana": 210
+    },
+    {
+      "id": 75,
+      "name": "Invite Guest",
+      "type": "House",
+      "words": "aleta som",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Similar to the list of invited characters, owners can appoint sub-owners by editing this list. Not only are sub-owners invited to houses, they are also entitled to invite or uninvite other characters to it themselves. Also, sub-owners can kick characters if they wish to do so."
+    },
+    {
+      "id": 5,
+      "name": "Levitate",
+      "type": "Instant",
+      "words": "exani hur",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Getting up a cliff or a wall easily no longer is a dream. Where other people akwardly build ramps, you can just cast the spell \"exani hur up\", and you will move up the wall you are standing in front of. This spell makes use of the same technique as \"exani tera\", but is a bit more complicated, because it cannot make use of the suction effect of a chimney. Of course, it is also possible to go down again by casting \"exani hur down\".\n\nThe magicians of Edron teach this spell to adventurers of each profession for only 500 gold coins.",
+      "magicLevel": 3,
+      "mana": 50
+    },
+    {
+      "id": 4,
+      "name": "Light",
+      "type": "Instant",
+      "words": "utevo lux",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Using this spell, a magician can accumulate magic energy around him, thus creating a weakly glooming light. This effect will last for about 10 minutes. More skilled magicians can use the spell \"utevo gran lux\" for a stronger phenomenon.\n\nThis spell is quite helpful in dark dungeons, because the adventurer doesn't have to use a torch but can carry a shield instead. It is available for members of each profession and costs 100 gold coins.",
+      "magicLevel": 0,
+      "mana": 20
+    },
+    {
+      "id": 13,
+      "name": "Light Healing",
+      "type": "Instant",
+      "words": "exura",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Using this spell a magician can heal himself with his own magic energy. It heals a small amount of hitpoints depending on the magical experience. For a stronger healing, experienced magicians can use \"exura gran\" and \"exura vita\" instead.\n\nThis spell is helpful in fight situations if you need a spontaneous healing. It is available for members of each profession and costs 170 gold coins.",
+      "magicLevel": 1,
+      "mana": 25
+    },
+    {
+      "id": 28,
+      "name": "Light Magic Missile Rune",
+      "type": "Rune",
+      "words": "adori",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid",
+        "Paladin"
+      ],
+      "description": "This is the first rune spell available for young magicians. A rune is an item that can store magic energy for later use. This one will shoot a glimmering ball of magic onto its target to scorch it internally. More experienced magicians can use the spell \"adori gran\" for a stronger magic missile.\n\nBeing able to shoot at your enemies is always an advantage, because you can hurt them before they reach you. The spell is available for all professions except knights at a cost of 200 gold coins.",
+      "magicLevel": 1,
+      "mana": 40,
+      "produces": {
+        "id": 2287,
+        "name": "light magic missile rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 0
+    },
+    {
+      "id": 6,
+      "name": "Magic Rope",
+      "type": "Instant",
+      "words": "exani tera",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [],
+      "description": "Exploring a dungeon, falling down a hole, and having no rope on you to climb up again? This spell could be your rescue. When casting it below a dungeon hole, the air around you contracts, gets warm, and wells up through the hole in the ceiling, thus lifting you up, too. It is quite similar to the \"exani hur para\" spell that helps you climbing.\n\nThe magicians of Edron teach this spell to adventurers of each profession for only 200 gold coins.",
+      "magicLevel": 1,
+      "mana": 20
+    },
+    {
+      "id": 8,
+      "name": "Magic Shield",
+      "type": "Instant",
+      "words": "utamo vita",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin",
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "Well after magic was discovered, it showed that using magic intensively had not just benefits but also its disadvantages. One of the latter was the huge amount of time one needed to study the ways of magic. Thus, one had to neglect physical training, and as a result no sorcerer was ever very strong nor hardy. To equalize this drawback, which meant that a sorcerer was easily seriously wounded in a fight, a cooperation of sorcerers, druids, and paladins was started and the magic shield spell was found.\n\nThis spell shielded its caster against any damaging blow, no matter whether magical or physical, even though in the early days it didn't protect against damaging fields. None the less, this feature drains the spellcaster remarkably. Soon it showed that the spell was not necessary against weak enemies who inflicted damage just slowly, as healing spells worked better here. But against really mighty foes this spell is still not dispensable. Due to its development, this useful spell is available to druids, sorcerers, and paladins at just 450 gold coins.",
+      "magicLevel": 4,
+      "mana": 50
+    },
+    {
+      "id": 47,
+      "name": "Magic Wall Rune",
+      "type": "Rune",
+      "words": "adevo grav tera",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "When this spell is cast, the particles in the air condense until they form a solid wall. Nobody can walk through it, nobody can shoot through it, and even the light cannot penetrate it. The effect will only last for some seconds. Afterwards, the particles will evaporate again.\n\nYou can use this spell to block a monster that is chasing you, so that you have time to flee. The spell is only available to sorcerers for 2100 gold coins in Edron.",
+      "magicLevel": 14,
+      "mana": 250,
+      "produces": {
+        "id": 2293,
+        "name": "magic wall rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 9
+    },
+    {
+      "id": 62,
+      "name": "Mass Healing",
+      "type": "Instant",
+      "words": "exura gran mas res",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "When a magician casts this spell, a cloud of magic energy appears around him healing every living being. As the energy is not concentrated on one wounded person, the effect is not as strong as that of comparable other healing spells, but it heals several persons at the same time.\n\nThis spell is very useful for parties. After a fight, all casualties can gather around the magician and be healed quickly and efficiently. Druids can learn this spell in Edron for 2200 gold coins.",
+      "magicLevel": 19,
+      "mana": 150
+    },
+    {
+      "id": 36,
+      "name": "Paralyze Rune",
+      "type": "Rune",
+      "words": "adana ani",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "When the magic energy stored on this rune is unleashed, it weaves a net of small invisible strings around the target, thus tying it up so that it cannot move. Moreover, some strings penetrate into the victim paraylzing it internally. The net, and with it the effect, will vanish after some seconds.\n\nUse this spell if you want to flee from a monster or if you want to get time to execute your final stroke, but note that some creatures are resistant against paralysis, and if the victim heals itself or is healed this effect will also vanish. The spell is available only to druids in Edron for 1900 gold coins. It is so complicated that even the runes can only be used by druids.",
+      "magicLevel": 35,
+      "mana": 600,
+      "produces": {
+        "id": 2278,
+        "name": "paralyze rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 18
+    },
+    {
+      "id": 43,
+      "name": "Poison Bomb Rune",
+      "type": "Rune",
+      "words": "adevo mas pox",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "This spell is an advancement of the Poison Field spell. A greater area is contaminated by poisonous gas that will poison anyone who dares to walk through it, until the gas dissipates after some minutes.\n\nBesides blocking passages, you can use this spell for directly poisoning other creatures, because you can hit even very fast opponents due to the large area of contamination. But note that some creatures are immune against it. The magicians of Edron, who developed this spell, teach it to druids for 1000 gold coins.",
+      "magicLevel": 8,
+      "mana": 130,
+      "produces": {
+        "id": 2286,
+        "name": "poison bomb rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 40,
+      "name": "Poison Field Rune",
+      "type": "Rune",
+      "words": "adevo grav pox",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "When this spell is cast, the air is suddenly filled with poisonous gas that will poison anyone who walks through it. The poison lasts for several minutes or until it is absorbed. The poisonous gas takes a form of a small cloud and usually dissipates after several minutes.\n\nYou can use this spell either to poison other creatures so that they will die a slow and painful death, or to block them as they don't dare to pass the field. Some creatures, however, are immune against the poison and will just ignore the field. The spell is available for sorcerers and druids for 300 gold coins.",
+      "magicLevel": 2,
+      "mana": 50,
+      "produces": {
+        "id": 2285,
+        "name": "poison field rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 0
+    },
+    {
+      "id": 72,
+      "name": "Poison Storm",
+      "type": "Instant",
+      "words": "exevo gran mas pox",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "Oh, what a powerful spell was created by the druids of Edron, as they found tomes of old lore on the isle, and studied them. This spell is able to create a wave of toxic air around the caster, which will explode in a tornado of poison! The spellcaster in the eye of the storm will stay untouched. A very deadly spell!\n\nThis spell is, because of his great range, a good choice if you fight many monsters. It is very good for a hit-and-run tactic ... run towards the monsters, cast this spell, go away, and wait for the victims to die. Gruesome! And expensive, too. The magicians of Edron charge druids with 3400 gold coins for their work.",
+      "magicLevel": 28,
+      "mana": 600
+    },
+    {
+      "id": 46,
+      "name": "Poison Wall Rune",
+      "type": "Rune",
+      "words": "adevo mas grav pox",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The poison wall rune is usually the first wall-spell to be learned. In times long past it also was the most often used protection wall since no creature dared to cross it and it was not only cheaper but also longer lasting than the energy wall. These days, some poison resistant creatures and the very strongest monsters don't fear this wall any more, reducing its value somewhat.\n\nIt is very useful in somewhat open surroundings, especially since it doesn't do too much damage, should the adventurer have the need to flee through it. This spell is available to sorcerers and druids for 1600 gold coins.",
+      "magicLevel": 11,
+      "mana": 160,
+      "produces": {
+        "id": 2289,
+        "name": "poison wall rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 5
+    },
+    {
+      "id": 49,
+      "name": "Soulfire Rune",
+      "type": "Rune",
+      "words": "adevo res flam",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "An insidious and evil spell: It grabs the soul of the victim, and draws it near the borders of hell itself! The soul, immortal as it is, begins to burn, and the victim will feel pain and horrible agony. The pain and the heat is even high enough to make the body of the victim start to burn.\n\nThe usage of this mighty spell is simple: Target it at the victim, and see it burn in an unspeakable torment! Sorcerers and druids, that really dare to use this evil spell, can learn it in the ivory towers of Edron for 1800 gold coins.",
+      "magicLevel": 13,
+      "mana": 150,
+      "produces": {
+        "id": 2308,
+        "name": "soulfire rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 7
+    },
+    {
+      "id": 15,
+      "name": "Strong Haste",
+      "type": "Instant",
+      "words": "utani gran hur",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This spell is a strange one. It accelerates your movement, like \"Haste\" does - but much faster. It is said that this spell isn't altering your body - it is altering the time in which your body is moving. A dangerous spell, because no one knows what will happen if it is used often ...\n\nThose who dare can be happy about a great increase of their speed, at least for a short time. The spell can be learned by every sorcerer and druid if he pays the cost of 1300 gold coins to the spellcasters of Edron.",
+      "magicLevel": 8,
+      "mana": 100
+    },
+    {
+      "id": 30,
+      "name": "Sudden Death Rune",
+      "type": "Rune",
+      "words": "adori vita vis",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "In times long past some evil magicians developed this deadly spell to overcome their enemies. In recent history, the use of this useful spell has become quite common, though. The spell is stored on runes but the disadvantage is that since the rune just hurts a single being it is difficult to use against moving targets. But since every single rune is quite precious, the developers of the spell made sure that the rune doesn't unleash its power if the target was missed.\n\nThe rune is very useful in any fight, but especially useful in fights where the target doesn't move. Either that the caster himself is able to face his opponent or fellow adventurer distracts it. Only sorcerers are allowed knowledge of this special spell and have to pay 3000 gold coins to be allowed access to the teaching.",
+      "magicLevel": 25,
+      "mana": 220,
+      "produces": {
+        "id": 2268,
+        "name": "sudden death rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 15
+    },
+    {
+      "id": 10,
+      "name": "Summon Creature",
+      "type": "Instant",
+      "words": "utevo res",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "With this awesome spell the spellcaster is able to call a creature to do his bidding. While weak creatures drain the spellcaster quite a bit, the power needed to summon stronger creatures is enormous. To the surprise of the magic conclave some creatures proved to be resistant to summoning. The reason of this phenomenon is still under investigation. The amount of mana needed varies with the creature summoned. Thus, only a handful of powerful sorcerers and druids are able to summon a dragon, which demands over 800 mana.\n\nThe spell is popular in tournaments but also has its uses in fighting creatures that are usually above the spellcaster's abilities to confront. It is available only to druids and sorcerers for 2000 gold coins, but some paladins penetrated the secret of this spell and are thus able to cast it, too.",
+      "magicLevel": 16,
+      "mana": null
+    },
+    {
+      "id": 58,
+      "name": "Ultimate Explosion",
+      "type": "Instant",
+      "words": "exevo gran mas vis",
+      "premium": true,
+      "aggressive": true,
+      "vocations": [
+        "Sorcerer"
+      ],
+      "description": "Casting this spell, the magician attracts every piece of magic energy out of the air he can get and leads it to a gigantic explosion. Every living being in the vicinity gets a stroke of lightning. It is the most destructive spell known so far, and makes heavy demands on the abilities of the caster. Afterwards, the caster is quite exhausted and nearly defenseless against enemies that have survived the explosion.\n\nUse this spell only if you are surrounded by enemies and have no other chance to escape, but be careful that you don't hit any friends. Only sorcerers that fulfill the high requirements can learn this spell in the ivory towers of Edron for 8000 gold coins.",
+      "magicLevel": 40,
+      "mana": 800
+    },
+    {
+      "id": 14,
+      "name": "Ultimate Healing",
+      "type": "Instant",
+      "words": "exura vita",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Paladin",
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "This spell was invented by the druids, as historical records tell. It provided even stronger healing than the intense healing spell, being so strong as to heal any magician totally no matter how badly he was hurt. Since the sorcerers granted the druids access to several destructive spells, the druids were so kind to teach this spell to the sorcerers. Later on they were even ready to teach this knowledge to the paladins, a decision most regretted these days.\n\nAnyway, this spell is without doubt one of the most useful ones in past and present. As mentioned above, the spell is available to druids, sorcerers, and paladins for only 1000 gold coins.",
+      "magicLevel": 8,
+      "mana": 80
+    },
+    {
+      "id": 53,
+      "name": "Ultimate Healing Rune",
+      "type": "Rune",
+      "words": "adura vita",
+      "premium": false,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "The ultimate healing rune is propably the most frequently used rune by far, since most knights and even paladins rely heavily on its use. In times long past the gods of healing granted total healing to the user of those runes, but in recent history the magic has dwindled and the rune has lost this extraordinary effect. But still the healing effect is very remarkable.\n\nBeing a healing rune, the spell casting is limited to the druids who have to pay 1500 to aquire the knowledge, giving them an easy way to earn some money.",
+      "magicLevel": 11,
+      "mana": 100,
+      "produces": {
+        "id": 2273,
+        "name": "ultimate healing rune",
+        "count": 1
+      },
+      "reagent": {
+        "id": 2260,
+        "name": "blank rune"
+      },
+      "useMagicLevel": 4
+    },
+    {
+      "id": 16,
+      "name": "Ultimate Light",
+      "type": "Instant",
+      "words": "utevo vis lux",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Sorcerer",
+        "Druid"
+      ],
+      "description": "The development of light spells advanced even further. The magicians of Edron succeded in lengthening and intensifying the \"utevo gran lux\" spell so that dungeons can be illuminated light as day. No evil creature should now be able to surprise you out of a dark corner.\n\nThis spell is more difficult than the other light spells. Therefore it is available only to sorcerers and druids for 1600 gold coins in Edron.",
+      "magicLevel": 12,
+      "mana": 140
+    },
+    {
+      "id": 64,
+      "name": "Undead Legion",
+      "type": "Instant",
+      "words": "exana mas mort",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "This horrible spell is a further development of \"adana mort\". Unlike that spell, it rises skeletons out of every corpse around the caster. Such a sudden reinforcement can greatly surprise the attackers and turn the tide in a hopeless battle.\n\nThe magicians of Edron teach this spell only to druids, which have the best requirements for summoning and convincing life, for 2000 gold coins.",
+      "magicLevel": 15,
+      "mana": 400
+    },
+    {
+      "id": 70,
+      "name": "Wild Growth",
+      "type": "Instant",
+      "words": "exevo grav vita",
+      "premium": true,
+      "aggressive": false,
+      "vocations": [
+        "Druid"
+      ],
+      "description": "Druids know the secrets of life and nature. This spell allows them to revive seeds sleeping in the earth so that they sprout, quickly grow up, and form an impenetrable thicket. But these sprouts are weak and will soon collapse again, and the effect will be short-lived. Nevertheless, this spell can be quite useful to block a monster that is chasing you, so that you have time to flee.\n\nThe sage Eremo teaches this spell to elder druids, who are familiar with even the deepest secrets of life and nature, for 2000 gold pieces.",
+      "magicLevel": 13,
+      "mana": 220
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "name": "H.L.",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 12,
+      "body": 76,
+      "legs": 0,
+      "feet": 95
+    }
+  },
+  "trade": {
+    "sell": [
+      {
+        "id": 2376,
+        "keywords": [
+          "sword",
+          "swords"
+        ],
+        "price": 7
+      },
+      {
+        "id": 2377,
+        "keywords": [
+          "two handed sword",
+          "two handed swords"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2378,
+        "keywords": [
+          "battle axe",
+          "battle axes"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2380,
+        "keywords": [
+          "hand axe",
+          "hand axes"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2381,
+        "keywords": [
+          "halberd",
+          "halberds"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2382,
+        "keywords": [
+          "club",
+          "clubs"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2383,
+        "keywords": [
+          "spike sword",
+          "spike swords"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2384,
+        "keywords": [
+          "rapier",
+          "rapiers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2385,
+        "keywords": [
+          "sabre",
+          "sabres"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2386,
+        "keywords": [
+          "axe",
+          "axes"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2387,
+        "keywords": [
+          "double axe",
+          "double axes"
+        ],
+        "price": 70
+      },
+      {
+        "id": 2388,
+        "keywords": [
+          "hatchet",
+          "hatchets"
+        ],
+        "price": 7
+      },
+      {
+        "id": 2389,
+        "keywords": [
+          "spear",
+          "spears"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2390,
+        "keywords": [
+          "magic longsword",
+          "magic longswords"
+        ],
+        "price": 460
+      },
+      {
+        "id": 2391,
+        "keywords": [
+          "war hammer",
+          "war hammers"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2392,
+        "keywords": [
+          "fire sword",
+          "fire swords"
+        ],
+        "price": 335
+      },
+      {
+        "id": 2393,
+        "keywords": [
+          "giant sword",
+          "giant swords"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2394,
+        "keywords": [
+          "morning star",
+          "morning stars"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2395,
+        "keywords": [
+          "carlin sword",
+          "carlin swords"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2396,
+        "keywords": [
+          "ice rapier",
+          "ice rapiers"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2397,
+        "keywords": [
+          "longsword",
+          "longswords"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2399,
+        "keywords": [
+          "throwing star",
+          "throwing stars"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2400,
+        "keywords": [
+          "magic sword",
+          "magic swords"
+        ],
+        "price": 350
+      },
+      {
+        "id": 2401,
+        "keywords": [
+          "staff",
+          "staffs"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2402,
+        "keywords": [
+          "silver dagger",
+          "silver daggers"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2403,
+        "keywords": [
+          "knife",
+          "knives"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2404,
+        "keywords": [
+          "combat knife",
+          "combat knives"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2405,
+        "keywords": [
+          "sickle",
+          "sickles"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2406,
+        "keywords": [
+          "short sword",
+          "short swords"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2407,
+        "keywords": [
+          "bright sword",
+          "bright swords"
+        ],
+        "price": 280
+      },
+      {
+        "id": 2408,
+        "keywords": [
+          "warlord sword",
+          "warlord swords"
+        ],
+        "price": 360
+      },
+      {
+        "id": 2409,
+        "keywords": [
+          "serpent sword",
+          "serpent swords"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2410,
+        "keywords": [
+          "throwing knife",
+          "throwing knives"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2411,
+        "keywords": [
+          "poison dagger",
+          "poison daggers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2412,
+        "keywords": [
+          "katana",
+          "katanas"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2413,
+        "keywords": [
+          "broadsword",
+          "broad sword",
+          "broad swords",
+          "broadswords"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2414,
+        "keywords": [
+          "dragon lance",
+          "dragon lances"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2415,
+        "keywords": [
+          "great axe",
+          "great axes"
+        ],
+        "price": 300
+      },
+      {
+        "id": 2416,
+        "keywords": [
+          "crowbar",
+          "crowbars"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2417,
+        "keywords": [
+          "battle hammer",
+          "battle hammers"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2418,
+        "keywords": [
+          "golden sickle",
+          "golden sickles"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2419,
+        "keywords": [
+          "scimitar",
+          "scimitars"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2420,
+        "keywords": [
+          "machete",
+          "machetes"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2421,
+        "keywords": [
+          "thunder hammer",
+          "thunder hammers"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2422,
+        "keywords": [
+          "iron hammer",
+          "iron hammers"
+        ],
+        "price": 9
+      },
+      {
+        "id": 2423,
+        "keywords": [
+          "clerical mace",
+          "clerical maces"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2424,
+        "keywords": [
+          "silver mace",
+          "silver maces"
+        ],
+        "price": 270
+      },
+      {
+        "id": 2425,
+        "keywords": [
+          "obsidian lance",
+          "obsidian lances"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2426,
+        "keywords": [
+          "naginata",
+          "naginatas"
+        ],
+        "price": 80
+      },
+      {
+        "id": 2427,
+        "keywords": [
+          "guardian halberd",
+          "guardian halberds"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2428,
+        "keywords": [
+          "orcish axe",
+          "orcish axes"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2429,
+        "keywords": [
+          "barbarian axe",
+          "barbarian axes"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2430,
+        "keywords": [
+          "knight axe",
+          "knight axes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2431,
+        "keywords": [
+          "stonecutter axe",
+          "stonecutter axes"
+        ],
+        "price": 320
+      },
+      {
+        "id": 2432,
+        "keywords": [
+          "fire axe",
+          "fire axes"
+        ],
+        "price": 280
+      },
+      {
+        "id": 2455,
+        "keywords": [
+          "crossbow",
+          "crossbows"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2456,
+        "keywords": [
+          "bow",
+          "bows"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2457,
+        "keywords": [
+          "steel helmet",
+          "steel helmets"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2459,
+        "keywords": [
+          "iron helmet",
+          "iron helmets"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2461,
+        "keywords": [
+          "leather helmet",
+          "leather helmets"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2462,
+        "keywords": [
+          "devil helmet",
+          "devil helmets"
+        ],
+        "price": 80
+      },
+      {
+        "id": 2463,
+        "keywords": [
+          "plate armor",
+          "plate armors"
+        ],
+        "price": 110
+      },
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2466,
+        "keywords": [
+          "golden armor",
+          "golden armors"
+        ],
+        "price": 580
+      },
+      {
+        "id": 2467,
+        "keywords": [
+          "leather armor",
+          "leather armors"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2468,
+        "keywords": [
+          "studded legs"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2469,
+        "keywords": [
+          "dragon scale legs"
+        ],
+        "price": 180
+      },
+      {
+        "id": 2470,
+        "keywords": [
+          "golden legs"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2471,
+        "keywords": [
+          "golden helmet",
+          "golden helmets"
+        ],
+        "price": 420
+      },
+      {
+        "id": 2472,
+        "keywords": [
+          "magic plate armor",
+          "magic plate armors"
+        ],
+        "price": 720
+      },
+      {
+        "id": 2473,
+        "keywords": [
+          "viking helmet",
+          "viking helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2474,
+        "keywords": [
+          "winged helmet",
+          "winged helmets"
+        ],
+        "price": 320
+      },
+      {
+        "id": 2475,
+        "keywords": [
+          "warrior helmet",
+          "warrior helmets"
+        ],
+        "price": 75
+      },
+      {
+        "id": 2476,
+        "keywords": [
+          "knight armor",
+          "knight armors"
+        ],
+        "price": 140
+      },
+      {
+        "id": 2477,
+        "keywords": [
+          "knight legs"
+        ],
+        "price": 130
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2479,
+        "keywords": [
+          "strange helmet",
+          "strange helmets"
+        ],
+        "price": 55
+      },
+      {
+        "id": 2480,
+        "keywords": [
+          "legion helmet",
+          "legion helmets"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2481,
+        "keywords": [
+          "soldier helmet",
+          "soldier helmets"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2482,
+        "keywords": [
+          "studded helmet",
+          "studded helmets"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2483,
+        "keywords": [
+          "scale armor",
+          "scale armors"
+        ],
+        "price": 75
+      },
+      {
+        "id": 2484,
+        "keywords": [
+          "studded armor",
+          "studded armors"
+        ],
+        "price": 18
+      },
+      {
+        "id": 2485,
+        "keywords": [
+          "doublet",
+          "doublets"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2486,
+        "keywords": [
+          "rose armor",
+          "noble armor",
+          "noble armors",
+          "rose armors"
+        ],
+        "price": 140
+      },
+      {
+        "id": 2487,
+        "keywords": [
+          "crown armor",
+          "crown armors"
+        ],
+        "price": 210
+      },
+      {
+        "id": 2488,
+        "keywords": [
+          "crown legs"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2489,
+        "keywords": [
+          "dark armor",
+          "dark armors"
+        ],
+        "price": 130
+      },
+      {
+        "id": 2490,
+        "keywords": [
+          "dark helmet",
+          "dark helmets"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2491,
+        "keywords": [
+          "crown helmet",
+          "crown helmets"
+        ],
+        "price": 70
+      },
+      {
+        "id": 2492,
+        "keywords": [
+          "dragon scale mail",
+          "dragon scale mails"
+        ],
+        "price": 280
+      },
+      {
+        "id": 2493,
+        "keywords": [
+          "demon helmet",
+          "demon helmets"
+        ],
+        "price": 95
+      },
+      {
+        "id": 2494,
+        "keywords": [
+          "demon armor",
+          "demon armors"
+        ],
+        "price": 195
+      },
+      {
+        "id": 2495,
+        "keywords": [
+          "demon legs"
+        ],
+        "price": 84
+      },
+      {
+        "id": 2496,
+        "keywords": [
+          "horned helmet",
+          "horned helmets"
+        ],
+        "price": 155
+      },
+      {
+        "id": 2509,
+        "keywords": [
+          "steel shield",
+          "steel shields"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2513,
+        "keywords": [
+          "battle shield",
+          "battle shields"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2514,
+        "keywords": [
+          "mastermind shield",
+          "mastermind shields"
+        ],
+        "price": 550
+      },
+      {
+        "id": 2515,
+        "keywords": [
+          "guardian shield",
+          "guardian shields"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2516,
+        "keywords": [
+          "dragon shield",
+          "dragon shields"
+        ],
+        "price": 115
+      },
+      {
+        "id": 2517,
+        "keywords": [
+          "unholy shield",
+          "shield of honour",
+          "shield of honours",
+          "unholy shields"
+        ],
+        "price": 520
+      },
+      {
+        "id": 2518,
+        "keywords": [
+          "beholder shield",
+          "beholder shields"
+        ],
+        "price": 79
+      },
+      {
+        "id": 2519,
+        "keywords": [
+          "crown shield",
+          "crown shields"
+        ],
+        "price": 109
+      },
+      {
+        "id": 2520,
+        "keywords": [
+          "demon shield",
+          "demon shields"
+        ],
+        "price": 130
+      },
+      {
+        "id": 2521,
+        "keywords": [
+          "dark shield",
+          "dark shields"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2522,
+        "keywords": [
+          "great shield",
+          "great shields"
+        ],
+        "price": 480
+      },
+      {
+        "id": 2523,
+        "keywords": [
+          "blessed shield",
+          "blessed shields"
+        ],
+        "price": 650
+      },
+      {
+        "id": 2524,
+        "keywords": [
+          "ornamented shield",
+          "ornamented shields"
+        ],
+        "price": 45
+      },
+      {
+        "id": 2525,
+        "keywords": [
+          "dwarven shield",
+          "dwarven shields"
+        ],
+        "price": 55
+      },
+      {
+        "id": 2526,
+        "keywords": [
+          "studded shield",
+          "studded shields"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2527,
+        "keywords": [
+          "rose shield",
+          "rose shields"
+        ],
+        "price": 49
+      },
+      {
+        "id": 2528,
+        "keywords": [
+          "tower shield",
+          "tower shields"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2529,
+        "keywords": [
+          "black shield",
+          "black shields"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2530,
+        "keywords": [
+          "copper shield",
+          "copper shields"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2531,
+        "keywords": [
+          "viking shield",
+          "viking shields"
+        ],
+        "price": 35
+      },
+      {
+        "id": 2532,
+        "keywords": [
+          "ancient shield",
+          "ancient shields"
+        ],
+        "price": 49
+      },
+      {
+        "id": 2533,
+        "keywords": [
+          "griffin shield",
+          "griffin shields"
+        ],
+        "price": 59
+      },
+      {
+        "id": 2534,
+        "keywords": [
+          "vampire shield",
+          "vampire shields"
+        ],
+        "price": 119
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

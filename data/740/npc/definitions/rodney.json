@@ -1,0 +1,72 @@
+{
+  "name": "Rodney",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 95,
+      "body": 100,
+      "legs": 116,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2681,
+        "keywords": [
+          "grape",
+          "grapes"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2679,
+        "keywords": [
+          "cherry",
+          "cherries"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2674,
+        "keywords": [
+          "apple",
+          "red apple",
+          "red apples",
+          "apples"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2673,
+        "keywords": [
+          "pear",
+          "pears"
+        ],
+        "price": 4
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Apples, cherries, grapes and pears! All fresh, all tasty!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

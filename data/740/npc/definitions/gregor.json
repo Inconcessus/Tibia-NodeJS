@@ -1,0 +1,31 @@
+{
+  "name": "Gregor",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 100,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 38,
+      "body": 38,
+      "legs": 38,
+      "feet": 38
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

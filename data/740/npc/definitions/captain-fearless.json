@@ -1,0 +1,35 @@
+{
+  "name": "Captain Fearless",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 19,
+      "body": 113,
+      "legs": 95,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Passages to Thais, Carlin, Ab'Dendriel, Edron, Darashia, and Ankrahmun."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

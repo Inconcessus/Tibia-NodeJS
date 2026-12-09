@@ -1,0 +1,35 @@
+{
+  "name": "Harkath Bloodblade",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 92,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 76,
+      "body": 38,
+      "legs": 38,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hail general",
+      "salutations general",
+      "hail",
+      "salutations"
+    ]
+  }
+}

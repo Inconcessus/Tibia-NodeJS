@@ -1,0 +1,59 @@
+{
+  "name": "Jimbin",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 88,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 97,
+      "body": 69,
+      "legs": 58,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2012,
+        "keywords": [
+          "beer",
+          "mug",
+          "mugs",
+          "beers"
+        ],
+        "price": 2,
+        "subtype": 3
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "water",
+          "waters"
+        ],
+        "price": 1,
+        "subtype": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "hello maryza",
+      "hi maryza"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello jimbin",
+      "hi jimbin"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+
+    <meta charset="utf-8" />
+
+    <meta name="description" content="Who is online on a Forby realm" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e0e0e" />
+
+    <title>Realm</title>
+
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/home.css" />
+
+    <script type="module" src="/realm/realm.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <main class="page">
+
+      <a class="back-link" href="/">&#10094;&#10094; All realms</a>
+
+      <!-- Realm identity, filled from the login server status -->
+      <section class="panel">
+        <div class="panel-header">
+          <h1 id="realm-title" class="realm-title">Loading&hellip;</h1>
+          <p id="realm-meta" class="realms-summary"></p>
+        </div>
+        <div class="realm-actions">
+          <a id="find-character" class="browse-link" hidden>View Characters &#10095;</a>
+          <a id="browse-highscores" class="browse-link" hidden>View Highscores &#10095;</a>
+          <a id="browse-guilds" class="browse-link" hidden>View Guilds &#10095;</a>
+          <a id="browse-houses" class="browse-link" hidden>View Houses &#10095;</a>
+        </div>
+      </section>
+
+      <!-- Who is online in this realm -->
+      <section class="panel" aria-labelledby="players-heading">
+        <div class="panel-header">
+          <h2 id="players-heading">Players online</h2>
+          <p id="players-summary" class="realms-summary"></p>
+        </div>
+        <div id="players" class="table-wrap"></div>
+      </section>
+
+      <!-- The latest deaths across this realm, shown only when it publishes a world API -->
+      <section class="panel" id="deaths-panel" aria-labelledby="deaths-heading" hidden>
+        <div class="panel-header">
+          <h2 id="deaths-heading">Latest deaths</h2>
+        </div>
+        <div id="deaths" class="table-wrap"></div>
+      </section>
+
+    </main>
+
+  </body>
+
+</html>

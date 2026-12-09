@@ -1,0 +1,31 @@
+{
+  "name": "Aneus",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 0,
+      "body": 50,
+      "legs": 58,
+      "feet": 116
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

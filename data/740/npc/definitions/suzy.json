@@ -1,0 +1,35 @@
+{
+  "name": "Suzy",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 78,
+      "body": 10,
+      "legs": 96,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Yes indeed, it's a wise idea to change your heavy gold into platinum coins."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./client:/usr/share/nginx/html:ro
+      - ./nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+    environment:
+      BASE_DOMAIN: inconcessus.localhost
+      NGINX_ENVSUBST_FILTER: BASE_DOMAIN
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

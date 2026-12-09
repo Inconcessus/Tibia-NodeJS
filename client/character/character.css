@@ -1,0 +1,209 @@
+/* Character page: builds on the landing theme tokens defined in home.css */
+
+.character-title {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* The search field that filters the character list by name */
+.character-search {
+  min-width: 160px;
+  padding: 6px 10px;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: #17140f;
+  background-image: var(--surface-control);
+}
+
+.character-search:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* The box that finds a character by name */
+.search-form {
+  display: flex;
+  gap: 8px;
+  padding: 16px;
+}
+
+.search-form .character-search {
+  flex: 1 1 auto;
+}
+
+.search-button {
+  padding: 6px 16px;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: #2c2622;
+  background-image: var(--surface);
+}
+
+.search-button:hover {
+  border-color: var(--accent);
+}
+
+/* Detail header: the character identity and a muted line of facts */
+.character-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* The identity row places the outfit beside the details and skills columns */
+.character-identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 16px;
+}
+
+/* The details and skills columns that sit next to the outfit */
+.identity-column {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.column-title {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* The outfit square, shown only when the player's cached client files can render the sprite */
+.outfit-frame {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: normal;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: #17140f;
+  background-image: var(--surface-control);
+  image-rendering: pixelated;
+}
+
+/* The composed 64x64 outfit sprite, drawn crisp inside its frame */
+.outfit-sprite {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+/* Statistics as a compact list of label/value lines */
+.stat-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  /* The negative margin lets the zebra band extend past the label/value while they stay aligned with the column */
+  margin: 0 -8px;
+  padding: 4px 8px;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+}
+
+.stat-line:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.stat-line:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.stat-value {
+  text-align: right;
+}
+
+/* Single-fact panels (guild, house) */
+.panel-body {
+  padding: 16px;
+}
+
+.info-value {
+  margin: 0;
+  font-size: 15px;
+}
+
+.info-note {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Guild link inside its panel, matching the listing link style */
+.table-link {
+  color: white;
+  text-decoration: none;
+}
+
+.table-link:hover {
+  color: var(--accent);
+}
+
+/* Skills: a compact labelled progress bar per skill */
+.skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skill-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.skill-name {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.skill-level {
+  font-size: 12px;
+  color: var(--accent);
+}
+
+.skill-track {
+  height: 5px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.skill-fill {
+  height: 100%;
+  background-color: var(--online);
+}

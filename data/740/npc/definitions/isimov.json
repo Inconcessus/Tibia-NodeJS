@@ -1,0 +1,35 @@
+{
+  "name": "Isimov",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 115,
+      "body": 0,
+      "legs": 19,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "The life of a dwarf is an eternal struggle. It hardens us and makes us the fine race we are, jawoll."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

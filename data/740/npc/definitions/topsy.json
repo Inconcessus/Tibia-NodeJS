@@ -1,0 +1,75 @@
+{
+  "name": "Topsy",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 78,
+      "body": 52,
+      "legs": 64,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "mana fluid",
+          "mana fluids"
+        ],
+        "price": 55,
+        "subtype": 7
+      },
+      {
+        "id": 2260,
+        "keywords": [
+          "blank rune",
+          "blank runes"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2175,
+        "keywords": [
+          "spellbook",
+          "spellbooks"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Runes, health and mana potions! Have a look!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

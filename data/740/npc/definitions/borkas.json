@@ -1,0 +1,67 @@
+{
+  "name": "Borkas",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 77,
+      "body": 43,
+      "legs": 38,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 1739,
+        "keywords": [
+          "crate",
+          "crates"
+        ],
+        "price": 10,
+        "premium": true
+      },
+      {
+        "id": 1740,
+        "keywords": [
+          "chest",
+          "chests"
+        ],
+        "price": 10,
+        "premium": true
+      },
+      {
+        "id": 1738,
+        "keywords": [
+          "box",
+          "boxes"
+        ],
+        "price": 10,
+        "premium": true
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voiceTime": 250,
+    "voices": [
+      "Get your furniture here. Or don't. Whatever."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Ashtamor",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 19,
+      "body": 114,
+      "legs": 76,
+      "feet": 114
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2008,
+        "keywords": [
+          "vase",
+          "vases"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2023,
+        "keywords": [
+          "amphora",
+          "amphoras"
+        ],
+        "price": 4
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "The passage to the afterlife is filled with obstacles, but I can help you with my wares."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings"
+    ]
+  }
+}

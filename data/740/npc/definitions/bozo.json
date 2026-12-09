@@ -1,0 +1,38 @@
+{
+  "name": "Bozo",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 88,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 86,
+      "body": 93,
+      "legs": 82,
+      "feet": 79
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Come chat with ol' Bozo!",
+      "Do you know the one with the dragon? Where - and then ... hahahaha! Oh no, I guess I ruined it.",
+      "The fools' guild? Are you serious? No, of course not! Hahaha!",
+      "Welcome, welcome, step closer!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

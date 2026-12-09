@@ -1,0 +1,30 @@
+{
+  "name": "Lungelen",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 106,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 77,
+      "body": 19,
+      "legs": 95,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

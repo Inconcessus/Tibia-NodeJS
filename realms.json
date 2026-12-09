@@ -1,0 +1,123 @@
+[
+  {
+    "id": 0,
+    "name": "Eghyndor",
+    "subdomain": "eghyndor",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "api": 2223,
+    "location": "Netherlands",
+    "recommended": true,
+    "enabled": true,
+    "status": "Non-PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 1,
+    "name": "Ihlume",
+    "subdomain": "Ihlume",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 2,
+    "name": "Thimuil",
+    "subdomain": "Thimuil",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 3,
+    "name": "Luymbriel",
+    "subdomain": "luymbriel",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 4,
+    "name": "Obron",
+    "subdomain": "obron",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 5,
+    "name": "Brocan",
+    "subdomain": "brocan",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 6,
+    "name": "Grention",
+    "subdomain": "grention",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 7,
+    "name": "Xyeong",
+    "subdomain": "xyeong",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 8,
+    "name": "Rufelion",
+    "subdomain": "rufelion",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  },
+  {
+    "id": 9,
+    "name": "Enon",
+    "subdomain": "enon",
+    "hostname": "127.0.0.1",
+    "port": 2222,
+    "location": "Germany",
+    "recommended": false,
+    "enabled": false,
+    "status": "PvP",
+    "algorithm": "sha256"
+  }
+]

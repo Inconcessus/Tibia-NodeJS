@@ -1,0 +1,106 @@
+{
+  "name": "Thomas",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 116,
+      "body": 11,
+      "legs": 101,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 1968,
+        "keywords": [
+          "document",
+          "documents"
+        ],
+        "price": 12
+      },
+      {
+        "id": 1969,
+        "keywords": [
+          "parchment",
+          "written parchment",
+          "written parchments",
+          "parchments"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2175,
+        "keywords": [
+          "spellbook",
+          "spellbooks"
+        ],
+        "price": 150
+      },
+      {
+        "id": 1971,
+        "keywords": [
+          "brown book",
+          "book",
+          "books",
+          "brown books"
+        ],
+        "price": 15
+      },
+      {
+        "id": 1972,
+        "keywords": [
+          "black book",
+          "black books"
+        ],
+        "price": 15
+      },
+      {
+        "id": 1973,
+        "keywords": [
+          "small book",
+          "small books"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2600,
+        "keywords": [
+          "inkwell",
+          "inkwells"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voiceTime": 250,
+    "voices": [
+      "The Horn of Plenty is always open for tired adventurers."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

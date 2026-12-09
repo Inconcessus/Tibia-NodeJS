@@ -1,0 +1,133 @@
+{
+  "name": "Blind Orc",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 90,
+  "outfit": {
+    "id": 5,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2385,
+        "keywords": [
+          "goshak charcha",
+          "sabre",
+          "sabres",
+          "goshak charchas"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2406,
+        "keywords": [
+          "goshak burka",
+          "short sword",
+          "short swords",
+          "goshak burkas"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2376,
+        "keywords": [
+          "goshak burka bata",
+          "sword",
+          "swords",
+          "goshak burka batas"
+        ],
+        "price": 85
+      },
+      {
+        "id": 2388,
+        "keywords": [
+          "goshak hakhak",
+          "hatchet",
+          "hatchets",
+          "goshak hakhaks"
+        ],
+        "price": 85
+      },
+      {
+        "id": 2467,
+        "keywords": [
+          "goshak bora",
+          "leather armor",
+          "leather armors",
+          "goshak boras"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2484,
+        "keywords": [
+          "goshak tulak bora",
+          "studded armor",
+          "studded armors",
+          "goshak tulak boras"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2482,
+        "keywords": [
+          "goshak grofa",
+          "studded helmet",
+          "studded helmets",
+          "goshak grofas"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "goshak donga",
+          "brass shield",
+          "brass shields",
+          "goshak dongas"
+        ],
+        "price": 65
+      },
+      {
+        "id": 2456,
+        "keywords": [
+          "goshak batuk",
+          "bow",
+          "bows",
+          "goshak batuks"
+        ],
+        "price": 400
+      },
+      {
+        "id": 2544,
+        "keywords": [
+          "goshak pixo",
+          "arrow",
+          "arrows",
+          "goshak pixos"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "futchi"
+    ],
+    "greetings": [
+      "charach"
+    ]
+  }
+}

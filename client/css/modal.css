@@ -1,0 +1,379 @@
+.modal-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.modal {
+  position: absolute;
+  z-index: 30000;
+  box-shadow: 0 0 10px 0 black;
+}
+
+.modal-header {
+  cursor: grab;
+  padding-left: 4px;
+}
+
+.modal-header > .title {
+  flex: 1 1 auto;
+}
+
+.modal > .body {
+  justify-content: center;
+  padding: 12px;
+}
+
+.modal > .footer {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+.modal > .footer:has(> button) {
+  border-top: 1px solid rgba(0, 0, 0, 0.55);
+  gap: 8px;
+  min-width: 228px;
+  padding: 10px 8px 8px;
+}
+
+.modal > .footer > button {
+  box-sizing: border-box;
+  min-height: 24px;
+  padding: 4px 10px;
+}
+
+.modal .modal-label {
+  color: #e4e4e4;
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.modal .modal-label-danger {
+  color: #e9a3a3;
+}
+
+/* The live numeric readout sits opposite its slider label */
+.modal .modal-value {
+  color: #e4e4e4;
+  font-size: 9px;
+  margin-left: auto;
+}
+
+/* A field only explains what is wrong with it once it has been marked invalid. */
+.modal .modal-field-error {
+  display: none;
+}
+
+.modal .modal-field.invalid > .modal-field-error {
+  display: block;
+}
+
+.modal .modal-field.invalid > input {
+  border-color: #a35b5b;
+  box-shadow: 0 0 4px rgba(163, 91, 91, 0.45);
+}
+
+.modal .modal-label-row {
+  align-items: center;
+  display: flex;
+  gap: 4px;
+}
+
+.modal .modal-info-icon {
+  cursor: help;
+}
+
+.modal .modal-form,
+.modal .modal-section,
+.modal .modal-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.modal .modal-form {
+  gap: 4px;
+  min-width: 220px;
+}
+
+.modal .modal-section {
+  gap: 6px;
+}
+
+/* A tab strip fronts the panels; only the active panel is laid out. */
+.modal .modal-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.modal .modal-tab {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-height: 24px;
+  min-width: 0;
+  padding: 4px 6px;
+}
+
+.modal .modal-tab.active {
+  background-image: var(--surface-raised);
+  border-color: grey;
+  color: #fff;
+}
+
+.modal .modal-tab-panel:not(.active) {
+  display: none;
+}
+
+.modal .modal-field {
+  gap: 4px;
+}
+
+.modal .modal-row {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.modal .modal-row > input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.modal .modal-checkbox {
+  align-items: center;
+  display: flex;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.modal .modal-checkbox > input {
+  flex: 0 0 auto;
+}
+
+.modal .modal-button,
+.modal .modal-icon-button {
+  box-sizing: border-box;
+  min-height: 24px;
+}
+
+.modal .modal-button {
+  min-width: 72px;
+  padding: 4px 10px;
+}
+
+.modal .modal-icon-button {
+  flex: 0 0 24px;
+  height: 24px;
+  padding: 0;
+  width: 24px;
+}
+
+.ignore-wrapper,
+.hotkey-wrapper {
+  width: 260px;
+  align-self: center;
+}
+
+#hotkey-select,
+#ignore-select {
+  max-height: 120px;
+}
+
+/* The world beside a character is colored by what it last reported to the login server. */
+.world-online {
+  color: #9ad39a;
+}
+
+.world-offline {
+  color: #c99494;
+}
+
+.account-status {
+  text-align: center;
+  cursor: help;
+  margin: 0;
+}
+
+.account-status.premium {
+  color: #f0c000;
+}
+
+.account-status.free {
+  color: #9aa0a6;
+}
+
+.premium-coin {
+  align-self: center;
+  display: none;
+}
+
+#character-modal:has(.account-status.premium) .premium-coin {
+  display: block;
+}
+
+.premium-expiration {
+  color: #c9c9c9;
+  margin-top: -6px;
+  text-align: center;
+}
+
+.premium-upgrade-link {
+  color: #f0c000;
+}
+
+.death-message {
+  text-align: center;
+  color: #e9a3a3;
+  display: block;
+  line-height: 1.4;
+  max-width: 320px;
+}
+
+/* Lives at body level, so it centers on the viewport itself instead of a wrapper */
+#error-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Stack the instruction above the exception instead of the default row */
+#error-modal .body {
+  flex-direction: column;
+  align-items: center;
+}
+
+/* The lead-in that asks the player to send the report on */
+.error-instruction {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+/* The raw error text: left-aligned, monospaced, and scrollable when a stack is long */
+.error-message {
+  color: #e9a3a3;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.4;
+  margin: 0;
+  max-width: 480px;
+  max-height: 240px;
+  overflow: auto;
+  scrollbar-width: thin;
+  text-align: left;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+#book-text-area {
+  height: 280px;
+  resize: none;
+  width: 240px;
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  background-image: var(--surface-control);
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 32px 4px 4px 16px;
+  line-height: 1.5;
+}
+
+#book-text-length {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  color: grey;
+}
+
+#book-text-info {
+  color: grey;
+  margin: 4px;
+  text-align: center;
+  font-style: italic;
+}
+
+#book-text-area:disabled {
+  color: grey;
+}
+
+#book-text-area:focus {
+  outline: none;
+}
+
+.move-item-wrapper {
+  display: flex;
+}
+
+.move-item-wrapper-inner {
+  display: flex;
+  flex: 1 1;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+.move-item-wrapper-inner .slider {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.move-item-count-input {
+  flex: 0 0 auto;
+  text-align: center;
+  width: 48px;
+  padding: 2px 4px;
+  font-size: 11px;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.move-item-count-input::-webkit-outer-spin-button,
+.move-item-count-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#character-modal {
+  min-width: 180px;
+}
+
+.trade-column-wrapper {
+  text-align: center;
+}
+
+.trade-column {
+  min-width: 180px;
+  margin: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 36px);
+  justify-content: center;
+  scrollbar-width: thin;
+}
+
+.trade-column.accepted {
+  animation: accepted-glow 0.5s ease-in-out infinite;
+}
+
+@keyframes accepted-glow {
+  0%, 100% {
+    box-shadow:
+      inset 0 0 0 1px rgba(80, 255, 120, 0.7),
+      inset 0 0 10px rgba(80, 255, 120, 0.12),
+      0 0 4px rgba(80, 255, 120, 0.18);
+  }
+
+  50% {
+    box-shadow:
+      inset 0 0 0 1px rgba(120, 255, 150, 0.8),
+      inset 0 0 12px rgba(80, 255, 120, 0.16),
+      0 0 6px rgba(80, 255, 120, 0.24);
+  }
+}

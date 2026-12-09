@@ -1,0 +1,30 @@
+{
+  "name": "Muzir",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 95,
+      "body": 4,
+      "legs": 11,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Sherry McRonald",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 78,
+      "body": 94,
+      "legs": 38,
+      "feet": 58
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2679,
+        "keywords": [
+          "cherry",
+          "cherr",
+          "cherries"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2682,
+        "keywords": [
+          "melon",
+          "melons"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2683,
+        "keywords": [
+          "pumpkin",
+          "pumpkins"
+        ],
+        "price": 10
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

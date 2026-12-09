@@ -1,0 +1,31 @@
+{
+  "name": "Marlene",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 96,
+      "body": 111,
+      "legs": 16,
+      "feet": 96
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

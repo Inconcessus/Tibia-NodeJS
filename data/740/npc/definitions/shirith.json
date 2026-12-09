@@ -1,0 +1,48 @@
+{
+  "name": "Shirith",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 144,
+    "details": {
+      "head": 59,
+      "body": 97,
+      "legs": 58,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2088,
+        "keywords": [
+          "key",
+          "silver key",
+          "silver keies",
+          "keies"
+        ],
+        "price": 50,
+        "actionId": 3033
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "asha thrazi"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Captain Jack",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 132,
+    "details": {
+      "head": 19,
+      "body": 70,
+      "legs": 95,
+      "feet": 115
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

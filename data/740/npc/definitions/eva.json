@@ -1,0 +1,35 @@
+{
+  "name": "Eva",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 96,
+      "body": 60,
+      "legs": 95,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Better change your heavy gold into platinum, it keeps your pockets light."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

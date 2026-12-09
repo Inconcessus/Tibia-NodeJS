@@ -1,0 +1,35 @@
+{
+  "name": "Allen",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 76,
+      "body": 43,
+      "legs": 38,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Hey, need some furniture for your house? Come to the Plank and Treasurechest Market!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

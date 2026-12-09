@@ -1,0 +1,17 @@
+/* CSS for the context menu */
+.contextmenu {
+  position: absolute;
+  width: 96px;
+  min-width: 96px;
+  border-radius: 0;
+}
+
+.contextmenu-header {
+  justify-content: center;
+}
+
+.contextmenu button {
+  width: 100%;
+  padding: 4px;
+  border: 0;
+}

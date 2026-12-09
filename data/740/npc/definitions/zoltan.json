@@ -1,0 +1,30 @@
+{
+  "name": "Zoltan",
+  "sex": "male",
+  "health": 1,
+  "healthMax": 1,
+  "speed": 96,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 95,
+      "body": 94,
+      "legs": 95,
+      "feet": 57
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

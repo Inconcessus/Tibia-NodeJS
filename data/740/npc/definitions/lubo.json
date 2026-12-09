@@ -1,0 +1,100 @@
+{
+  "name": "Lubo",
+  "sex": "male",
+  "health": 1,
+  "healthMax": 1,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 38,
+      "body": 39,
+      "legs": 96,
+      "feet": 114
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2031,
+        "keywords": [
+          "water hose",
+          "waterskin",
+          "waterskins",
+          "water hoses"
+        ],
+        "price": 10,
+        "subtype": 1
+      },
+      {
+        "id": 1988,
+        "keywords": [
+          "backpack",
+          "backpacks"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "fishing rod",
+          "fishing rods"
+        ],
+        "price": 175
+      },
+      {
+        "id": 2416,
+        "keywords": [
+          "crowbar",
+          "crowbars"
+        ],
+        "price": 260
+      },
+      {
+        "id": 2674,
+        "keywords": [
+          "apple",
+          "red apple",
+          "red apples",
+          "apples"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Stop by and rest a while, tired adventurer! Have a look at my wares!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

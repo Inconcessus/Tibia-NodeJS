@@ -1,0 +1,31 @@
+#text-wrapper {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  pointer-events: none;
+  z-index: 10000;
+}
+
+.text-bubble {
+  text-align: center;
+  word-break: break-word;
+  max-width: 256px;
+}
+
+.character-nameplate-wrapper {
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+}
+
+.character-nameplate-bar {
+  margin: 0 auto;
+  width: 32px;
+  background-color: black;
+  border: 1px solid var(--border-color);
+}
+
+.character-nameplate-health {
+  transform-origin: left center;
+  height: 2px;
+}

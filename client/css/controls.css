@@ -1,0 +1,27 @@
+/*
+ * Touch controls window
+ * MOVE and TURN sit in a draggable window rather than over the game screen, so they
+ * never fall under a tap meant for the world. One hand holds a button while the other
+ * points, so the buttons are sized as large touch targets. The window manager only
+ * opens this window on a touch device.
+ */
+
+#control-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+#control-buttons > button {
+  flex: 1 1 0;
+  height: 56px;
+  color: white;
+  font-size: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-image: var(--surface-raised);
+  touch-action: none;
+}
+
+#control-buttons > button.active {
+  background-image: var(--surface-control);
+}

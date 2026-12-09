@@ -1,0 +1,35 @@
+{
+  "name": "Zebron",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 88,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 95,
+      "body": 15,
+      "legs": 109,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Hey mate, up for a game of dice?"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

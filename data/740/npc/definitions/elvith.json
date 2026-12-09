@@ -1,0 +1,68 @@
+{
+  "name": "Elvith",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 144,
+    "details": {
+      "head": 76,
+      "body": 3,
+      "legs": 0,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2071,
+        "keywords": [
+          "lyre",
+          "lyres"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2072,
+        "keywords": [
+          "lute",
+          "lutes"
+        ],
+        "price": 195
+      },
+      {
+        "id": 2073,
+        "keywords": [
+          "drum",
+          "drums"
+        ],
+        "price": 140
+      },
+      {
+        "id": 2075,
+        "keywords": [
+          "simple fanfare",
+          "simple fanfares"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

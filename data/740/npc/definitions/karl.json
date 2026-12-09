@@ -1,0 +1,46 @@
+{
+  "name": "Karl",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 96,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 58,
+      "body": 68,
+      "legs": 109,
+      "feet": 131
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2012,
+        "keywords": [
+          "beer",
+          "mug",
+          "mugs",
+          "beers"
+        ],
+        "price": 20,
+        "subtype": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

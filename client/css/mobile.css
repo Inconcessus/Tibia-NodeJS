@@ -1,0 +1,129 @@
+#toggle-chat-button {
+  display: none;
+}
+
+#rotate-device {
+  display: none;
+}
+
+/* A quick left-right shimmy every couple of seconds, still in between */
+@keyframes rotate-device-shake {
+  0%, 55%, 100% { transform: translateX(0) rotate(0); }
+  63% { transform: translateX(-5px) rotate(-5deg); }
+  71% { transform: translateX(5px) rotate(5deg); }
+  79% { transform: translateX(-5px) rotate(-5deg); }
+  87% { transform: translateX(4px) rotate(4deg); }
+  95% { transform: translateX(-2px) rotate(-2deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #rotate-device .rotate-device-inner img {
+    animation: none;
+  }
+
+}
+
+@media (pointer: coarse) and (orientation: portrait) {
+
+  #rotate-device {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483647;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    text-align: center;
+    background: radial-gradient(circle at 50% 38%,
+      #f0b678 0%,
+      #d1804a 30%,
+      #6a7aa8 60%,
+      #3f5488 82%,
+      #223868 100%);
+    color: white;
+  }
+
+  .rotate-device-inner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    font-size: 16px;
+    text-shadow:
+      -1px -1px 0 rgba(0, 0, 0, 0.75),
+       1px -1px 0 rgba(0, 0, 0, 0.75),
+      -1px  1px 0 rgba(0, 0, 0, 0.75),
+       1px  1px 0 rgba(0, 0, 0, 0.75),
+       0    1px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .rotate-device-inner img {
+    animation: rotate-device-shake 2.6s ease-in-out infinite;
+  }
+
+  .rotate-device-icon {
+    font-size: 48px;
+  }
+
+}
+
+@media not all and (pointer: coarse) {
+
+  .modal-tab[data-tab="mobile"],
+  .modal-tab-panel[data-tab="mobile"] {
+    display: none;
+  }
+
+}
+
+@media (max-height: 540px) {
+
+  .column {
+    flex: 0 0 160px;
+    max-width: 160px;
+    min-width: 160px;
+    width: 160px;
+  }
+
+  .main {
+    min-width: 0;
+  }
+
+  .canvas-wrapper {
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .main .lower {
+    display: none;
+  }
+
+  #game-wrapper.compact-chat-open .main .lower {
+    display: flex;
+    flex: 0 0 140px;
+  }
+
+  .chat-resize-handle {
+    display: none;
+  }
+
+  #toggle-chat-button {
+    display: block;
+  }
+
+  .window > .body.container,
+  #skill-window > .body,
+  #friend-window > .body,
+  #battle-window > .body {
+    resize: none;
+  }
+
+  #skill-window > .body,
+  .window > .body.container,
+  .window > .body.battle-list {
+    max-height: none;
+  }
+
+}

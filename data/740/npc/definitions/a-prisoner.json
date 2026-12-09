@@ -1,0 +1,45 @@
+{
+  "name": "A Prisoner",
+  "sex": "male",
+  "health": 1,
+  "healthMax": 1,
+  "speed": 130,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 81,
+      "body": 40,
+      "legs": 55,
+      "feet": 94
+    }
+  },
+  "trade": {
+    "sell": [
+      {
+        "id": 2260,
+        "keywords": [
+          "rune",
+          "blank rune",
+          "blank runes",
+          "runes"
+        ],
+        "price": 10
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

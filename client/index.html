@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+
+    <meta charset="utf-8" />
+
+    <!-- Metadata -->
+    <meta name="description" content="Forby HTML5 Open Tibia" />
+    <meta name="keywords" content="HTML5, JavaScript, NodeJS, Open Tibia, Forby" />
+    <meta name="author" content="Forby" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e0e0e" />
+
+    <!-- Launch fullscreen when the page is added to the home screen as a web app -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Forby" />
+    <link rel="apple-touch-icon" href="/png/forby.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <title>Forby</title>
+
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/home.css" />
+
+    <script type="module" src="/home.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <main class="page">
+
+      <!-- Hero -->
+      <header class="hero">
+        <img class="hero-logo" src="/png/forby.png" alt="Forby" width="68" height="68" />
+        <h1 class="hero-title">Forby 7.4 BETA</h1>
+        <p class="hero-subtitle">HTML5 Classic Open Tibia Server</p>
+        <div>
+          <a class="play-button" href="/play/">Play Online</a>
+          <a class="play-button" href="https://discord.gg/jhTKEmn3Gm">Join Discord</a>
+        </div>
+      </header>
+
+      <!-- Latest updates, rendered newest-first from /news.json by the page script -->
+      <section class="panel" aria-labelledby="news-heading">
+        <div class="panel-header">
+          <h2 id="news-heading">News</h2>
+        </div>
+        <div id="news" class="news-list">
+          <p class="news-body">Loading the latest news&hellip;</p>
+        </div>
+      </section>
+
+      <!-- Live realm status from the login server -->
+      <section class="panel" aria-labelledby="realms-heading">
+        <div class="panel-header">
+          <h2 id="realms-heading">Realms</h2>
+          <p id="realms-summary" class="realms-summary">Loading realm status&hellip;</p>
+        </div>
+        <div id="realms" class="realms-grid"></div>
+      </section>
+
+      <!-- The game library: static content that never changes between realms -->
+      <section class="panel" aria-labelledby="library-heading">
+        <div class="panel-header">
+          <h2 id="library-heading">Library</h2>
+        </div>
+        <div class="library-grid">
+          <a class="library-card" href="/creatures/">
+            <span class="library-card-title">Creatures</span>
+            <span class="library-card-note">Every monster in the game, with its statistics, look, and immunities.</span>
+          </a>
+          <a class="library-card" href="/spells/">
+            <span class="library-card-title">Spells</span>
+            <span class="library-card-note">Every player spell, with its magic words, requirements, and mana cost.</span>
+          </a>
+          <a class="library-card" href="/experience/">
+            <span class="library-card-title">Experience</span>
+            <span class="library-card-note">The experience required to reach every level, up to level 200.</span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>Forby &middot; HTML5 Open Tibia</span>
+        <span class="footer-sep">&middot;</span>
+        <a href="/faq/">FAQ</a>
+        <span class="footer-sep">&middot;</span>
+        <a href="/rules/">Rules</a>
+      </footer>
+
+    </main>
+
+  </body>
+
+</html>

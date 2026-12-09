@@ -1,0 +1,35 @@
+{
+  "name": "Chemar",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 95,
+      "body": 3,
+      "legs": 14,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Ask me if you need letters or parcels. I'll deliver them via airmail, of course!",
+      "Feel the wind in your hair during one of my carpet rides!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

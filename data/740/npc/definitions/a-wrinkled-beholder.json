@@ -1,0 +1,36 @@
+{
+  "name": "A Wrinkled Beholder",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 17,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 10,
+    "voices": [
+      "485611800364197.",
+      "78572611857643646724."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

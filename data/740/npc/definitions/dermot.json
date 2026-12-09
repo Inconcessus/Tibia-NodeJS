@@ -1,0 +1,47 @@
+{
+  "name": "Dermot",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 76,
+      "body": 49,
+      "legs": 19,
+      "feet": 95
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2087,
+        "keywords": [
+          "key",
+          "door",
+          "wooden key",
+          "wooden keies",
+          "keies"
+        ],
+        "price": 2000,
+        "actionId": 3940
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

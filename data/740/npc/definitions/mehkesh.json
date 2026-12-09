@@ -1,0 +1,60 @@
+{
+  "name": "Mehkesh",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 19,
+      "body": 92,
+      "legs": 113,
+      "feet": 40
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "mana fluid",
+          "mana fluids"
+        ],
+        "price": 55,
+        "subtype": 7
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Potions brewed by the leading alchemists of the land!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "be mourned pilgrim flesh"
+    ]
+  }
+}

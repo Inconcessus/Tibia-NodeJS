@@ -1,0 +1,31 @@
+{
+  "name": "Penny",
+  "sex": "female",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 100,
+  "outfit": {
+    "id": 137,
+    "details": {
+      "head": 96,
+      "body": 79,
+      "legs": 95,
+      "feet": 96
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

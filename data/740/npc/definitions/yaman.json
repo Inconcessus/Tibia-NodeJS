@@ -1,0 +1,215 @@
+{
+  "name": "Yaman",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 90,
+  "outfit": {
+    "id": 51,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2164,
+        "keywords": [
+          "might ring",
+          "might rings"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2167,
+        "keywords": [
+          "energy ring",
+          "energy rings"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2168,
+        "keywords": [
+          "life ring",
+          "life rings"
+        ],
+        "price": 900
+      },
+      {
+        "id": 2169,
+        "keywords": [
+          "time ring",
+          "time rings"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2170,
+        "keywords": [
+          "silver amulet",
+          "silver amulets"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2161,
+        "keywords": [
+          "strange talisman",
+          "strange talismans"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2213,
+        "keywords": [
+          "dwarven ring",
+          "dwarven rings"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2214,
+        "keywords": [
+          "ring of healing",
+          "ring of healings"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2200,
+        "keywords": [
+          "protection amulet",
+          "protection amulets"
+        ],
+        "price": 700
+      },
+      {
+        "id": 2201,
+        "keywords": [
+          "dragon necklace",
+          "dragon necklaces"
+        ],
+        "price": 1000
+      }
+    ],
+    "sell": [
+      {
+        "id": 2164,
+        "keywords": [
+          "might ring",
+          "might rings"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2167,
+        "keywords": [
+          "energy ring",
+          "energy rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2168,
+        "keywords": [
+          "life ring",
+          "life rings"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2169,
+        "keywords": [
+          "time ring",
+          "time rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2170,
+        "keywords": [
+          "silver amulet",
+          "silver amulets"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2161,
+        "keywords": [
+          "strange talisman",
+          "strange talismans"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2213,
+        "keywords": [
+          "dwarven ring",
+          "dwarven rings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2214,
+        "keywords": [
+          "ring of healing",
+          "ring of healings"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2200,
+        "keywords": [
+          "protection amulet",
+          "protection amulets"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2201,
+        "keywords": [
+          "dragon necklace",
+          "dragon necklaces"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2194,
+        "keywords": [
+          "mysterious fetish",
+          "mysterious fetishes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2193,
+        "keywords": [
+          "ankh",
+          "ankhs"
+        ],
+        "price": 100
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings",
+      "djanni'hah"
+    ]
+  }
+}

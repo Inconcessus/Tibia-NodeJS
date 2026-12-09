@@ -1,0 +1,63 @@
+{
+  "name": "Carina",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 97,
+      "body": 70,
+      "legs": 94,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2121,
+        "keywords": [
+          "wedding ring",
+          "wedding rings"
+        ],
+        "price": 990
+      },
+      {
+        "id": 2130,
+        "keywords": [
+          "golden amulet",
+          "golden amulets"
+        ],
+        "price": 6600
+      },
+      {
+        "id": 2133,
+        "keywords": [
+          "ruby necklace",
+          "ruby necklaces"
+        ],
+        "price": 3560
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Fine jewels, rings and amulets!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

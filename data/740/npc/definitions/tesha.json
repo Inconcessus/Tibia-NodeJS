@@ -1,0 +1,180 @@
+{
+  "name": "Tesha",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 140,
+    "details": {
+      "head": 77,
+      "body": 32,
+      "legs": 81,
+      "feet": 93
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2121,
+        "keywords": [
+          "wedding ring",
+          "wedding rings"
+        ],
+        "price": 990
+      },
+      {
+        "id": 2130,
+        "keywords": [
+          "golden amulet",
+          "golden amulets"
+        ],
+        "price": 6600
+      },
+      {
+        "id": 2133,
+        "keywords": [
+          "ruby necklace",
+          "ruby necklaces"
+        ],
+        "price": 3560
+      },
+      {
+        "id": 2143,
+        "keywords": [
+          "white pearl",
+          "white pearls"
+        ],
+        "price": 320
+      },
+      {
+        "id": 2144,
+        "keywords": [
+          "black pearl",
+          "black pearls"
+        ],
+        "price": 560
+      },
+      {
+        "id": 2145,
+        "keywords": [
+          "small diamond",
+          "small diamonds"
+        ],
+        "price": 600
+      },
+      {
+        "id": 2146,
+        "keywords": [
+          "small sapphire",
+          "small sapphires"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2147,
+        "keywords": [
+          "small ruby",
+          "small rub",
+          "small rubies"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2149,
+        "keywords": [
+          "small emerald",
+          "small emeralds"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2150,
+        "keywords": [
+          "small amethyst",
+          "small amethysts"
+        ],
+        "price": 400
+      }
+    ],
+    "sell": [
+      {
+        "id": 2143,
+        "keywords": [
+          "white pearl",
+          "white pearls"
+        ],
+        "price": 160
+      },
+      {
+        "id": 2144,
+        "keywords": [
+          "black pearl",
+          "black pearls"
+        ],
+        "price": 280
+      },
+      {
+        "id": 2145,
+        "keywords": [
+          "small diamond",
+          "small diamonds"
+        ],
+        "price": 300
+      },
+      {
+        "id": 2146,
+        "keywords": [
+          "small sapphire",
+          "small sapphires"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2147,
+        "keywords": [
+          "small ruby",
+          "small rub",
+          "small rubies"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2149,
+        "keywords": [
+          "small emerald",
+          "small emeralds"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2150,
+        "keywords": [
+          "small amethyst",
+          "small amethysts"
+        ],
+        "price": 200
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "May enlightenment be your path."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "be mourned pilgrim flesh"
+    ]
+  }
+}

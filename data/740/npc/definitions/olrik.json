@@ -1,0 +1,33 @@
+{
+  "name": "Olrik",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 115,
+      "body": 79,
+      "legs": 117,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "asha thrazi"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

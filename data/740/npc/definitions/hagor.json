@@ -1,0 +1,30 @@
+{
+  "name": "Hagor",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 19,
+      "body": 58,
+      "legs": 105,
+      "feet": 94
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

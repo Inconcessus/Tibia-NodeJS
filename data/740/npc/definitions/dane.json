@@ -1,0 +1,64 @@
+{
+  "name": "Dane",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 79,
+      "body": 58,
+      "legs": 86,
+      "feet": 96
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2007,
+        "keywords": [
+          "lemonade",
+          "blue bottle",
+          "blue bottles",
+          "lemonades"
+        ],
+        "price": 5,
+        "subtype": 5
+      },
+      {
+        "id": 2007,
+        "keywords": [
+          "milk",
+          "milks"
+        ],
+        "price": 4,
+        "subtype": 6
+      },
+      {
+        "id": 2007,
+        "keywords": [
+          "water",
+          "waters"
+        ],
+        "price": 2,
+        "subtype": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+*.swp
+*.swo
+.DS_Store
+node_modules
+log/*
+db/*
+tools/*
+client/dist/*
+.env
+.env.*
+!.env.*.sample

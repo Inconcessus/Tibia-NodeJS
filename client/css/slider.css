@@ -1,0 +1,30 @@
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 12px;
+  background-image: var(--surface-control);
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+}
+
+.slider::-moz-range-thumb {
+  width: 24px;
+  height: 12px;
+  background-image: var(--surface-control);
+  cursor: pointer;
+  border: 1px solid grey;
+  border-radius: 0;
+}
+
+.slider::-moz-range-thumb:hover {
+  border: 1px solid white;
+}
+
+.slider {
+  background-image: var(--surface-raised);
+  padding: 1px;
+  height: 12px;
+  appearance: none;
+  outline: none;
+  caret-color: transparent;
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Busty Bonecrusher",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 96,
+      "body": 19,
+      "legs": 66,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Behave yourself as long as you are in Carlin, commoner!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

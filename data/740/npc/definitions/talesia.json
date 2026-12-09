@@ -1,0 +1,30 @@
+{
+  "name": "Talesia",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 114,
+      "body": 78,
+      "legs": 77,
+      "feet": 116
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

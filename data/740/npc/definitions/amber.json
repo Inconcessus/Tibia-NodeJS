@@ -1,0 +1,39 @@
+{
+  "name": "Amber",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 94,
+  "outfit": {
+    "id": 137,
+    "details": {
+      "head": 59,
+      "body": 113,
+      "legs": 132,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4,
+    "voices": [
+      "I wish I could eat some salmon right now... yummy.",
+      "Wow, I'm tired. I really should get some sleep... zzzz.",
+      "What was that word again in Orcish language... hmm.",
+      "Hey you! Are you an adventurer, too?",
+      "<sings> Stormy weathers, stormy weathers... stormy weathers on the sea!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

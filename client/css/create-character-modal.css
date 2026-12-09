@@ -1,0 +1,131 @@
+/* Create-character modal */
+#create-character-modal {
+  width: 340px;
+}
+
+#create-character-modal .create-character-body {
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.create-character-intro {
+  color: #c9c9c9;
+  line-height: 1.45;
+  margin: 0;
+  text-align: center;
+}
+
+#create-character-modal .create-character-name {
+  box-sizing: border-box;
+  height: 28px;
+  text-align: left;
+  width: 100%;
+}
+
+/* The legend is the section heading, so it carries the section gap itself. */
+.create-character-fieldset {
+  border: 0;
+  padding: 0;
+}
+
+.create-character-fieldset > legend {
+  margin-bottom: 6px;
+  padding: 0;
+}
+
+.create-character-options {
+  display: flex;
+  gap: 5px;
+}
+
+.character-choice {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  min-width: 0;
+  position: relative;
+}
+
+.character-choice:has(input:checked) {
+  border-color: #9ca9b5;
+  box-shadow: inset 0 0 0 1px #3d4b59, 0 0 4px rgba(170, 205, 235, 0.28);
+}
+
+.character-choice:has(input:focus-visible) {
+  outline: 1px dotted white;
+  outline-offset: 1px;
+}
+
+.character-choice input[type="radio"] {
+  appearance: none;
+  background-image: var(--surface-raised);
+  border: 1px solid #0b0b0b;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #4d4d4d;
+  flex: 0 0 12px;
+  height: 12px;
+  margin: 0;
+  padding: 0;
+  width: 12px;
+}
+
+.character-choice input[type="radio"]:checked {
+  background: radial-gradient(circle, #dcecff 0 35%, #546575 42% 60%, #171717 66%);
+  box-shadow: 0 0 3px rgba(177, 216, 255, 0.65);
+}
+
+.sex-choice {
+  flex: 1 1 0;
+  gap: 5px;
+  justify-content: flex-start;
+  padding: 7px;
+}
+
+.world-options,
+.world-copy {
+  flex-direction: column;
+}
+
+.world-choice {
+  gap: 8px;
+  min-height: 44px;
+  padding: 7px 9px;
+}
+
+.world-copy {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 3px;
+  min-width: 0;
+}
+
+.world-name {
+  align-items: center;
+  display: flex;
+  font-size: 11px;
+  gap: 5px;
+}
+
+.world-details {
+  color: #aaa;
+  font-size: 9px;
+  font-weight: normal;
+}
+
+.world-recommended {
+  color: #9ad39a;
+  font-size: 10px;
+}
+
+.world-recommended[hidden] {
+  display: none;
+}
+
+.world-empty {
+  border: 1px solid #4d3838;
+  color: #c99494;
+  font-weight: normal;
+  margin: 0;
+  padding: 12px;
+  text-align: center;
+}

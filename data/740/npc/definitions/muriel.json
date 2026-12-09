@@ -1,0 +1,48 @@
+{
+  "name": "Muriel",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 115,
+      "body": 94,
+      "legs": 97,
+      "feet": 57
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2175,
+        "keywords": [
+          "spellbook",
+          "spellbooks"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "There are rumours about a mysterious inscription underneath Thais.",
+      "The wisdom of spellcasting is the source of power."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

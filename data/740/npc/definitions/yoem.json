@@ -1,0 +1,427 @@
+{
+  "name": "Yoem",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 41,
+      "body": 112,
+      "legs": 105,
+      "feet": 96
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2100,
+        "keywords": [
+          "god flower",
+          "god flowers"
+        ],
+        "price": 5,
+        "premium": true
+      },
+      {
+        "id": 2102,
+        "keywords": [
+          "flower bowl",
+          "flower bowls"
+        ],
+        "price": 6,
+        "premium": true
+      },
+      {
+        "id": 2103,
+        "keywords": [
+          "honey flower",
+          "honey flowers"
+        ],
+        "price": 5,
+        "premium": true
+      },
+      {
+        "id": 2104,
+        "keywords": [
+          "potted flower",
+          "potted flowers"
+        ],
+        "price": 5,
+        "premium": true
+      },
+      {
+        "id": 1678,
+        "keywords": [
+          "small purple pillow",
+          "purple pillow",
+          "purple pillows",
+          "small purple pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1679,
+        "keywords": [
+          "small green pillow",
+          "small green pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1680,
+        "keywords": [
+          "small red pillow",
+          "small red pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1681,
+        "keywords": [
+          "small blue pillow",
+          "small blue pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1682,
+        "keywords": [
+          "small orange pillow",
+          "orange pillow",
+          "orange pillows",
+          "small orange pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1683,
+        "keywords": [
+          "small turquoise pillow",
+          "turqoise pillow",
+          "turqoise pillows",
+          "small turquoise pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1684,
+        "keywords": [
+          "small white pillow",
+          "white pillow",
+          "white pillows",
+          "small white pillows"
+        ],
+        "price": 20,
+        "premium": true
+      },
+      {
+        "id": 1690,
+        "keywords": [
+          "round blue pillow",
+          "blue round pillow",
+          "blue round pillows",
+          "round blue pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1692,
+        "keywords": [
+          "round purple pillow",
+          "purple round pillow",
+          "purple round pillows",
+          "round purple pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1691,
+        "keywords": [
+          "round red pillow",
+          "red round pillow",
+          "red round pillows",
+          "round red pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1693,
+        "keywords": [
+          "round turquoise pillow",
+          "turqoise round pillow",
+          "turqoise round pillows",
+          "round turquoise pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1686,
+        "keywords": [
+          "blue pillow",
+          "blue pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1687,
+        "keywords": [
+          "red pillow",
+          "red pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1688,
+        "keywords": [
+          "green pillow",
+          "green round pillow",
+          "green round pillows",
+          "green pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1689,
+        "keywords": [
+          "yellow pillow",
+          "yellow round pillow",
+          "yellow round pillows",
+          "yellow pillows"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1685,
+        "keywords": [
+          "heart pillow",
+          "heart pillows"
+        ],
+        "price": 30,
+        "premium": true
+      },
+      {
+        "id": 2008,
+        "keywords": [
+          "vase",
+          "vases"
+        ],
+        "price": 3,
+        "premium": true
+      },
+      {
+        "id": 2023,
+        "keywords": [
+          "amphora",
+          "amphoras"
+        ],
+        "price": 4,
+        "premium": true
+      },
+      {
+        "id": 2093,
+        "keywords": [
+          "water pipe",
+          "water-pipe",
+          "water-pipes",
+          "water pipes"
+        ],
+        "price": 40,
+        "premium": true
+      },
+      {
+        "id": 1877,
+        "keywords": [
+          "cuckoo",
+          "cuckoo clock",
+          "cuckoo clocks",
+          "cuckoos"
+        ],
+        "price": 40,
+        "premium": true
+      },
+      {
+        "id": 1854,
+        "keywords": [
+          "portrait",
+          "picture",
+          "pictures",
+          "portraits"
+        ],
+        "price": 50,
+        "premium": true
+      },
+      {
+        "id": 1852,
+        "keywords": [
+          "landscape",
+          "landscapes"
+        ],
+        "price": 50,
+        "premium": true
+      },
+      {
+        "id": 1853,
+        "keywords": [
+          "still life",
+          "still lifes"
+        ],
+        "price": 50,
+        "premium": true
+      },
+      {
+        "id": 1845,
+        "keywords": [
+          "round mirror",
+          "wall mirror",
+          "wall mirrors",
+          "round mirrors"
+        ],
+        "price": 40,
+        "premium": true
+      },
+      {
+        "id": 1851,
+        "keywords": [
+          "oval mirror",
+          "oval mirrors"
+        ],
+        "price": 40,
+        "premium": true
+      },
+      {
+        "id": 1848,
+        "keywords": [
+          "edged mirror",
+          "edged mirrors"
+        ],
+        "price": 40,
+        "premium": true
+      },
+      {
+        "id": 1857,
+        "keywords": [
+          "purple tapestry",
+          "purple tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1860,
+        "keywords": [
+          "green tapestry",
+          "green tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1863,
+        "keywords": [
+          "yellow tapestry",
+          "yellow tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1866,
+        "keywords": [
+          "orange tapestry",
+          "orange tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1869,
+        "keywords": [
+          "red tapestry",
+          "red tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1872,
+        "keywords": [
+          "blue tapestry",
+          "blue tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1880,
+        "keywords": [
+          "white tapestry",
+          "white tapestries"
+        ],
+        "price": 25,
+        "premium": true
+      },
+      {
+        "id": 1739,
+        "keywords": [
+          "crate",
+          "crates"
+        ],
+        "price": 10,
+        "premium": true
+      },
+      {
+        "id": 1740,
+        "keywords": [
+          "chest",
+          "chests"
+        ],
+        "price": 10,
+        "premium": true
+      },
+      {
+        "id": 1738,
+        "keywords": [
+          "box",
+          "boxes"
+        ],
+        "price": 10,
+        "premium": true
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voiceTime": 250,
+    "voices": [
+      "Beds, chairs, tables, statues and everything you could imagine for decorating your home!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

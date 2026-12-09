@@ -1,0 +1,238 @@
+{
+  "name": "Halif",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 95,
+      "body": 2,
+      "legs": 10,
+      "feet": 131
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2041,
+        "keywords": [
+          "candelabr",
+          "candelabrum",
+          "candelabrums",
+          "candelabrs"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2047,
+        "keywords": [
+          "candlestick",
+          "candlesticks"
+        ],
+        "price": 2
+      },
+      {
+        "id": 1992,
+        "keywords": [
+          "bag",
+          "yellow bag",
+          "yellow bags",
+          "bags"
+        ],
+        "price": 4
+      },
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 1968,
+        "keywords": [
+          "document",
+          "documents"
+        ],
+        "price": 12
+      },
+      {
+        "id": 1969,
+        "keywords": [
+          "parchment",
+          "written parchment",
+          "written parchments",
+          "parchments"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 10
+      },
+      {
+        "id": 1999,
+        "keywords": [
+          "backpack",
+          "yellow backpack",
+          "yellow backpacks",
+          "backpacks"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2553,
+        "keywords": [
+          "pick",
+          "picks"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2036,
+        "keywords": [
+          "watch",
+          "watches"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2416,
+        "keywords": [
+          "crowbar",
+          "crowbars"
+        ],
+        "price": 260
+      },
+      {
+        "id": 1990,
+        "keywords": [
+          "present",
+          "presents"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2005,
+        "keywords": [
+          "bucket",
+          "buckets"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2013,
+        "keywords": [
+          "cup",
+          "cups"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2035,
+        "keywords": [
+          "plate",
+          "plates"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2007,
+        "keywords": [
+          "bottle",
+          "blue bottle",
+          "blue bottles",
+          "bottles"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "oil",
+          "vial",
+          "vials",
+          "oils"
+        ],
+        "price": 20,
+        "subtype": 11
+      },
+      {
+        "id": 2031,
+        "keywords": [
+          "water hose",
+          "waterskin",
+          "waterskins",
+          "water hoses"
+        ],
+        "price": 40,
+        "subtype": 1
+      }
+    ],
+    "sell": [
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

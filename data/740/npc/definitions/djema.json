@@ -1,0 +1,33 @@
+{
+  "name": "Djema",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 77,
+      "body": 9,
+      "legs": 86,
+      "feet": 131
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings",
+      "djanni'hah"
+    ]
+  }
+}

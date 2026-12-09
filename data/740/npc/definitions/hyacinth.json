@@ -1,0 +1,46 @@
+{
+  "name": "Hyacinth",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 11,
+      "body": 123,
+      "legs": 123,
+      "feet": 94
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

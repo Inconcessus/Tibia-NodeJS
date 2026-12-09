@@ -1,0 +1,35 @@
+{
+  "name": "Edowir",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 0,
+      "body": 58,
+      "legs": 96,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 5,
+    "voices": [
+      "I'm just an old man, but I know a lot about Tibia."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

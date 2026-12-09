@@ -1,0 +1,32 @@
+{
+  "name": "Wyat",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 92,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 98,
+      "body": 96,
+      "legs": 95,
+      "feet": 116
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hail",
+      "salutations",
+      "hello",
+      "hi"
+    ]
+  }
+}

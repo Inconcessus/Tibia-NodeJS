@@ -1,0 +1,27 @@
+{
+  "name": "Demon Skeleton",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 80,
+  "outfit": {
+    "id": 37,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": []
+  }
+}

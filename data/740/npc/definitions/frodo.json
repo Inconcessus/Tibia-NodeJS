@@ -1,0 +1,70 @@
+{
+  "name": "Frodo",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 58,
+      "body": 68,
+      "legs": 109,
+      "feet": 131
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Come into my tavern and share some stories!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello frodo",
+      "hi frodo"
+    ]
+  }
+}

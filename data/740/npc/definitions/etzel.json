@@ -1,0 +1,38 @@
+{
+  "name": "Etzel",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 66,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voiceTime": 250,
+    "voices": [
+      "<coughs>",
+      "Take care of you, young one. <coughs>",
+      "Training young sorcerers. <coughs>"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hiho"
+    ]
+  }
+}

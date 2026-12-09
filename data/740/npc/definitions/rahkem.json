@@ -1,0 +1,36 @@
+{
+  "name": "Rahkem",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 0,
+      "body": 77,
+      "legs": 87,
+      "feet": 116
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Please, not so loud, not so loud. Some of us are trying to rest in peace here."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "be mourned pilgrim flesh"
+    ]
+  }
+}

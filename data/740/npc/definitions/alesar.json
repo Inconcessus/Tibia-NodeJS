@@ -1,0 +1,222 @@
+{
+  "name": "Alesar",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 90,
+  "outfit": {
+    "id": 80,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2396,
+        "keywords": [
+          "ice rapier",
+          "ice rapiers"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2409,
+        "keywords": [
+          "serpent sword",
+          "serpent swords"
+        ],
+        "price": 6000
+      },
+      {
+        "id": 2532,
+        "keywords": [
+          "ancient shield",
+          "ancient shields"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2489,
+        "keywords": [
+          "dark armor",
+          "dark armors"
+        ],
+        "price": 1500
+      },
+      {
+        "id": 2490,
+        "keywords": [
+          "dark helmet",
+          "dark helmets"
+        ],
+        "price": 1000
+      }
+    ],
+    "sell": [
+      {
+        "id": 2409,
+        "keywords": [
+          "serpent sword",
+          "serpent swords"
+        ],
+        "price": 900
+      },
+      {
+        "id": 2434,
+        "keywords": [
+          "dragon hammer",
+          "dragon hammers"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2393,
+        "keywords": [
+          "giant sword",
+          "giant swords"
+        ],
+        "price": 17000
+      },
+      {
+        "id": 2411,
+        "keywords": [
+          "poison dagger",
+          "poison daggers"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2419,
+        "keywords": [
+          "scimitar",
+          "scimitars"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2436,
+        "keywords": [
+          "skull staff",
+          "skull staffs"
+        ],
+        "price": 6000
+      },
+      {
+        "id": 2430,
+        "keywords": [
+          "knight axe",
+          "knight axes"
+        ],
+        "price": 2000
+      },
+      {
+        "id": 2528,
+        "keywords": [
+          "tower shield",
+          "tower shields"
+        ],
+        "price": 8000
+      },
+      {
+        "id": 2529,
+        "keywords": [
+          "black shield",
+          "black shields"
+        ],
+        "price": 800
+      },
+      {
+        "id": 2532,
+        "keywords": [
+          "ancient shield",
+          "ancient shields"
+        ],
+        "price": 900
+      },
+      {
+        "id": 2534,
+        "keywords": [
+          "vampire shield",
+          "vampire shields"
+        ],
+        "price": 15000
+      },
+      {
+        "id": 2475,
+        "keywords": [
+          "warrior helmet",
+          "warrior helmets"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2476,
+        "keywords": [
+          "knight armor",
+          "knight armors"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2477,
+        "keywords": [
+          "knight legs"
+        ],
+        "price": 5000
+      },
+      {
+        "id": 2479,
+        "keywords": [
+          "strange helmet",
+          "strange helmets"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2489,
+        "keywords": [
+          "dark armor",
+          "dark armors"
+        ],
+        "price": 400
+      },
+      {
+        "id": 2490,
+        "keywords": [
+          "dark helmet",
+          "dark helmets"
+        ],
+        "price": 250
+      },
+      {
+        "id": 2663,
+        "keywords": [
+          "mystic turban",
+          "mystic turbans"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "greetings",
+      "djanni'hah"
+    ]
+  }
+}

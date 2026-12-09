@@ -1,0 +1,51 @@
+{
+  "name": "Talphion",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 11,
+      "body": 86,
+      "legs": 87,
+      "feet": 106
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2455,
+        "keywords": [
+          "crossbow",
+          "crossbows"
+        ],
+        "price": 1150
+      },
+      {
+        "id": 2543,
+        "keywords": [
+          "bolt",
+          "bolts"
+        ],
+        "price": 5
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

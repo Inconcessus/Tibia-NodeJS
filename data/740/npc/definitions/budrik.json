@@ -1,0 +1,31 @@
+{
+  "name": "Budrik",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 94,
+      "body": 76,
+      "legs": 58,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hiho"
+    ]
+  }
+}

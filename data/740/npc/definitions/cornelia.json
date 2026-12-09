@@ -1,0 +1,253 @@
+{
+  "name": "Cornelia",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 95,
+      "body": 57,
+      "legs": 102,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2467,
+        "keywords": [
+          "leather armor",
+          "leather armors"
+        ],
+        "price": 35
+      },
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 200
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2461,
+        "keywords": [
+          "leather helmet",
+          "leather helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 52
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 120
+      },
+      {
+        "id": 2473,
+        "keywords": [
+          "viking helmet",
+          "viking helmets"
+        ],
+        "price": 265
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 65
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 125
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 195
+      },
+      {
+        "id": 2648,
+        "keywords": [
+          "chain legs"
+        ],
+        "price": 80
+      }
+    ],
+    "sell": [
+      {
+        "id": 2467,
+        "keywords": [
+          "leather armor",
+          "leather armors"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2464,
+        "keywords": [
+          "chain armor",
+          "chain armors"
+        ],
+        "price": 40
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 112
+      },
+      {
+        "id": 2463,
+        "keywords": [
+          "plate armor",
+          "plate armors"
+        ],
+        "price": 240
+      },
+      {
+        "id": 2457,
+        "keywords": [
+          "steel helmet",
+          "steel helmets"
+        ],
+        "price": 293
+      },
+      {
+        "id": 2458,
+        "keywords": [
+          "chain helmet",
+          "chain helmets"
+        ],
+        "price": 12
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2461,
+        "keywords": [
+          "leather helmet",
+          "leather helmets"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2473,
+        "keywords": [
+          "viking helmet",
+          "viking helmets"
+        ],
+        "price": 66
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 45
+      },
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2512,
+        "keywords": [
+          "wooden shield",
+          "wooden shields"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2513,
+        "keywords": [
+          "battle shield",
+          "battle shields"
+        ],
+        "price": 60
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 49
+      },
+      {
+        "id": 2648,
+        "keywords": [
+          "chain legs"
+        ],
+        "price": 20
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Quality armors for sale!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

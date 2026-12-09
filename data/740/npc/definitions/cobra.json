@@ -1,0 +1,25 @@
+{
+  "name": "Cobra",
+  "sex": "male",
+  "health": 1000,
+  "healthMax": 1000,
+  "speed": 80,
+  "outfit": {
+    "id": 0,
+    "details": 1468
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

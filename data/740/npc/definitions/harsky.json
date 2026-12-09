@@ -1,0 +1,34 @@
+{
+  "name": "Harsky",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 131,
+    "details": {
+      "head": 79,
+      "body": 79,
+      "legs": 79,
+      "feet": 79
+    }
+  },
+  "behaviour": {
+    "wanderRange": 0
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hello king",
+      "hail king",
+      "salutations king"
+    ]
+  }
+}

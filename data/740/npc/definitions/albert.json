@@ -1,0 +1,30 @@
+{
+  "name": "Albert",
+  "sex": "male",
+  "health": 200,
+  "healthMax": 200,
+  "speed": 100,
+  "outfit": {
+    "id": 130,
+    "details": {
+      "head": 78,
+      "body": 0,
+      "legs": 49,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

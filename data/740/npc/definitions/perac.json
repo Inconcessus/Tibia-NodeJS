@@ -1,0 +1,71 @@
+{
+  "name": "Perac",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 78,
+      "body": 52,
+      "legs": 68,
+      "feet": 114
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2456,
+        "keywords": [
+          "bow",
+          "bows"
+        ],
+        "price": 400
+      },
+      {
+        "id": 2455,
+        "keywords": [
+          "crossbow",
+          "crossbows"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2544,
+        "keywords": [
+          "arrow",
+          "arrows"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2543,
+        "keywords": [
+          "bolt",
+          "bolts"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Everything a paladin needs! Come visit my shop!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

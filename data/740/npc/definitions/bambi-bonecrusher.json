@@ -1,0 +1,31 @@
+{
+  "name": "Bambi Bonecrusher",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 96,
+      "body": 19,
+      "legs": 68,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

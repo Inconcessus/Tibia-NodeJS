@@ -1,0 +1,32 @@
+{
+  "name": "Shauna",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 78,
+      "body": 95,
+      "legs": 38,
+      "feet": 58
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hail",
+      "salutations"
+    ]
+  }
+}

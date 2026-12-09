@@ -1,0 +1,40 @@
+/* Status Bar icons are on a spritesheet */
+.status-icon {
+  width: 18px;
+  height: 18px;
+  background-image: url("/png/status/status.png");
+  background-position: var(--status-x, 0) var(--status-y, 0);
+  background-repeat: no-repeat;
+}
+
+.status-icon:is(.bleed, .electrified, .light, .protection) {
+  --status-x: 0;
+}
+
+.status-icon:is(.burning, .haste, .manashield) {
+  --status-x: -18px;
+}
+
+.status-icon:is(.combat, .food, .paralyzed) {
+  --status-x: -36px;
+}
+
+.status-icon:is(.drunk, .invisible, .poisoned) {
+  --status-x: -54px;
+}
+
+.status-icon:is(.bleed, .burning, .combat, .drunk) {
+  --status-y: 0;
+}
+
+.status-icon:is(.electrified, .haste, .food, .invisible) {
+  --status-y: -18px;
+}
+
+.status-icon:is(.light, .manashield, .paralyzed, .poisoned) {
+  --status-y: -36px;
+}
+
+.status-icon.protection {
+  --status-y: -54px;
+}

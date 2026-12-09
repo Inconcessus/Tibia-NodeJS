@@ -1,0 +1,41 @@
+{
+  "name": "Baron",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "mana": 0,
+  "manaMax": 0,
+  "attack": 1,
+  "attackSlowness": 40,
+  "defense": 5,
+  "speed": 60,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 38,
+      "body": 77,
+      "legs": 95,
+      "feet": 116
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voiceTime": 250,
+    "voices": [
+      "Looking to found a guild? Speak to me!",
+      "Guild matters are my matters.",
+      "Every great guild starts with a name."
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

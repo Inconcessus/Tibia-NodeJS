@@ -1,0 +1,49 @@
+{
+  "name": "Simon the Beggar",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 116,
+      "body": 123,
+      "legs": 32,
+      "feet": 40
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 50
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 4,
+    "voices": [
+      "Alms! Alms for the poor!",
+      "Sir, Ma'am, have a gold coin to spare?",
+      "I need help! Please help me!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

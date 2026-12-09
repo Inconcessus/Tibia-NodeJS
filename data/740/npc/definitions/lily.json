@@ -1,0 +1,56 @@
+{
+  "name": "Lily",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 78,
+      "body": 101,
+      "legs": 86,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2266,
+        "keywords": [
+          "antidote",
+          "antidote rune",
+          "antidote runes",
+          "antidotes",
+          "rune",
+          "runes"
+        ],
+        "price": 40
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Are you injured or poisoned? Get your potions here! All natural, no artificial ingredients!",
+      "Hey you, over there! Let's have a little chat, shall we?",
+      "Oh, just in case you are looking for the marketplace and dungeons, just follow the path to the east.",
+      "Anyone got some cookies for me?",
+      "Do you need help? Just ask me about anything you'd like to know!",
+      "I'm buying all of your blueberries for my famous blueberry juice!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

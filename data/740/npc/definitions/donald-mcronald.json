@@ -1,0 +1,81 @@
+{
+  "name": "Donald McRonald",
+  "sex": "male",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 100,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 41,
+      "body": 94,
+      "legs": 79,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2694,
+        "keywords": [
+          "wheat",
+          "bunch of wheat",
+          "bunches of wheat",
+          "wheats"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2684,
+        "keywords": [
+          "carrot",
+          "carrots"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2686,
+        "keywords": [
+          "corncob",
+          "corncobs"
+        ],
+        "price": 3
+      }
+    ],
+    "sell": [
+      {
+        "id": 2807,
+        "keywords": [
+          "spider",
+          "dead spider",
+          "dead spiders",
+          "spiders"
+        ],
+        "price": 2
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

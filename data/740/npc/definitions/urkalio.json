@@ -1,0 +1,113 @@
+{
+  "name": "Urkalio",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 96,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 39,
+      "body": 40,
+      "legs": 118,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2687,
+        "keywords": [
+          "cookie",
+          "cookies"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "lemonade",
+          "mug",
+          "mugs",
+          "lemonades"
+        ],
+        "price": 2,
+        "subtype": 5
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "beer",
+          "beers"
+        ],
+        "price": 2,
+        "subtype": 3
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "wine",
+          "wines"
+        ],
+        "price": 3,
+        "subtype": 15
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "water",
+          "waters"
+        ],
+        "price": 1,
+        "subtype": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Enjoy a good drink in the Hard Rock Tavern!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

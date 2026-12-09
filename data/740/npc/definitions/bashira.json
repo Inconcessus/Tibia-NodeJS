@@ -1,0 +1,229 @@
+{
+  "name": "Bashira",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 144,
+    "details": {
+      "head": 78,
+      "body": 62,
+      "legs": 97,
+      "feet": 76
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2041,
+        "keywords": [
+          "candelab",
+          "candelabrum",
+          "candelabrums",
+          "candelabs"
+        ],
+        "price": 8
+      },
+      {
+        "id": 1991,
+        "keywords": [
+          "bag",
+          "green bag",
+          "green bags",
+          "bags"
+        ],
+        "price": 4
+      },
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 1968,
+        "keywords": [
+          "document",
+          "documents"
+        ],
+        "price": 12
+      },
+      {
+        "id": 1969,
+        "keywords": [
+          "parchment",
+          "written parchment",
+          "written parchments",
+          "parchments"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 50
+      },
+      {
+        "id": 1998,
+        "keywords": [
+          "backpack",
+          "green backpack",
+          "green backpacks",
+          "backpacks"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2553,
+        "keywords": [
+          "pick",
+          "picks"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2036,
+        "keywords": [
+          "watch",
+          "watches"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      },
+      {
+        "id": 1990,
+        "keywords": [
+          "present",
+          "presents"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "oil",
+          "vial",
+          "vials",
+          "oils"
+        ],
+        "price": 20,
+        "subtype": 11
+      },
+      {
+        "id": 2031,
+        "keywords": [
+          "waterskin",
+          "waterskins"
+        ],
+        "price": 10,
+        "subtype": 1
+      },
+      {
+        "id": 2013,
+        "keywords": [
+          "cup",
+          "cups"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2035,
+        "keywords": [
+          "plate",
+          "plates"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2005,
+        "keywords": [
+          "bucket",
+          "buckets"
+        ],
+        "price": 4,
+        "subtype": 0
+      },
+      {
+        "id": 2007,
+        "keywords": [
+          "bottle",
+          "blue bottle",
+          "blue bottles",
+          "bottles"
+        ],
+        "price": 3,
+        "subtype": 0
+      }
+    ],
+    "sell": [
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 8
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Welcome to Ab'Dendriel's store for general goods."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell",
+      "asha thrazi"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

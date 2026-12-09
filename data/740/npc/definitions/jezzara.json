@@ -1,0 +1,131 @@
+{
+  "name": "Jezzara",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 3,
+      "body": 43,
+      "legs": 91,
+      "feet": 97
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2672,
+        "keywords": [
+          "dragon ham"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2668,
+        "keywords": [
+          "salmon"
+        ],
+        "price": 7
+      },
+      {
+        "id": 2667,
+        "keywords": [
+          "fish"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2675,
+        "keywords": [
+          "orange",
+          "oranges"
+        ],
+        "price": 9
+      },
+      {
+        "id": 2676,
+        "keywords": [
+          "banana",
+          "bananas"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2681,
+        "keywords": [
+          "grape",
+          "grapes"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2682,
+        "keywords": [
+          "melon",
+          "melons"
+        ],
+        "price": 13
+      },
+      {
+        "id": 2684,
+        "keywords": [
+          "carrot",
+          "carrots"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2685,
+        "keywords": [
+          "tomato",
+          "tomatoes"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2683,
+        "keywords": [
+          "pumpkin",
+          "pumpkins"
+        ],
+        "price": 10
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Food of various kinds, have a look."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "be mourned pilgrim flesh"
+    ]
+  }
+}

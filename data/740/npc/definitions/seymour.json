@@ -1,0 +1,63 @@
+{
+  "name": "Seymour",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 115,
+      "body": 69,
+      "legs": 87,
+      "feet": 116
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2088,
+        "keywords": [
+          "key",
+          "silver key"
+        ],
+        "price": 5,
+        "actionId": 4600
+      }
+    ],
+    "sell": [
+      {
+        "id": 2813,
+        "keywords": [
+          "rat",
+          "dead rat",
+          "dead rats",
+          "rats"
+        ],
+        "price": 2
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Newcomers - visit me! I'll answer your questions!",
+      "Get some training in the academy!",
+      "Feeling lost? Ask me for help!",
+      "Gain some knowledge in the academy!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

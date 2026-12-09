@@ -1,0 +1,38 @@
+{
+  "name": "Lokur",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 57,
+      "body": 79,
+      "legs": 98,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Hey, send a letter to your friend now and then. Keep in touch, you know.",
+      "Also selling weekly tickets for the ore wagon service!",
+      "Welcome to the post and bank office!",
+      "If you need help with letters or parcels, just ask me. I can explain everything."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

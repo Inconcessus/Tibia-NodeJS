@@ -1,0 +1,76 @@
+{
+  "name": "Sigurd",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 86,
+  "outfit": {
+    "id": 69,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2006,
+        "keywords": [
+          "life fluid",
+          "vial",
+          "vials",
+          "life fluids"
+        ],
+        "price": 60,
+        "subtype": 10
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "mana fluid",
+          "mana fluids"
+        ],
+        "price": 55,
+        "subtype": 7
+      },
+      {
+        "id": 2260,
+        "keywords": [
+          "blank rune",
+          "blank runes"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2175,
+        "keywords": [
+          "spellbook",
+          "spellbooks"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 8,
+    "voices": [
+      "Hiho adventurers, get your runes and potions here!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hiho"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Lynda",
+  "sex": "female",
+  "health": 150,
+  "healthMax": 150,
+  "speed": 94,
+  "outfit": {
+    "id": 138,
+    "details": {
+      "head": 79,
+      "body": 83,
+      "legs": 86,
+      "feet": 114
+    }
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "my heart belongs to",
+      "hello lynda",
+      "hi lynda"
+    ]
+  }
+}

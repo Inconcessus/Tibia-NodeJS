@@ -1,0 +1,77 @@
+{
+  "name": "James",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 90,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 115,
+      "body": 41,
+      "legs": 45,
+      "feet": 118
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2674,
+        "keywords": [
+          "apple",
+          "red apple",
+          "red apples",
+          "apples"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Food of the finest quality! Right here!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "name": "Sarina",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 136,
+    "details": {
+      "head": 41,
+      "body": 72,
+      "legs": 95,
+      "feet": 96
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 1949,
+        "keywords": [
+          "scroll",
+          "scrolls"
+        ],
+        "price": 5
+      },
+      {
+        "id": 1968,
+        "keywords": [
+          "document",
+          "documents"
+        ],
+        "price": 12
+      },
+      {
+        "id": 1969,
+        "keywords": [
+          "parchment",
+          "written parchment",
+          "written parchments",
+          "parchments"
+        ],
+        "price": 8
+      },
+      {
+        "id": 1994,
+        "keywords": [
+          "bag",
+          "purple bag",
+          "purple bags",
+          "bags"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2001,
+        "keywords": [
+          "backpack",
+          "purple backpack",
+          "purple backpacks",
+          "backpacks"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2013,
+        "keywords": [
+          "cup",
+          "cups"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2035,
+        "keywords": [
+          "plate",
+          "plates"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2036,
+        "keywords": [
+          "watch",
+          "watches"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2109,
+        "keywords": [
+          "football",
+          "footballs"
+        ],
+        "price": 111
+      },
+      {
+        "id": 2120,
+        "keywords": [
+          "rope",
+          "ropes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2550,
+        "keywords": [
+          "scythe",
+          "scythes"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2553,
+        "keywords": [
+          "pick",
+          "picks"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2554,
+        "keywords": [
+          "shovel",
+          "shovels"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2580,
+        "keywords": [
+          "rod",
+          "fishing rod",
+          "fishing rods",
+          "rods"
+        ],
+        "price": 150
+      },
+      {
+        "id": 2050,
+        "keywords": [
+          "torch",
+          "torches"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2047,
+        "keywords": [
+          "candlestick",
+          "candlesticks"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2041,
+        "keywords": [
+          "candelab",
+          "candelabrum",
+          "candelabrums",
+          "candelabs"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2006,
+        "keywords": [
+          "oil",
+          "vial",
+          "vials",
+          "oils"
+        ],
+        "price": 20,
+        "subtype": 11
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "General equipment and all sorts of goods. Visit my store!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

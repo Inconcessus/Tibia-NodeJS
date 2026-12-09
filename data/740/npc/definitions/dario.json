@@ -1,0 +1,74 @@
+{
+  "name": "Dario",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 144,
+    "details": {
+      "head": 3,
+      "body": 58,
+      "legs": 41,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2456,
+        "keywords": [
+          "bow",
+          "bows"
+        ],
+        "price": 400
+      },
+      {
+        "id": 2455,
+        "keywords": [
+          "crossbow",
+          "crossbows"
+        ],
+        "price": 500
+      },
+      {
+        "id": 2544,
+        "keywords": [
+          "arrow",
+          "arrows"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2543,
+        "keywords": [
+          "bolt",
+          "bolts"
+        ],
+        "price": 3
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voices": [
+      "Increase your knowledge of spells here, young paladin.",
+      "Need ammunition, bows or crossbows? Have a look at my wares."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "asha thrazi",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "ashari"
+    ]
+  }
+}

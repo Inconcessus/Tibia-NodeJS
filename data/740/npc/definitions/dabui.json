@@ -1,0 +1,30 @@
+{
+  "name": "Dabui",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 92,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 95,
+      "body": 10,
+      "legs": 26,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Rokyn",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 160,
+    "details": {
+      "head": 58,
+      "body": 87,
+      "legs": 57,
+      "feet": 95
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Don't run into the mines with too much money in your pockets. Better leave it here."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "hiho"
+    ]
+  }
+}

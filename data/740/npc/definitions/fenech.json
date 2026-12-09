@@ -1,0 +1,56 @@
+{
+  "name": "Fenech",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 84,
+  "outfit": {
+    "id": 132,
+    "details": {
+      "head": 76,
+      "body": 40,
+      "legs": 49,
+      "feet": 117
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2260,
+        "keywords": [
+          "blank rune",
+          "blank runes"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2175,
+        "keywords": [
+          "spellbook",
+          "spellbooks"
+        ],
+        "price": 150
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Offering all sorts of magic equipment."
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "be mourned pilgrim flesh"
+    ]
+  }
+}

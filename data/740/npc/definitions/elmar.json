@@ -1,0 +1,42 @@
+{
+  "name": "Elmar",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "mana": 0,
+  "manaMax": 0,
+  "attack": 1,
+  "attackSlowness": 40,
+  "defense": 5,
+  "speed": 60,
+  "outfit": {
+    "id": 132,
+    "details": {
+      "head": 78,
+      "body": 95,
+      "legs": 114,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 1,
+    "voiceTime": 250,
+    "voices": [
+      "Looking for a home? Ask me about a house!",
+      "Every house in the land is on my books.",
+      "Rent paid on time keeps the keys in your pocket.",
+      "A roof of your own, for the right price!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

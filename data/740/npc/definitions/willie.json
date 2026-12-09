@@ -1,0 +1,117 @@
+{
+  "name": "Willie",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 96,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 58,
+      "body": 63,
+      "legs": 58,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 8
+      }
+    ],
+    "sell": [
+      {
+        "id": 2689,
+        "keywords": [
+          "bread"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2696,
+        "keywords": [
+          "cheese",
+          "cheeses"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2671,
+        "keywords": [
+          "ham"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2668,
+        "keywords": [
+          "salmon"
+        ],
+        "price": 2
+      },
+      {
+        "id": 2679,
+        "keywords": [
+          "cherry",
+          "cherr",
+          "cherries"
+        ],
+        "price": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "voices": [
+      "Ah, what the heck.",
+      "Buying and selling food!",
+      "Make sure you know what you want before you bug me.",
+      "You, over there! Stop sniffing around my farm! Either trade with me or leave!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

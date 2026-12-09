@@ -1,0 +1,31 @@
+{
+  "name": "A Strange Fellow",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 88,
+  "outfit": {
+    "id": 128,
+    "details": {
+      "head": 76,
+      "body": 43,
+      "legs": 38,
+      "feet": 76
+    }
+  },
+  "behaviour": {
+    "wanderRange": 3
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

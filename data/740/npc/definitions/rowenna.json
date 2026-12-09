@@ -1,0 +1,274 @@
+{
+  "name": "Rowenna",
+  "sex": "female",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 139,
+    "details": {
+      "head": 132,
+      "body": 38,
+      "legs": 76,
+      "feet": 38
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2389,
+        "keywords": [
+          "spear",
+          "spears"
+        ],
+        "price": 10
+      },
+      {
+        "id": 2384,
+        "keywords": [
+          "rapier",
+          "rapiers"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2385,
+        "keywords": [
+          "sabre",
+          "sabres"
+        ],
+        "price": 25
+      },
+      {
+        "id": 2376,
+        "keywords": [
+          "sword",
+          "swords"
+        ],
+        "price": 85
+      },
+      {
+        "id": 2378,
+        "keywords": [
+          "battle axe",
+          "battle axes"
+        ],
+        "price": 235
+      },
+      {
+        "id": 2417,
+        "keywords": [
+          "battle hammer",
+          "battle hammers"
+        ],
+        "price": 350
+      },
+      {
+        "id": 2394,
+        "keywords": [
+          "morning star",
+          "morning stars"
+        ],
+        "price": 430
+      },
+      {
+        "id": 2377,
+        "keywords": [
+          "two handed sword",
+          "two handed swords"
+        ],
+        "price": 950
+      },
+      {
+        "id": 2382,
+        "keywords": [
+          "club",
+          "clubs"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 90
+      },
+      {
+        "id": 2395,
+        "keywords": [
+          "carlin sword",
+          "carlin swords"
+        ],
+        "price": 473
+      },
+      {
+        "id": 2410,
+        "keywords": [
+          "throwing knife",
+          "throwing kni",
+          "throwing knives"
+        ],
+        "price": 25
+      }
+    ],
+    "sell": [
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 23
+      },
+      {
+        "id": 2406,
+        "keywords": [
+          "short sword",
+          "short swords"
+        ],
+        "price": 8
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2395,
+        "keywords": [
+          "carlin sword",
+          "carlin swords"
+        ],
+        "price": 118
+      },
+      {
+        "id": 2382,
+        "keywords": [
+          "club",
+          "clubs"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2389,
+        "keywords": [
+          "spear",
+          "spears"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2384,
+        "keywords": [
+          "rapier",
+          "rapiers"
+        ],
+        "price": 3
+      },
+      {
+        "id": 2385,
+        "keywords": [
+          "sabre",
+          "sabres"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2376,
+        "keywords": [
+          "sword",
+          "swords"
+        ],
+        "price": 15
+      },
+      {
+        "id": 2378,
+        "keywords": [
+          "battle axe",
+          "battle axes"
+        ],
+        "price": 75
+      },
+      {
+        "id": 2417,
+        "keywords": [
+          "battle hammer",
+          "battle hammers"
+        ],
+        "price": 50
+      },
+      {
+        "id": 2394,
+        "keywords": [
+          "morning star",
+          "morning stars"
+        ],
+        "price": 100
+      },
+      {
+        "id": 2377,
+        "keywords": [
+          "two handed sword",
+          "two handed swords"
+        ],
+        "price": 190
+      },
+      {
+        "id": 2381,
+        "keywords": [
+          "halberd",
+          "halberds"
+        ],
+        "price": 310
+      },
+      {
+        "id": 2387,
+        "keywords": [
+          "double axe",
+          "double axes"
+        ],
+        "price": 260
+      },
+      {
+        "id": 2391,
+        "keywords": [
+          "war hammer",
+          "war hammers"
+        ],
+        "price": 470
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 3,
+    "voices": [
+      "Selling and buying fine weapons!"
+    ],
+    "voiceTime": 250
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

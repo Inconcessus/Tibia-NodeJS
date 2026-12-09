@@ -1,0 +1,87 @@
+{
+  "name": "Snake Eye",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 73,
+    "details": {
+      "head": 0,
+      "body": 0,
+      "legs": 0,
+      "feet": 0
+    }
+  },
+  "trade": {
+    "buy": [
+      {
+        "id": 2667,
+        "keywords": [
+          "fish"
+        ],
+        "price": 5
+      },
+      {
+        "id": 2666,
+        "keywords": [
+          "meat"
+        ],
+        "price": 6
+      },
+      {
+        "id": 2691,
+        "keywords": [
+          "bread",
+          "brown bread",
+          "brown breads",
+          "breads"
+        ],
+        "price": 4
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "beer",
+          "mug",
+          "mugs",
+          "beers"
+        ],
+        "price": 5,
+        "subtype": 3
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "wine",
+          "wines"
+        ],
+        "price": 6,
+        "subtype": 15
+      },
+      {
+        "id": 2012,
+        "keywords": [
+          "water",
+          "waters"
+        ],
+        "price": 0,
+        "subtype": 1
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 4
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

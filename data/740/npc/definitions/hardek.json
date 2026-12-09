@@ -1,0 +1,235 @@
+{
+  "name": "Hardek",
+  "sex": "male",
+  "health": 100,
+  "healthMax": 100,
+  "speed": 100,
+  "outfit": {
+    "id": 129,
+    "details": {
+      "head": 96,
+      "body": 86,
+      "legs": 63,
+      "feet": 115
+    }
+  },
+  "trade": {
+    "sell": [
+      {
+        "id": 2511,
+        "keywords": [
+          "brass shield",
+          "brass shields"
+        ],
+        "price": 16
+      },
+      {
+        "id": 2510,
+        "keywords": [
+          "plate shield",
+          "plate shields"
+        ],
+        "price": 31
+      },
+      {
+        "id": 2513,
+        "keywords": [
+          "battle shield",
+          "battle shields"
+        ],
+        "price": 95
+      },
+      {
+        "id": 2515,
+        "keywords": [
+          "guardian shield",
+          "guardians shield",
+          "guardian shields"
+        ],
+        "price": 180
+      },
+      {
+        "id": 2516,
+        "keywords": [
+          "dragon shield",
+          "dragon shields"
+        ],
+        "price": 360
+      },
+      {
+        "id": 2651,
+        "keywords": [
+          "coat",
+          "coats"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2650,
+        "keywords": [
+          "jacket",
+          "jackets"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2465,
+        "keywords": [
+          "brass armor",
+          "brass armors"
+        ],
+        "price": 112
+      },
+      {
+        "id": 2476,
+        "keywords": [
+          "knight armor",
+          "knight armors"
+        ],
+        "price": 875
+      },
+      {
+        "id": 2466,
+        "keywords": [
+          "golden armor",
+          "golden armors"
+        ],
+        "price": 1500
+      },
+      {
+        "id": 2460,
+        "keywords": [
+          "brass helmet",
+          "brass helmets"
+        ],
+        "price": 30
+      },
+      {
+        "id": 2473,
+        "keywords": [
+          "viking helmet",
+          "viking helmets"
+        ],
+        "price": 66
+      },
+      {
+        "id": 2459,
+        "keywords": [
+          "iron helmet",
+          "iron helmets"
+        ],
+        "price": 145
+      },
+      {
+        "id": 2462,
+        "keywords": [
+          "devil helmet",
+          "devil helmets"
+        ],
+        "price": 450
+      },
+      {
+        "id": 2475,
+        "keywords": [
+          "warrior helmet",
+          "warrior helmets"
+        ],
+        "price": 696
+      },
+      {
+        "id": 2649,
+        "keywords": [
+          "leather legs"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2648,
+        "keywords": [
+          "chain legs"
+        ],
+        "price": 20
+      },
+      {
+        "id": 2478,
+        "keywords": [
+          "brass legs"
+        ],
+        "price": 49
+      },
+      {
+        "id": 2647,
+        "keywords": [
+          "plate legs"
+        ],
+        "price": 115
+      },
+      {
+        "id": 2477,
+        "keywords": [
+          "knight legs"
+        ],
+        "price": 375
+      },
+      {
+        "id": 2379,
+        "keywords": [
+          "dagger",
+          "daggers"
+        ],
+        "price": 1
+      },
+      {
+        "id": 2397,
+        "keywords": [
+          "longsword",
+          "longswords"
+        ],
+        "price": 51
+      },
+      {
+        "id": 2383,
+        "keywords": [
+          "spike sword",
+          "spike swords"
+        ],
+        "price": 225
+      },
+      {
+        "id": 2392,
+        "keywords": [
+          "fire sword",
+          "fire swords"
+        ],
+        "price": 1000
+      },
+      {
+        "id": 2398,
+        "keywords": [
+          "mace",
+          "maces"
+        ],
+        "price": 23
+      }
+    ]
+  },
+  "behaviour": {
+    "wanderRange": 20,
+    "voiceTime": 250,
+    "voices": [
+      "Buying and selling all sorts of weapons and armors!"
+    ]
+  },
+  "conversation": {
+    "idleTime": 30,
+    "hearingRange": 5,
+    "farewells": [
+      "bye",
+      "farewell"
+    ],
+    "greetings": [
+      "hello",
+      "hi"
+    ]
+  }
+}

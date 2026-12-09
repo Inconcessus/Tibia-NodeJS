@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+
+    <meta charset="utf-8" />
+
+    <!-- Metadata -->
+    <meta name="description" content="Forby HTML5 Open Tibia Client" />
+    <meta name="keywords" content="HTML5, JavaScript, NodeJS, Open Tibia, Client, Forby" />
+    <meta name="author" content="Forby" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Forby HTML5 Open Tibia Client</title>
+
+    <!-- Style Icon -->
+    <link rel="icon" href="/favicon.ico" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" type="text/css" href="/dist/bundle.css" />
+
+    <script type="module" src="/dist/bundle.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <!-- Shown only on a touch device held upright: the interface is built for landscape -->
+    <div id="rotate-device" class="no-select">
+      <div class="rotate-device-inner">
+        <span>Oops!</span>
+        <img src="/png/forby.png" style="width: 68px; height: 68px" />
+        <span>Rotate your device to landscape mode <p> <small> Enable fullscreen in settings </small> </span>
+      </div>
+    </div>
+
+    <!-- The Context Menus -->
+    <div class="contextmenu modal" id="screen-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="look">Look</button>
+      <button action="rotate">Rotate</button>
+      <button action="use">Use</button>
+      <button action="attack">Attack</button>
+      <button action="follow">Follow</button>
+      <button action="trade">Trade</button>
+    </div>
+
+    <!-- Menu for chat header -->
+    <div class="contextmenu modal" id="chat-header-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="close">Close Channel</button>
+    </div>
+
+    <!-- Menu for chat entry -->
+    <div class="contextmenu modal" id="chat-entry-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="whisper">Send Message</button>
+    </div>
+
+    <!-- Menu for chat entry -->
+    <div class="contextmenu modal" id="chat-body-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="clear">Clear Chat</button>
+    </div>
+
+    <!-- Menu for friend list -->
+    <div class="contextmenu modal" id="friend-list-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="remove">Remove Friend</button>
+      <button action="message">Send Message</button>
+    </div>
+
+    <!-- Menu for battle window -->
+    <div class="contextmenu modal" id="battle-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="attack">Attack</button>
+      <button action="follow">Follow</button>
+    </div>
+
+    <!-- Menu for friend list -->
+    <div class="contextmenu modal" id="friend-window-menu">
+      <div class="contextmenu-header">
+        <span class="title">Menu</span>
+      </div>
+      <button action="add">Add Friend</button>
+      <button action="sort">Sort Reversed</button>
+      <button action="hide-offline">Hide Offline</button>
+    </div>
+
+    <!-- Channel header -->
+    <template id="channel-header-template">
+      <div class="chat-title"></div>
+    </template>
+
+    <!-- A default DOM element for slots -->
+    <template id="slot-prototype">
+      <div class="slot">
+        <canvas width="34" height="34"></canvas>
+        <span class="count"></span>
+      </div>
+    </template>
+
+    <!-- The Floating Element Prototype -->
+    <template id="floating-element-template">
+      <div class="character-nameplate-wrapper">
+        <span></span>
+      </div>
+    </template>
+
+    <!-- The Message Element Prototype -->
+    <template id="message-element-template">
+      <div class="character-nameplate-wrapper text-bubble">
+        <span></span>
+      </div>
+    </template>
+
+    <!-- The Character Element Prototype -->
+    <template id="character-nameplate-template">
+      <div class="character-nameplate-wrapper">
+        <span></span>
+        <div class="character-nameplate-bar">
+          <div class="character-nameplate-health"></div>
+        </div>
+      </div>
+    </template>
+
+    <!-- The Container Prototype -->
+    <template id="container-prototype">
+      <div class="window">
+        <div class="header">
+          <button action="close" title="Close">✕</button>
+          <button action="minimize" title="Minimize">&#x2212;</button>
+          <button action="parent" title="Parent">&#x21A9;</button>
+          <span class="title"></span>
+        </div>
+        <div class="body container"></div>
+      </div>
+    </template>
+
+    <!-- A selectable realm in the create-character modal -->
+    <template id="world-choice-template">
+      <label class="character-choice world-choice">
+        <input type="radio" name="create-world" />
+        <span class="world-copy">
+          <span class="world-name">
+            <span class="world-name-text"></span>
+            <span class="world-recommended" hidden>(recommended)</span>
+          </span>
+          <span class="world-details"></span>
+        </span>
+      </label>
+    </template>
+
+    <!-- Windows Window (buttons that open the other windows and dialogs) -->
+    <div id="settings-window" class="window">
+
+      <div class="header">
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Windows</span>
+      </div>
+      <div class="body">
+        <div class="settings-buttons">
+          <button action="skill-window">Skills</button>
+          <button action="outfit-modal">Outfit</button>
+          <button action="friend-window">Friends</button>
+          <button action="battle-window">Target</button>
+          <button action="settings-modal">Settings</button>
+          <button action="hotkey-modal">Hotkeys</button>
+          <button action="request-logout">Logout</button>
+          <button action="ignore-modal">Ignored</button>
+          <button action="toggle-chat" id="toggle-chat-button">Chat</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Touch controls: hold a button (one hand) and point on the game screen (the other) -->
+    <div id="controls-window" class="window">
+      <div class="header">
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Controls</span>
+      </div>
+      <div class="body">
+        <div id="control-buttons">
+          <button type="button" id="control-move" aria-label="Hold to walk toward where you point">Move</button>
+          <button type="button" id="control-turn" aria-label="Hold to face where you point">Turn</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Friend List -->
+    <div id="friend-window" class="window">
+      <div class="header">
+        <button action="close" title="Close">✕</button>
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Friend List</span>
+      </div>
+      <div class="body" style="align-items: flex-start"></div>
+    </div>
+
+    <!-- Battle List -->
+    <div id="battle-window" class="window">
+      <div class="header">
+        <button action="close" title="Close">✕</button>
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Target</span>
+      </div>
+      <div class="body battle-list"></div>
+    </div>
+
+    <!-- Minimap Window -->
+    <div id="minimap-window" class="window">
+
+      <div class="header">
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Minimap</span>
+      </div>
+
+      <div class="body">
+
+        <!-- The minimap -->
+        <div class="minimap-container">
+          <div class="minimap-wrapper">
+
+            <canvas id="minimap"></canvas>
+
+            <!-- Overlay flex container -->
+            <div class="overlay">
+
+              <div class="crosshair">✕</div>
+
+              <!-- Top-left clock -->
+              <span id="clock-time">00:00</span>
+
+              <!-- Current Layer -->
+              <button id="minimap-current-layer">0</button>
+
+              <!-- Bottom Buttons -->
+              <div class="button-stack">
+                <button id="minimap-zoom-up">+</button>
+                <button id="minimap-zoom-down">−</button>
+                <button id="minimap-zoom-el">&#8593;</button>
+                <button id="minimap-zoom-dl">&#8595;</button>
+              </div>
+
+              <!-- Number of items waiting in the mailbox -->
+              <div id="mailbox-indicator" class="mailbox-indicator" title="Items waiting in your mailbox" hidden>&#9993; <span>0</span></div>
+
+            </div>
+
+            <!-- Names the NPC marker under the pointer -->
+            <div id="minimap-tooltip" class="minimap-tooltip" hidden></div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Equipment Window -->
+    <div id="equipment-window" class="window" data-container-index="0">
+
+      <div class="header">
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Equipment</span>
+      </div>
+
+      <div class="body">
+
+        <div class="first-wrapper">
+
+          <!-- Character Equipment -->
+          <div class="equipment-wrapper" data-index="0">
+            <div class="equipment-column">
+
+              <div id="shoulder-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="left-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="ring-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <button id="keyring-button" class="equipment-button" title="Keyring">Keys</button>
+            </div>
+
+            <div class="equipment-column">
+              <div id="head-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="armor-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="legs-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="boots-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+            </div>
+
+            <div class="equipment-column">
+              <div id="backpack-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="right-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <div id="quiver-slot" class="slot">
+                <canvas width="34" height="34"></canvas>
+                <span class="count"></span>
+              </div>
+
+              <button id="trade-button" class="equipment-button" title="Trade">Trade</button>
+            </div>
+          </div>
+
+          <!-- Combat stance toggle (offensive / balanced / defensive) and chase-opponent toggle -->
+          <div id="combat-stance" class="combat-stance" role="radiogroup" aria-label="Combat stance">
+            <button type="button" role="radio" data-stance="0" title="Offensive"><span>&#9876;&#65039;</span></button>
+            <button type="button" role="radio" data-stance="1" title="Balanced"><span>&#128481;&#65039;</span></button>
+            <button type="button" role="radio" data-stance="2" title="Defensive"><span>&#128737;&#65039;</span></button>
+            <button type="button" id="chase-toggle" class="chase-toggle" role="switch" aria-label="Chase opponent" title="Chase opponent"><span>&#127939;</span></button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Vitals Window (health, mana, capacity) -->
+    <div id="vitals-window" class="window">
+      <div class="header">
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Vitals</span>
+      </div>
+      <div class="body">
+        <div class="character-status">
+
+          <div id="health-bar" class="bar">
+            <div class="character-health"></div>
+            <span class="percentage"></span>
+          </div>
+
+          <div id="mana-bar" class="bar">
+            <div class="character-mana"></div>
+            <span class="percentage"></span>
+          </div>
+
+          <div id="capacity-bar" class="bar">
+            <div class="character-capacity"></div>
+            <span class="percentage"></span>
+          </div>
+
+        </div>
+
+        <!-- Status Bar (active conditions) -->
+        <div id="status-bar" class="status-bar"></div>
+
+      </div>
+    </div>
+
+    <!-- Skill Window -->
+    <div id="skill-window" class="window">
+      <div class="header">
+        <button action="close" title="Close">✕</button>
+        <button action="minimize" title="Minimize">&#x2212;</button>
+        <span class="title">Character Skills</span>
+      </div>
+      <div class="body">
+
+        <div class="outer-skill-wrapper" skill="experience">
+          <span>Experience</span>
+          <span class="skill"></span>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="level">
+          <span>Level</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="magic">
+          <span>Magic</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="fist">
+          <span>Fist</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="club">
+          <span>Club</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="sword">
+          <span>Sword</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="axe">
+          <span>Axe</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="distance">
+          <span>Distance</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="shielding">
+          <span>Shielding</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+        <div class="outer-skill-wrapper" skill="fishing">
+          <span>Fishing</span>
+          <span class="skill"></span>
+          <div class="skill-progress-bar">
+            <div class="skill-progress"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wrapper for the login screen -->
+    <div id="login-wrapper">
+
+      <div class="login-inner">
+        <div class="modal-wrapper">
+
+          <!-- Login Modal for Generic Text -->
+          <div id="floater-connecting" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Information</span>
+            </div>
+            <div class="body">
+              <div style="text-align: center"><span id="serve-feedback"></span></div>
+            </div>
+          </div>
+
+          <!-- Login Modal for Connection Settings -->
+          <div id="settings-box" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Options</span>
+            </div>
+            <div class="body">
+              <div class="modal-form">
+                <div class="modal-field">
+                  <div class="modal-label-row">
+                    <label class="modal-label" for="minimap-export">Export Minimap</label>
+                    <span class="modal-info-icon" role="img" title="Downloads your explored minimap as a .mmap backup file." aria-label="Downloads your explored minimap as a .mmap backup file.">&#9432;</span>
+                  </div>
+                  <button class="modal-button" id="minimap-export"> Export </button>
+                </div>
+                <div class="modal-field">
+                  <div class="modal-label-row">
+                    <label class="modal-label" for="minimap-import">Import Minimap</label>
+                    <span class="modal-info-icon" role="img" title="Replaces your current minimap with the selected .mmap backup file." aria-label="Replaces your current minimap with the selected .mmap backup file.">&#9432;</span>
+                  </div>
+                  <input id="minimap-import" type="file" accept=".mmap"/>
+                </div>
+                <div class="modal-field">
+                  <div class="modal-label-row">
+                    <span class="modal-label modal-label-danger">Danger zone</span>
+                    <span class="modal-info-icon" role="img" title="Actions in this section are irreversible." aria-label="Actions in this section are irreversible.">&#9432;</span>
+                  </div>
+                  <button class="modal-button" id="clear-database">Reset Client</button>
+                </div>
+              </div>
+            </div>
+            <div class="footer">
+              <button action="confirm">Save</button>
+            </div>
+          </div>
+
+          <!-- Login Modal for Information -->
+          <div id="information-modal" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Information</span>
+            </div>
+            <div class="body" style="text-align: center; max-width: 500px">
+              <div>
+                <p>Tibia Client and Gameserver written for NodeJS / JavaScript.</p>
+                <img src="/png/forby.png" style="width: 68px; height: 68px" />
+                <p>Software and source code Copyright © Forby, 2019–2026.</p><p>Sprites, artwork, game content, and other creative works Copyright © CipSoft GmbH. </p> <p> All rights reserved.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Login Modal for Enter World -->
+          <div id="floater-enter" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Enter World</span>
+            </div>
+            <div class="body">
+              <form class="modal-form">
+                <div class="modal-field">
+                  <label class="modal-label" for="user-username">Account Name</label>
+                  <input class="password-input" name="username" id="user-username" type="text" value="" autocomplete="username" placeholder="Account Name" />
+                </div>
+                <div class="modal-field">
+                  <label class="modal-label" for="user-password">Password</label>
+                  <input class="password-input" name="password" id="user-password" type="password" value="" autocomplete="current-password" placeholder="Account Password" />
+                </div>
+                <div class="modal-field">
+                  <label class="modal-checkbox" for="remember-login">
+                    <input type="checkbox" id="remember-login" /><span>Remember me</span>
+                  </label>
+                </div>
+              </form>
+            </div>
+            <div class="footer">
+              <button id="enter-game" disabled>Login</button>
+            </div>
+          </div>
+
+          <!-- Login Modal for Create Character -->
+          <div id="create-character-modal" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">X</button>
+              <span class="title">Create Character</span>
+            </div>
+            <div class="body create-character-body">
+              <div class="modal-form">
+                <p class="create-character-intro">Choose a name, sex, and realm for your character.</p>
+
+                <div class="modal-field">
+                  <label class="modal-label" for="create-name">Character name</label>
+                  <input class="password-input create-character-name" id="create-name" placeholder="Character Name" autocomplete="off" maxlength="20" aria-describedby="create-name-error" title="Between 3 and 20 characters and at most three words. Letters only, capitalized at the start of a word at most." />
+                  <span class="modal-label modal-label-danger modal-field-error" id="create-name-error">NAME INVALID</span>
+                </div>
+
+                <fieldset class="modal-section create-character-fieldset">
+                  <legend class="modal-label">Sex</legend>
+                  <div class="create-character-options sex-options">
+                    <label class="character-choice sex-choice">
+                      <input type="radio" name="create-sex" value="0" checked />
+                      <span>Male</span>
+                    </label>
+                    <label class="character-choice sex-choice">
+                      <input type="radio" name="create-sex" value="1" />
+                      <span>Female</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <fieldset class="modal-section create-character-fieldset world-fieldset">
+                  <legend class="modal-label">Realm</legend>
+                  <div id="create-world" class="create-character-options world-options"></div>
+                </fieldset>
+              </div>
+            </div>
+            <div class="footer">
+              <button action="confirm" id="create-real-character">Create Character</button>
+            </div>
+          </div>
+
+          <!-- Login Modal for Character List -->
+          <div id="character-modal" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Character List</span>
+            </div>
+            <div class="body">
+              <div class="modal-form">
+                <div class="modal-field">
+                  <label class="modal-label" for="character-select">Choose your Character</label>
+                  <select id="character-select" class="channel-select" size="6"></select>
+                </div>
+                <img id="premium-coin" class="premium-coin" src="/png/Gold_Coin.gif" width="32" height="32" alt="Premium account">
+                <p id="account-status" class="account-status"></p>
+                <small id="premium-expiration" class="premium-expiration" hidden></small>
+                <br>
+
+                <small id="premium-upgrade" class="premium-expiration"></small>
+
+              </div>
+            </div>
+            <div class="footer">
+              <button id="create-character">New Character</button>
+              <button action="confirm" id="select-character">Enter World</button>
+            </div>
+          </div>
+
+          <!-- Login Modal for create account -->
+          <div id="floater-create" class="modal">
+            <div class="modal-header">
+              <button action="cancel" title="Cancel">✕</button>
+              <span class="title">Create Account</span>
+            </div>
+            <div class="body">
+              <form id="create-account-form" class="modal-form">
+                <div class="modal-field">
+                  <span class="modal-label modal-label-danger"><p>BETA: Accounts are temporary</span>
+                </div>
+                <div class="modal-field">
+                  <div class="modal-label-row">
+                    <label class="modal-label" for="create-username">Account Name</label>
+                    <span class="modal-info-icon" role="img" title="Between 6 and 64 characters. Letters and numbers only." aria-label="Between 6 and 64 characters. Letters and numbers only.">&#9432;</span>
+                  </div>
+                  <input class="password-input" name="username" id="create-username" type="text" autocomplete="username" placeholder="Account Name" maxlength="64" aria-describedby="create-username-error" />
+                  <span class="modal-label modal-label-danger modal-field-error" id="create-username-error">USERNAME INVALID</span>
+                </div>
+                <div class="modal-field">
+                  <div class="modal-label-row">
+                    <label class="modal-label" for="create-password">Password</label>
+                    <span class="modal-info-icon" role="img" title="Between 8 and 64 characters." aria-label="Between 8 and 64 characters.">&#9432;</span>
+                  </div>
+                  <input class="password-input" name="password" id="create-password" type="password" autocomplete="new-password" placeholder="Account Password" maxlength="64" aria-describedby="create-password-error" />
+                  <span class="modal-label modal-label-danger modal-field-error" id="create-password-error">PASSWORD INVALID</span>
+                </div>
+              </form>
+            </div>
+            <div class="footer">
+              <button type="submit" form="create-account-form" id="create-account-close">Create Account</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Information at the top -->
+        <div class="login-version">
+          v<span id="client-version"></span>
+        </div>
+
+        <!-- Main Background Image-->
+        <img src="/png/background.png" />
+
+        <!-- The Setting buttons at the bottom -->
+        <div class="login-settings">
+          <button id="login-info">Enter World</button>
+          <button id="create-account">Create Account</button>
+          <button id="settings">Options</button>
+          <button id="information">Information</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- The Game Interface -->
+    <div id="game-wrapper">
+
+      <!-- Left Column -->
+      <div class="column"></div>
+
+      <!-- Main body for the screen etc.. -->
+      <div class="main">
+        <div class="upper">
+          <div id="canvas-id" class="canvas-wrapper">
+            <!-- Modals for the game screen -->
+            <div class="modal-wrapper">
+
+              <!-- Open Chat Modal -->
+              <div id="chat-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Open Channel</span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+                    <div class="modal-field">
+                      <label class="modal-label" for="channel-select">Channel</label>
+                      <select id="channel-select" class="channel-select" size="5">
+                        <option value="1">World</option>
+                        <option value="2">Trade</option>
+                        <option value="3">Help</option>
+                        <option value="4">Guild</option>
+                        <option value="5">Console</option>
+                      </select>
+                    </div>
+                    <div class="modal-field">
+                      <label class="modal-label" for="open-private-channel-input">Private channel</label>
+                      <input id="open-private-channel-input" type="text" />
+                    </div>
+                  </div>
+                </div>
+                <div class="footer">
+                  <button action="confirm" value="Ok">Open Channel</button>
+                </div>
+              </div>
+
+              <!-- Trade Box -->
+              <div id="trade-box-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Trade</span>
+                </div>
+
+                <div class="body" style="flex-direction: row;">
+        
+                  <div data-container-index="4" class="trade-column-wrapper">
+                    <span class="trade-information modal-label">Your trade offer</span>
+                    <div class="trade-column" style="flex-direction: column"></div>
+                    <span class="trade-information-weight"></span>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- Trade Modal -->
+              <div id="trade-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Trade</span>
+                </div>
+
+                <div class="body" style="flex-direction: row;">
+
+                  <div data-container-index="4" class="trade-column-wrapper"> 
+                    <span class="trade-information modal-label">Your trade offer</span>
+                    <div class="trade-column" style="flex-direction: column"></div>
+                    <span class="trade-information-weight"></span>
+                  </div>
+
+                  <div data-container-index="5" class="trade-column-wrapper"> 
+                    <span class="trade-information modal-label">Their counteroffer</span>
+                    <div class="trade-column" style="flex-direction: column"></div>
+                    <span class="trade-information-weight"></span>
+                  </div>
+
+                </div>
+
+                <div class="footer">
+                  <button action="cancel" value="Cancel">Cancel</button>
+                  <button action="confirm" value="Ok">Accept</button>
+                </div>
+
+              </div>
+
+              <!-- Settings Modal -->
+              <div id="settings-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Game Settings</span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+                    <div class="modal-tabs" role="tablist">
+                      <button class="modal-tab active" action="tab" data-tab="graphics" role="tab">Graphics</button>
+                      <button class="modal-tab" action="tab" data-tab="gameplay" role="tab">Gameplay</button>
+                      <button class="modal-tab" action="tab" data-tab="mobile" role="tab">Mobile</button>
+                    </div>
+                    <div class="modal-section modal-tab-panel active" data-tab="graphics" role="tabpanel">
+                      <label class="modal-checkbox" for="enable-lighting">
+                        <input type="checkbox" id="enable-lighting" /><span>Enable Lighting</span>
+                      </label>
+                      <label class="modal-checkbox" for="anti-aliasing">
+                        <input type="checkbox" id="anti-aliasing" /><span>Anti-Aliasing</span>
+                      </label>
+                      <button class="modal-button" action="toggle-fullscreen" aria-pressed="false">Fullscreen</button>
+                      <div class="modal-field">
+                        <div class="modal-label-row">
+                          <label class="modal-label" for="resolution">Resolution</label>
+                          <span class="modal-value" id="resolution-value"></span>
+                        </div>
+                        <input type="range" class="slider" id="resolution" min="0" step="1" />
+                      </div>
+                    </div>
+                    <div class="modal-section modal-tab-panel" data-tab="gameplay" role="tabpanel">
+                      <label class="modal-checkbox" for="enable-minimap-icons">
+                        <input type="checkbox" id="enable-minimap-icons" checked /><span>Show Minimap Icons</span>
+                      </label>
+                      <label class="modal-checkbox" for="enable-hotkey-bar">
+                        <input type="checkbox" id="enable-hotkey-bar" /><span>Show Hotkey Bar</span>
+                      </label>
+                      <label class="modal-checkbox" for="enable-debug">
+                        <input type="checkbox" id="enable-debug" /><span>Show Debug Statistics</span>
+                      </label>
+                    </div>
+                    <div class="modal-section modal-tab-panel" data-tab="mobile" role="tabpanel">
+                      <div class="modal-field">
+                        <div class="modal-label-row">
+                          <label class="modal-label" for="drag-threshold">Drag Threshold</label>
+                          <span class="modal-value" id="drag-threshold-value"></span>
+                        </div>
+                        <input type="range" class="slider" id="drag-threshold" min="2" max="30" step="1" />
+                      </div>
+                      <div class="modal-field">
+                        <div class="modal-label-row">
+                          <label class="modal-label" for="long-press-delay">Long-Press Delay</label>
+                          <span class="modal-value" id="long-press-delay-value"></span>
+                        </div>
+                        <input type="range" class="slider" id="long-press-delay" min="200" max="1000" step="50" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Buttons aligned to the right -->
+                <div class="footer">
+                  <button action="confirm" value="Ok">Save</button>
+                </div>
+              </div>
+
+              <!-- Hotkey Modal -->
+              <div id="hotkey-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Hotkeys</span>
+                </div>
+
+                <div class="body">
+                  <div class="hotkey-wrapper modal-form">
+                    <div class="modal-field">
+                      <select id="hotkey-select" size="8"></select>
+                    </div>
+                    <div class="modal-field">
+                      <div class="modal-row">
+                        <input type="text" id="hotkey-input" maxlength="64" placeholder="Unassigned" />
+                        <button class="modal-button" id="hotkey-save">Assign</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Readable Modal -->
+              <div id="readable-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title"></span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+                    <div class="modal-field">
+                      <div style="position: relative">
+                        <span id="book-text-length"></span>
+                        <textarea id="book-text-area"></textarea>
+                      </div>
+                    </div>
+                    <span id="book-text-info"></span>
+                  </div>
+                </div>
+
+                <div class="footer">
+                  <button action="confirm" value="Ok">Confirm</button>
+                </div>
+
+              </div>
+
+              <!-- Death Modal -->
+
+              <div id="death-modal" class="modal" role="alertdialog" aria-modal="true" aria-labelledby="death-modal-title">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span id="death-modal-title" class="title">Death</span>
+                </div>
+
+                <div class="body">
+                  <span class="death-message">Alas! Brave adventurer, you have met a sad fate. But do not despair, for the gods will bring you back into this world in exchange for a small sacrifice..</span>
+                </div>
+
+                <div class="footer">
+                  <button action="confirm" value="Ok">Reload</button>
+                </div>
+
+              </div>
+
+              <!-- Confirm Modal -->
+
+              <div id="confirm-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Exit Game</span>
+                </div>
+
+                <div class="body">Are you sure you want to log out?</div>
+
+                <div class="footer">
+                  <button action="confirm" value="Ok">Logout</button>
+                </div>
+
+              </div>
+
+              <!-- Enter Name Modal -->
+              <div id="enter-name-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Enter Name</span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+                    <div class="modal-field">
+                      <label class="modal-label" for="enter-name">Character name</label>
+                      <input id="enter-name" type="text" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="footer">
+                  <button action="cancel" value="Cancel">Cancel</button>
+                  <button action="confirm" value="Ok">Confirm</button>
+                </div>
+
+              </div>
+
+              <!-- Ignored Players Modal -->
+              <div id="ignore-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Ignored Players</span>
+                </div>
+
+                <div class="body">
+                  <div class="ignore-wrapper modal-form">
+                    <div class="modal-field">
+                      <label class="modal-label" for="ignore-name">Character name</label>
+                      <div class="modal-row">
+                        <input id="ignore-name" type="text" placeholder="Character name" />
+                        <button class="modal-icon-button" id="ignore-add" title="Ignore this player">+</button>
+                      </div>
+                    </div>
+                    <div class="modal-field">
+                      <label class="modal-label" for="ignore-select">Ignored players</label>
+                      <select id="ignore-select" size="8"></select>
+                    </div>
+                    <button class="modal-button" id="ignore-remove" title="Stop ignoring the selected player">Remove Player</button>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Move Item Modal -->
+              <div id="move-item-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Select Amount</span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+                    <div class="modal-field">
+                      <label class="modal-label" for="item-amount">Amount</label>
+                      <div class="move-item-wrapper">
+                        <div class="slot">
+                          <canvas id="move-count-sprite" width="34" height="34"></canvas>
+                          <span class="count" id="item-count"></span>
+                        </div>
+                        <div class="move-item-wrapper-inner">
+                          <input type="range" class="slider" id="item-amount" min="1" />
+                          <input type="number" class="move-item-count-input" id="item-amount-input" min="1" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="footer">
+                  <button action="cancel" value="Cancel">Cancel</button>
+                  <button action="confirm" value="Ok">Confirm</button>
+                </div>
+
+              </div>
+
+              <!-- Outfit Modal -->
+              <div id="outfit-modal" class="modal">
+
+                <div class="modal-header">
+                  <button action="cancel" title="Cancel">✕</button>
+                  <span class="title">Change Outfit</span>
+                </div>
+
+                <div class="body">
+                  <div class="modal-form">
+
+                    <!-- Wrapper for selecting a different outfit -->
+                    <div class="modal-section">
+                      <div class="change-outfit">
+                        <div class="change-outfit-inner">
+                          <button class="modal-icon-button" id="left-outfit">&#10094;</button>
+                          <span id="outfit-span">Outfit</span>
+                          <button class="modal-icon-button" id="right-outfit">&#10095;</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Canvas Preview -->
+                    <div class="modal-section">
+                      <div class="outfit-canvas-wrapper">
+                        <div class="button-wrapper">
+                          <label class="modal-checkbox" for="checkbox-animate-outfit">
+                            <input type="checkbox" id="checkbox-animate-outfit" /><span>Animated</span>
+                          </label>
+                          <button class="modal-button" id="rotate-outfit">Rotate</button>
+                        </div>
+                        <canvas id="outfit-example" width="64" height="64"></canvas>
+                      </div>
+                    </div>
+
+                    <div class="modal-section">
+
+                      <div class="outfit-color-picker-wrapper">
+
+                        <!-- Select which part the color palette recolors -->
+                        <div class="outfit-button-row" role="radiogroup" aria-label="Outfit part">
+                          <label class="character-choice section-choice">
+                            <input type="radio" name="outfit-section" value="head" checked />
+                            <span>Head</span>
+                          </label>
+                          <label class="character-choice section-choice">
+                            <input type="radio" name="outfit-section" value="body" />
+                            <span>Body</span>
+                          </label>
+                          <label class="character-choice section-choice">
+                            <input type="radio" name="outfit-section" value="legs" />
+                            <span>Legs</span>
+                          </label>
+                          <label class="character-choice section-choice">
+                            <input type="radio" name="outfit-section" value="feet" />
+                            <span>Feet</span>
+                          </label>
+                        </div>
+
+                        <!-- Wrapper for all color selectors -->
+                        <div class="outfit-color-picker"></div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Buttons aligned to the right -->
+                <div class="footer">
+                  <button action="confirm" value="Ok">Change Outfit</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- The Actual Gamescreen -->
+            <canvas id="screen" width="480" height="352"></canvas>
+
+            <!-- Wrapper for elements on top of the gamescreen -->
+            <div id="text-wrapper" class="no-select">
+              <span id="server-message" class="notification"></span>
+              <span id="private-message" class="notification"></span>
+              <span id="cancel-message" class="notification"></span>
+            </div>
+
+            <!-- Statistics -->
+            <div id="debug-statistics"></div>
+
+          </div>
+        </div>
+
+        <!-- Function-key shortcuts: a fixed strip between the screen and the chat -->
+        <div id="hotkey-bar" class="hotkey-bar" role="toolbar" aria-label="Function key hotkeys">
+          <button type="button" class="hotkey-nav" data-hotkey-nav="prev" aria-label="Previous hotkey set">❮</button>
+          <button type="button" data-hotkey-index="1"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F1</span></button>
+          <button type="button" data-hotkey-index="2"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F2</span></button>
+          <button type="button" data-hotkey-index="3"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F3</span></button>
+          <button type="button" data-hotkey-index="4"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F4</span></button>
+          <button type="button" data-hotkey-index="5"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F5</span></button>
+          <button type="button" data-hotkey-index="6"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F6</span></button>
+          <button type="button" data-hotkey-index="7"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F7</span></button>
+          <button type="button" data-hotkey-index="8"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F8</span></button>
+          <button type="button" data-hotkey-index="9"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F9</span></button>
+          <button type="button" data-hotkey-index="10"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F10</span></button>
+          <button type="button" data-hotkey-index="11"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F11</span></button>
+          <button type="button" data-hotkey-index="12"><canvas class="hotkey-item"></canvas><span class="hotkey-label">F12</span></button>
+          <button type="button" class="hotkey-nav" data-hotkey-nav="next" aria-label="Next hotkey set">❯</button>
+        </div>
+
+        <!-- Container for the chatbox -->
+        <div class="lower">
+
+          <!-- Handle that is dragged to resize the chatbox -->
+          <div id="chat-resize-handle" class="chat-resize-handle" title="Drag to resize the chat"></div>
+
+          <div class="chatbox-wrapper">
+
+            <!-- Header for all channels -->
+            <div class="chatbox-header-wrapper">
+              <button id="left-channel">&#10094;</button>
+
+              <!--  Container for Channels -->
+              <div id="chat-header-container" class="chat-header"></div>
+
+              <button id="right-channel">&#10095;</button>
+              <button id="open-chat-modal" title="Open a new chat window">Channels</button>
+              <button id="chat-lock" title="Lock or unlock the chat input (same as Enter)">&#128274;</button>
+            </div>
+
+            <!-- Chatbox Area -->
+            <div class="chat-text-area-padding">
+              <div id="chat-text-area" class="chat-body"></div>
+            </div>
+
+            <!-- Chat Input box and Send Button -->
+            <div class="chat-footer">
+              <button id="chat-loudness" title="Toggle speech volume (whisper / say / yell)">&#128265;</button>
+              <input id="chat-input" type="text" placeholder="Press Enter to unlock." disabled>
+              <button id="send-chat-message">Send</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="column"></div>
+
+    </div>
+
+    <!-- Sits outside the login/game wrappers and centers itself so uncaught errors surface in any state -->
+    <div id="error-modal" class="modal">
+      <div class="modal-header">
+        <button action="cancel" title="Dismiss">✕</button>
+        <span class="title">Client Error</span>
+      </div>
+      <div class="body">
+        <p class="error-instruction">Oops! Please report the following error:</p>
+        <pre id="error-message" class="error-message"></pre>
+      </div>
+    </div>
+
+  </body>
+
+</html>
