@@ -8,6 +8,13 @@ map $http_origin $cors_origin {
     "~^https?://${BASE_DOMAIN}(:[0-9]+)?$" $http_origin;
 }
 
+# Reject all unknown hostnames
+server {
+    listen 80 default_server;
+    server_name _;
+    return 444;
+}
+
 # The Website
 server {
 
