@@ -1,6 +1,6 @@
 import CONST from "#const/constants.json" with { "type": "json" };
 import CONFIG from "#config-login" with { "type": "json" };
-import WORLDS from "#worlds" with { "type": "json" };
+import REALMS from "#realms" with { "type": "json" };
 import http from "node:http";
 
 import { LoginDatabase } from "../database/login-database.js";
@@ -35,7 +35,7 @@ const LoginServer = function() {
   this.logger = new LoginLogger();
 
   // The realms this login server serves
-  this.realms = new LoginRealms(WORLDS);
+  this.realms = new LoginRealms(REALMS);
 
   // Signs the login tokens with the HMAC secret each realm holds
   this.tokenService = TokenService.fromLoginConfig(this.realms.getEnabled());
