@@ -38,6 +38,17 @@ PointerRouter.prototype.initEventListeners = function() {
 
 }
 
+PointerRouter.prototype.isClassicControlsEnabled = function(event) {
+
+  /*
+   * PointerRouter.isClassicControlsEnabled
+   * Returns true if the player has classic controls enabled
+   */
+
+  return document.getElementById("enable-classic-controls").checked;
+
+}
+
 PointerRouter.prototype.handleContextMenu = function(event) {
 
   /*
