@@ -97,7 +97,7 @@ DamageMap.prototype.distributeExperience = function() {
     remainder = numerator % total;
 
     if(share > 0) {
-      creature.addExperience(share, this.monster);
+      creature.addExperience(CONFIG.WORLD.EXPERIENCE_RATE * share, this.monster);
     }
 
   }

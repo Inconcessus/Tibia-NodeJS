@@ -362,7 +362,7 @@ Player.prototype.decreaseShielding = function(credited) {
     return;
   }
 
-  this.skills.add(CONST.SKILLS.SHIELDING, 1);
+  this.skills.add(CONST.SKILLS.SHIELDING, 1 * CONFIG.WORLD.SKILL_RATE);
 
 }
 
@@ -562,7 +562,7 @@ Player.prototype.spendMana = function(value) {
   }
 
   // Add to magic skill
-  this.skills.add(CONST.SKILLS.MAGIC, value);
+  this.skills.add(CONST.SKILLS.MAGIC, value * CONFIG.WORLD.SKILL_RATE);
 
   // Decrease
   this.decreaseMana(this, value);
@@ -766,9 +766,8 @@ Player.prototype.addExperience = function(value, source) {
   let currentLevel = this.getLevel();
   let newLevel = currentLevel;
 
-  // A floating number above the head for nearby spectators on this floor to see:
-  // a gain on another level must not bleed its number up through the floor
-  this.informSpectatorsFloor(new EmotePacket(this, String(CONFIG.WORLD.EXPERIENCE_RATE * value), CONST.COLOR.WHITE));
+  // A floating number above the head for nearby spectators on this floor to see
+  this.informSpectatorsFloor(new EmotePacket(this, String(value), CONST.COLOR.WHITE));
 
   // Report the gain to this player so the client can update the total and log it
   let sourceName = (source === null) ? "" : source.getName();

@@ -203,13 +203,11 @@ const handleCommandExperience = function(player, args) {
     return player.sendCancelMessage(`Usage: ${PREFIX}exp <positive amount>.`);
   }
 
-  // Normalize
-  amount = amount / CONFIG.WORLD.EXPERIENCE_RATE;
-
   player.addExperience(amount, null);
   player.setHealth(player.getHealthMax());
+  player.setMana(player.getManaMax());
 
-  return player.setMana(player.getManaMax());
+  return;
 
 }
 
@@ -517,7 +515,8 @@ const handleCommandSkill = function(player, args) {
     return player.sendCancelMessage(`Usage: ${PREFIX}skill <skill id> <value>.`);
   }
 
-  return player.skills.add(id, value);
+  // Set to the requested level
+  return player.skills.set(id, player.skills.getSkillValueForLevel(id, value));
 
 }
 

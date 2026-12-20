@@ -1,4 +1,5 @@
 import CONST from "#const/constants.json" with { "type": "json" };
+import CONFIG from "#config" with { "type": "json" };
 
 import { Actions, ACTION } from "../core/actions.js";
 import { Area } from "../world/area.js";
@@ -231,7 +232,7 @@ ActionHandler.prototype.handleDistanceCombat = function(target, weapon) {
 
   // Every shot is a combat try, hit or miss: it trains distance only while a recent blood hit keeps the window open
   if(this.player.skills.spendCombatTry()) {
-    this.player.skills.add(weapon.getWeaponType(), 1);
+    this.player.skills.add(weapon.getWeaponType(), 1 * CONFIG.WORLD.SKILL_RATE);
   }
 
   // Burst arrows explode even when they land beside their intended target
@@ -384,7 +385,7 @@ ActionHandler.prototype.confirmActionAttack = function(target, skillType) {
 
   // The swing is a combat try: it trains the weapon only while a recent blood hit keeps the window open
   if(this.player.skills.spendCombatTry()) {
-    this.player.skills.add(skillType, 1);
+    this.player.skills.add(skillType, 1 * CONFIG.WORLD.SKILL_RATE);
   }
 
   return this.player.getAttackInterval();

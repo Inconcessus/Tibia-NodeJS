@@ -88,7 +88,21 @@ Skills.prototype.getSkillConstant = function(type) {
 
 }
 
-Skills.prototype.add = function(type, amount) {
+Skills.prototype.set = function(type, value) {
+
+  /*
+   * Skills.set
+   * Sets the current skill to the current value
+   */
+
+  this.skills.set(type, value);
+
+  // Push the change to the client as a single-skill update
+  this.player.write(new PlayerSkillPacket(this, type));
+
+}
+
+Skills.prototype.add = function(type, value) {
 
   /*
    * Skills.add
@@ -103,7 +117,6 @@ Skills.prototype.add = function(type, amount) {
   // Get the current level and value
   let currentValue = this.getSkillValue(type);
   let currentSkillLevel = this.getSkillLevel(type);
-  let value = CONFIG.WORLD.EXPERIENCE_RATE * amount;
 
   // Update with the new value
   this.skills.set(type, currentValue + value);
