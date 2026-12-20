@@ -762,15 +762,13 @@ Player.prototype.addExperience = function(value, source) {
    * null), reported to the client so the gain can be logged
    */
 
-  value = CONFIG.WORLD.EXPERIENCE_RATE * value;
-
   let newValue = this.skills.add(CONST.SKILLS.EXPERIENCE, value);
   let currentLevel = this.getLevel();
   let newLevel = currentLevel;
 
   // A floating number above the head for nearby spectators on this floor to see:
   // a gain on another level must not bleed its number up through the floor
-  this.informSpectatorsFloor(new EmotePacket(this, String(value), CONST.COLOR.WHITE));
+  this.informSpectatorsFloor(new EmotePacket(this, String(CONFIG.WORLD.EXPERIENCE_RATE * value), CONST.COLOR.WHITE));
 
   // Report the gain to this player so the client can update the total and log it
   let sourceName = (source === null) ? "" : source.getName();
@@ -978,7 +976,7 @@ Player.prototype.setLevel = function(level) {
    */
 
   this.level = level;
-  this.write(new PlayerSkillPacket(this.skills, CONST.SKILLS.EXPERIENCE));
+  this.write(new SkillPacket(this.skills));
 
 }
 

@@ -103,7 +103,7 @@ Skills.prototype.add = function(type, amount) {
   // Get the current level and value
   let currentValue = this.getSkillValue(type);
   let currentSkillLevel = this.getSkillLevel(type);
-  let value = CONFIG.WORLD.SKILL_RATE * amount;
+  let value = CONFIG.WORLD.EXPERIENCE_RATE * amount;
 
   // Update with the new value
   this.skills.set(type, currentValue + value);
